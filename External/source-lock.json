@@ -1,0 +1,48 @@
+{
+  "source": "https://github.com/openai/math",
+  "commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+  "license": "Apache-2.0",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "files": [
+    {
+      "path": "OAI/Analysis/BiholderTransport/Coordinates/Taylor.lean",
+      "sourcePath": "lean/OAI/Analysis/BiholderTransport/Coordinates/Taylor.lean",
+      "gitBlob": "3d0446e710ff7e7f33f9b48df67105f67b9e80c9"
+    },
+    {
+      "path": "upstream/lean-toolchain",
+      "sourcePath": "lean/lean-toolchain",
+      "gitBlob": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5"
+    },
+    {
+      "path": "LICENSE",
+      "sourcePath": "lean/LICENSE",
+      "gitBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "path": "OAI/Analysis/BiholderTransport/Contact/SubgradientDifferential.lean",
+      "sourcePath": "lean/OAI/Analysis/BiholderTransport/Contact/SubgradientDifferential.lean",
+      "gitBlob": "bf0631b7439da827c318ebd3682633285d97b183"
+    },
+    {
+      "path": "OAI/Analysis/BiholderTransport/Volume/Measurable.lean",
+      "sourcePath": "lean/OAI/Analysis/BiholderTransport/Volume/Measurable.lean",
+      "gitBlob": "c832a4fd2134cf5730ad31c039ef6579ec90a085"
+    },
+    {
+      "path": "upstream/lake-manifest.json",
+      "sourcePath": "lean/lake-manifest.json",
+      "gitBlob": "96a8aea368379c8c445bd622c6b98fde7659f45e"
+    },
+    {
+      "path": "OAI/Analysis/BiholderTransport/Contact/Subgradient.lean",
+      "sourcePath": "lean/OAI/Analysis/BiholderTransport/Contact/Subgradient.lean",
+      "gitBlob": "c81d68b176879fade7ff44e67d30e70f62a1f142"
+    },
+    {
+      "path": "OAI/Analysis/BiholderTransport/Convexity/AlexandrovDerivative.lean",
+      "sourcePath": "lean/OAI/Analysis/BiholderTransport/Convexity/AlexandrovDerivative.lean",
+      "gitBlob": "12dff585798909783bdb42797ad82afdc9a9fae9"
+    }
+  ]
+}

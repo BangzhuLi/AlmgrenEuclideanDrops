@@ -1,0 +1,10 @@
+{
+  "comparison": "v4.0, v5.0, v5.1 and v5.2, exact theorem environments with LF newlines",
+  "same": true,
+  "sha256": [
+    "7e1b31146f19afe4e134a9c1684fd49c3a5c6490b4ee70ead307e637a7cc0818",
+    "94b04bdccaca2df1eaac697611fc0e743edd9d11efff3690d5a3b17d28e51295",
+    "39e7c1cf8d675b5e437ff57bb3698d21be4f4617ddd44de9cbae472f15c6a539",
+    "04138afea7135e10f339062de57b80f5529100fc62e95a8062f27056482adc95"
+  ]
+}

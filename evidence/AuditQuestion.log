@@ -1,0 +1,8 @@
+CLOSURE 16142 constants, 12 local, axioms [Quot.sound, Classical.choice, propext]
+CHECKED CrossingQuestion.Family
+CHECKED CrossingQuestion.pathEdge
+CHECKED CrossingQuestion.ContainsPath
+CHECKED CrossingQuestion.ex
+CHECKED CrossingQuestion.HasConstant
+CHECKED CrossingQuestion.ProjectionConjecture
+KERNEL PASS 0 proofs, 6 objects. 16142 constants, 12 local, axioms [Quot.sound, Classical.choice, propext]

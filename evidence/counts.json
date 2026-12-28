@@ -1,0 +1,3165 @@
+{
+ "roots": [
+  [
+   "PaperIV51.drops_expanded"
+  ],
+  [
+   "PaperIV5.shape_check"
+  ],
+  [
+   "PaperIV5.quadratic_check",
+   "PaperIV5.sharp_check"
+  ],
+  [
+   "PaperIV51.stationary_expanded",
+   "PaperIV51.bounded_target_expanded"
+  ]
+ ],
+ "root_counts": [
+  [
+   2181,
+   425,
+   370
+  ],
+  [
+   3058,
+   640,
+   562
+  ],
+  [
+   2205,
+   434,
+   385
+  ],
+  [
+   2551,
+   584,
+   480
+  ]
+ ],
+ "indexed_roots": {
+  "Crossing.Contact.BoundaryInverse.quadraticWeakTest": [
+   2,
+   4
+  ],
+  "Crossing.Contact.CalibratedFailure.boundary_escape": [
+   2,
+   4
+  ],
+  "Crossing.Contact.CalibratedFailure.layer_flux_budget": [
+   2,
+   4
+  ],
+  "Crossing.Contact.CalibratedFailure.no_boundary_escape": [
+   2,
+   4
+  ],
+  "Crossing.Contact.CalibratedFailure.trunc_subsequence": [
+   2,
+   4
+  ],
+  "Crossing.Contact.CalibratedGraph": [
+   2,
+   4
+  ],
+  "Crossing.Contact.InteriorSlopeCover.aligned_on_graph": [
+   2,
+   4
+  ],
+  "Crossing.Contact.InteriorSlopeCover.gradient_on_graph": [
+   2,
+   4
+  ],
+  "Crossing.Contact.InverseExcess": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.LayerFluxPair.limit": [
+   2,
+   4
+  ],
+  "Crossing.Contact.RankMean.centered_square": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.RankMean.extend_face": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.RankMean.quadratic_support": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.RankMean.separation": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.RankMean.strict_support": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.Replacement.bregman_le": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.Replacement.gap_le": [
+   2,
+   4
+  ],
+  "Crossing.Contact.Replacement.linearCost_le": [
+   2,
+   4
+  ],
+  "Crossing.Contact.SquareFailure.exterior": [
+   2,
+   4
+  ],
+  "Crossing.Contact.StationaryGeometry": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.TransportDefect": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.aligned_collar_data_of_gradient": [
+   2,
+   4
+  ],
+  "Crossing.Contact.alignment_from_products": [
+   2,
+   4
+  ],
+  "Crossing.Contact.all_chords_fourth": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.apply_shift": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.approx_boundary_law": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.approx_stationary_coupling": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.approx_stationary_defect": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.asymmetry_le_shift": [
+   2,
+   4
+  ],
+  "Crossing.Contact.asymmetry_sq_le_outerHeight": [
+   2,
+   4
+  ],
+  "Crossing.Contact.asymmetry_tendsto": [
+   2,
+   4
+  ],
+  "Crossing.Contact.body_equality_translate": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.body_of_approximation": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.body_subset_of_tail": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.boundary_minimum": [],
+  "Crossing.Contact.bounded_approx_plan": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.bregmanCost": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.bregmanMidpointGap_le": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.bregman_pos_of_compact_target": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.bregman_target_congr_ae": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.bv_recenter": [
+   2,
+   4
+  ],
+  "Crossing.Contact.calibrated_chord_rolling_failure_of_no_constant": [
+   2,
+   4
+  ],
+  "Crossing.Contact.calibrated_defect_plan": [
+   2,
+   4
+  ],
+  "Crossing.Contact.cap_spread_of_gain": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.cap_spread_second_difference": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.cap_test_gain": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.chart_upper_test": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.coercive_completion_on_compact": [
+   4
+  ],
+  "Crossing.Contact.collarWeight_gradient_le": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_core_landing": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_divergence_bounds": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_stationary_trace": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_trunc_minimum": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_weight_from_median": [
+   2,
+   4
+  ],
+  "Crossing.Contact.common_slice": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.compact_varying_couplings": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.comparison_from_stationary_geometry": [
+   4
+  ],
+  "Crossing.Contact.comparison_of_atlas": [],
+  "Crossing.Contact.comparison_with_perimeter": [
+   4
+  ],
+  "Crossing.Contact.concave_tests_of_mean_zero": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.contact_bound": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convexMin_of_body_minimizer": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_approx_stationary": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_bounded_comparison": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_bounded_plan": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_bregman": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_chord_rolling_supply": [
+   2,
+   4
+  ],
+  "Crossing.Contact.convex_min_drop_boundary": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_equality_iff_translate": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_euler_ae": [],
+  "Crossing.Contact.convex_min_global": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_graph_affine": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_graph_frozen_mean_of_radius": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_graph_gradient_C1": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_graph_hessian_holder": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_graph_smooth_of_radius": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_graph_strong_ae": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_inner": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_modulus_equality_iff": [
+   3
+  ],
+  "Crossing.Contact.convex_min_normals": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_quadratic_support": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_rank_mean": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_raw_variation": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_regular": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_shape_lower": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_smooth_levels": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_smooth_sequence": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_translate_equality": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.core_displacement": [
+   2,
+   4
+  ],
+  "Crossing.Contact.core_slope_inball": [
+   2,
+   4
+  ],
+  "Crossing.Contact.correlation_error_bound": [
+   4
+  ],
+  "Crossing.Contact.correlation_nonneg_of_balance": [
+   2,
+   4
+  ],
+  "Crossing.Contact.correlation_self_eq": [
+   2,
+   4
+  ],
+  "Crossing.Contact.coupling_bregman_nonneg": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.coupling_differentiable_ae": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.coupling_error_of_atlas": [
+   4
+  ],
+  "Crossing.Contact.coupling_linear_identity": [
+   2,
+   4
+  ],
+  "Crossing.Contact.coupling_moving_limit": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.cross_midpoint_increment_le": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.defect_realized_compactness": [
+   2,
+   4
+  ],
+  "Crossing.Contact.displacement_average_ultrafilter": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.displacement_dirac_of_products": [
+   2,
+   4
+  ],
+  "Crossing.Contact.displacement_subprobability_of_products": [
+   2,
+   4
+  ],
+  "Crossing.Contact.dropBoundary": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.energy_asymmetry_of_top": [
+   2,
+   4
+  ],
+  "Crossing.Contact.energy_congr_ae": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.energy_eq_real": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.energy_gap_identity": [
+   2,
+   4
+  ],
+  "Crossing.Contact.energy_le_liminf_of_symmDiff": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.energy_quadratic_iff_local_gap": [
+   2,
+   4
+  ],
+  "Crossing.Contact.envelope_greatest": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.envelope_radius_le": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.envelope_regular_of_charts": [],
+  "Crossing.Contact.equality_body_reduction": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.equality_convex_body": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.equality_defect_sequence": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.equality_translate": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.equality_zero_test": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_bounded_competitor": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_bounded_replacement": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_bregman_majorant": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_cap_test": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_collar_center_of_density_approx": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_convex_min": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.exists_displacement_inclusion": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_layerCutoff": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_layer_flux_approx": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_lifted_extension": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_moment_replacement": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_nested_slope_cover": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_outer_flux": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_rank_kernel": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.exists_small_calibrated_defect": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_weak_inverse": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exterior_moment_of_flux": [
+   2,
+   4
+  ],
+  "Crossing.Contact.fixed_target_defects_strong": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.fixed_transport_defect": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.flatTranslations": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.flatTranslations_geometry": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.forward_transport_bound": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.frozen_affine_bound": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.gap_attained_first_moment": [
+   2,
+   4
+  ],
+  "Crossing.Contact.gap_congr_source": [
+   4
+  ],
+  "Crossing.Contact.gap_le_iff_forall_couplings": [
+   2,
+   4
+  ],
+  "Crossing.Contact.gap_profile_of_bounded": [
+   2,
+   4
+  ],
+  "Crossing.Contact.gap_uniform_separation": [
+   2,
+   4
+  ],
+  "Crossing.Contact.geometric_support_gap_of_stationary": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.geometric_tangent_graphs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.global_comparison_of_atlas": [
+   4
+  ],
+  "Crossing.Contact.graphFlatten_sq": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graph_below_gap": [
+   4
+  ],
+  "Crossing.Contact.heavy_contact": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.horizontal_product_limit": [
+   2,
+   4
+  ],
+  "Crossing.Contact.inner_spheres_of_cap_spread": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.integrableOn_id_of_potential": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.integral_linearCost_le_secantCost": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.integral_min_translation_affine": [
+   3
+  ],
+  "Crossing.Contact.integral_min_translation_endpoint": [
+   3
+  ],
+  "Crossing.Contact.integral_min_translation_increment": [
+   3
+  ],
+  "Crossing.Contact.integral_translation_eq_iff_flat": [
+   3
+  ],
+  "Crossing.Contact.interior_displacement_rate_of_transport": [
+   2,
+   4
+  ],
+  "Crossing.Contact.inverse_test_integral": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.inverse_transport_bound": [
+   4
+  ],
+  "Crossing.Contact.layer_budget_norm": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_flux_paired": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_flux_passage": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_flux_smooth": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_graph_derivative": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_graph_error": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_graph_integral": [
+   2,
+   4
+  ],
+  "Crossing.Contact.level_patch": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.lifted_correlation_graphs": [
+   4
+  ],
+  "Crossing.Contact.lifted_depth": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lifted_directional": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lifted_inverse": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lifted_near": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lifted_supply": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lifted_weight": [
+   2,
+   4
+  ],
+  "Crossing.Contact.linearCost_shift_le": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.localWeakDisplacement_of_weakInverse": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.local_lower_power_counterexample": [
+   2
+  ],
+  "Crossing.Contact.local_sharp_asymmetry_exponent": [
+   2
+  ],
+  "Crossing.Contact.lowerChartOn_of_source_trace": [
+   2,
+   4
+  ],
+  "Crossing.Contact.maps_of_coupling_graphs": [
+   4
+  ],
+  "Crossing.Contact.maximize_coupling_first_moment": [
+   2,
+   4
+  ],
+  "Crossing.Contact.mean_zero_tests_of_variation": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.measurable_energy_iff_first_moment_gap": [
+   2,
+   4
+  ],
+  "Crossing.Contact.mem_flatTranslations_iff": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.minimizer_bregman_equality": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.minimizer_iff_flat_translation": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.minimizer_profile": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.modulusResidual": [
+   3
+  ],
+  "Crossing.Contact.modulusResidual_minimizes_integral": [
+   3
+  ],
+  "Crossing.Contact.modulusResidual_translation_difference": [
+   3
+  ],
+  "Crossing.Contact.modulus_support": [
+   3
+  ],
+  "Crossing.Contact.modulus_translate_equality_iff_flat": [
+   3
+  ],
+  "Crossing.Contact.moment_defect_selection": [
+   2,
+   4
+  ],
+  "Crossing.Contact.motion_of_attained": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.normalVariation_perimeter": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.outerHeight_collar_integral": [
+   2,
+   4
+  ],
+  "Crossing.Contact.pairMoment_difference_le": [
+   2
+  ],
+  "Crossing.Contact.pairMoment_sq_pos": [
+   2
+  ],
+  "Crossing.Contact.pairMoment_translate": [
+   2
+  ],
+  "Crossing.Contact.perimeter_congr_ae": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.perimeter_le_of_gap_le": [
+   2,
+   4
+  ],
+  "Crossing.Contact.perimeter_lt_top_of_energy_lt_top": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.perturbed_maximizer": [
+   4
+  ],
+  "Crossing.Contact.potential_bddBelow": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.potential_body_bound": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.power_oscillation_of_frozen_mean": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.prescribed_of_concave_tests": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.rankDiff_gap": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rankDiff_pressure_ae": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rankDiff_slope": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rankDiff_tangent_drift": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rankFlux_barrier": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_center_pair": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_dyadic_integral": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_integrated_barrier": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_tangent_data": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.realized_transport_alignment": [
+   2,
+   4
+  ],
+  "Crossing.Contact.reciprocal_integral_bound": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.reciprocal_integral_eq": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.reflected_trace": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.replacement_symmDiff": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.secantCost_to_linear": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.sharpQuadratic_bregman": [
+   3
+  ],
+  "Crossing.Contact.sharpQuadratic_uniform": [
+   3,
+   4
+  ],
+  "Crossing.Contact.sharp_coefficient_of_global": [
+   3
+  ],
+  "Crossing.Contact.shear_apply": [
+   2
+  ],
+  "Crossing.Contact.shear_asymmetry_lower": [
+   2
+  ],
+  "Crossing.Contact.shear_energy_upper": [
+   2
+  ],
+  "Crossing.Contact.shear_pair_cancel": [
+   2
+  ],
+  "Crossing.Contact.shear_pair_perimeter": [
+   2
+  ],
+  "Crossing.Contact.shear_pair_potential": [
+   2
+  ],
+  "Crossing.Contact.shear_preserving": [
+   2
+  ],
+  "Crossing.Contact.shear_symmDiff_linear": [
+   2
+  ],
+  "Crossing.Contact.short_chord_fourth": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signedSupport_displacement_average_le": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signedSupport_gradient_outer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signedSupport_zero_iff": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signedTrace_ae": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signedTrace_convex": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.slope_of_charts": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.small_square_obstruction": [
+   2,
+   4
+  ],
+  "Crossing.Contact.smooth_local_potential": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.squareCost_le_bregman_of_modulus": [
+   3
+  ],
+  "Crossing.Contact.squareCost_target_congr_ae": [
+   3
+  ],
+  "Crossing.Contact.squareCost_translate": [
+   3
+  ],
+  "Crossing.Contact.square_failure_of_no_constant": [
+   2,
+   4
+  ],
+  "Crossing.Contact.square_rate_of_quadratic_support": [
+   2,
+   4
+  ],
+  "Crossing.Contact.stationary_convex_boundary_extension": [
+   2,
+   4
+  ],
+  "Crossing.Contact.stationary_convex_min_completion": [
+   4
+  ],
+  "Crossing.Contact.stationary_direction_zero": [
+   4
+  ],
+  "Crossing.Contact.stationary_gap_nonneg_first_moment": [
+   4
+  ],
+  "Crossing.Contact.stationary_square_gap": [
+   4
+  ],
+  "Crossing.Contact.stationary_square_graph": [
+   4
+  ],
+  "Crossing.Contact.stationary_square_map": [
+   4
+  ],
+  "Crossing.Contact.stationary_translate_graph": [
+   4
+  ],
+  "Crossing.Contact.stationary_zero_translate": [
+   4
+  ],
+  "Crossing.Contact.stress_cancel_excess": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.stress_integral_lipschitz_test": [],
+  "Crossing.Contact.strict_global_unique": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.tangentHeight_regular": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.trace_control": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.translate_balance_of_bounded_comparison": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.uniform_local_loss": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.uniform_normal_margin": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.upper_at": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.varying_comparison": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.weighted_collar_test_of_trace": [
+   2,
+   4
+  ],
+  "Crossing.Contact.weighted_velocity": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.double_transport_of_plan": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.metric_of_coordinate": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.MetricOT.compare_frame": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.X": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.adm": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.asymmetry": [
+   2,
+   4
+  ],
+  "Crossing.Model.body": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.bregman": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.center": [
+   3
+  ],
+  "Crossing.Model.convexMin": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.correlation": [
+   2,
+   4
+  ],
+  "Crossing.Model.coupling": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.divField": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.energy": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.finitePerimeter": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.gap": [
+   2,
+   4
+  ],
+  "Crossing.Model.linearCost": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.minimizer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.normal": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.perimeter": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.perimeterIn": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.potential": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.profile": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Model.squareCost": [
+   3
+  ],
+  "Crossing.Model.stationary": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.test": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.translate": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Model.uniform": [
+   3,
+   4
+  ],
+  "Crossing.OT.DotOptimal.bounded_graphs": [
+   4
+  ],
+  "Crossing.OT.DotOptimal.graphs": [
+   4
+  ],
+  "Crossing.Papers.EuclideanDrops.drops": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Papers.EuclideanDrops.quadratic_cost": [
+   3
+  ],
+  "Crossing.Papers.EuclideanDrops.shape": [
+   2
+  ],
+  "Crossing.Papers.EuclideanDrops.shape_of_quadratic_support": [
+   2
+  ],
+  "Crossing.Papers.EuclideanDrops.stationary": [
+   4
+  ],
+  "PaperIV4.alpha_congr": [
+   2,
+   4
+  ],
+  "PaperIV4.drops": [
+   1,
+   2,
+   3
+  ],
+  "PaperIV4.gamma_congr": [
+   2,
+   4
+  ],
+  "PaperIV4.gamma_max": [
+   2,
+   4
+  ],
+  "PaperIV4.min_iff": [
+   1,
+   2,
+   3
+  ],
+  "PaperIV4.profile_all": [
+   1,
+   2,
+   3
+  ],
+  "PaperIV4.quadratic_cost": [
+   3
+  ],
+  "PaperIV4.representatives": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "PaperIV4.shape": [
+   2
+  ],
+  "PaperIV4.stationary": [
+   4
+  ],
+  "PaperIV4.stationary_classes": [
+   4
+  ],
+  "PaperIV4.translate_congr": [
+   1,
+   2,
+   3
+  ],
+  "PaperIV4.zero_shift": [
+   2
+  ],
+  "PaperIV5.X": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "PaperIV5.body": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "PaperIV5.pot": [
+   1,
+   2,
+   3
+  ],
+  "PaperIV5.P": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "PaperIV5.perimeter_test": [],
+  "PaperIV5.energy": [
+   1,
+   2,
+   3
+  ],
+  "PaperIV5.profile": [
+   1,
+   2,
+   3
+  ],
+  "PaperIV5.minimizing_body": [
+   2,
+   3
+  ],
+  "PaperIV5.plan": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "PaperIV5.breg": [
+   1,
+   2
+  ],
+  "PaperIV5.alpha": [
+   2,
+   4
+  ],
+  "PaperIV5.shifts": [
+   1,
+   3
+  ],
+  "PaperIV5.drops_check": [
+   1
+  ],
+  "PaperIV5.gamma_check": [
+   2,
+   4
+  ],
+  "PaperIV5.workSet": [
+   2,
+   4
+  ],
+  "PaperIV5.gamma": [
+   2,
+   4
+  ],
+  "PaperIV5.moment": [
+   2,
+   4
+  ],
+  "PaperIV5.moment_iff": [
+   2,
+   4
+  ],
+  "PaperIV5.shape_check": [
+   2
+  ],
+  "PaperIV5.quadratic_check": [
+   3
+  ],
+  "PaperIV5.sharp_check": [
+   3
+  ],
+  "PaperIV5.residual": [
+   3
+  ],
+  "PaperIV5.subtract_eq": [
+   3
+  ],
+  "PaperIV5.profile_finite": [
+   3
+  ],
+  "PaperIV5.t2": [
+   3
+  ],
+  "PaperIV5.stationary_check": [
+   4
+  ],
+  "PaperIV5.bounded_target_check": [
+   4
+  ],
+  "Crossing.Contact.geometric_normal": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.geometry_atlas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.geometric_gauss": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signed_ball_lower": [
+   2,
+   4
+  ],
+  "Crossing.Contact.QuadraticSupport.outer_ball": [
+   2,
+   4
+  ],
+  "Crossing.Contact.bend_upper": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.P_contract_sq": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.quadratic_support_lipschitz": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.quadratic_slope_local": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.quadratic_of_tests": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.ray_test_jet": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.support_closed": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.extend_lipschitz": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.arc_of_ray": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.transverse_of_support": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.boundary_factor_bounds": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.normal_on_obstacle": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.stress_of_atlas": [
+   4
+  ],
+  "Crossing.Contact.stress_integral_smooth_test": [
+   4
+  ],
+  "Crossing.Contact.flux_from_trace": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.NormalData.outer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.pairing_integral_limit": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.compact_observable_limit": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.reciprocal_flux_difference": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.smooth_normal_lift": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.roof_support": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.slope_data": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.transport_identities": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.core_of_ae": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Alex.borel_hessian": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Alex.gradient_eq_of_support": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.paired_identities": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.volume_image": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.double_transport": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Jacobian.TransportConclusion.backward_push": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.MetricOT.recover_inverse": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.MetricOT.conjugate_forward": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.MetricOT.loss_change": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.MetricOT.trace_change": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.inverse_perimeter_limit": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.perimeter_test_bounded": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.calibrate_normal": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.smooth_gradient_psd": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.gradient_norm_le_lip": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.forward_stress_limit": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.coupling_of_push": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.coupling_of_quadratic_error": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.realized_nonneg": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.potential_energy_tight": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_of_two_sided_approximation": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_selection": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.energy_le_liminf_of_ae": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.cost_le_liminf_of_ae": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.exists_capBlend_estimate": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_capCutoff": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.cap_layer_retained": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.cap_volume_pos": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.halfwidth_of_loss": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.rolling_support_contact": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.inner_spheres_of_support": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.inner_spheres_lipschitz": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.inner_spheres_normal": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signedGradient_ae": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signedGradient_at_chart": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.normalVariation_weighted_rate": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.normalVariation_integral": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_calibration_scale": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.perimeter_squeeze": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.calibration_transfer": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.variation_repair_of_energy_limit": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.repair_difference_quotient": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.eventually_variation_tilt": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.support_tilt_sq": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.eventually_variation_enclosure": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.variation_frontier_collar": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.radial_potential_bound": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.repair_energy_control": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.concave_growth_of_unit_bound": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signedSupport_sublevel_subset_variation": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.rolling_area_formula": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signed_tube_lipschitz": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signed_normal_ae_pair": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_min_boundary_classical": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_pressure_gap": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rankDiff_drift": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graphSlopeFlux_remainder": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_axis_ae": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rankProfile_large": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rankProfile_lip": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_inner_cost": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_outer_cost": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rankFlux_trace": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_norm_diff": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_shift_integral": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.rank_double_integral": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.frozen_affine_residual": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.frozen_mean_add_linear": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.frozen_mean_error": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.frozen_trace_change": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.frozen_taylor": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graphDQ_mean": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graphDQ_affine": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_graph_frozen_at": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_graph_frozen_uniform_of_radius": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.kernel_deriv": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.RadialUnit.trace_moment": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.radial_pair_error": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.radial_ibp": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.derivative_of_affine_scales": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.contDiffOn_of_affine_scales": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.power_oscillation_of_affine": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.holder_of_power_oscillations": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graph_level_of_classical": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graph_pde_smooth": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.convex_min_graph_classical_of_gradient": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.contDiffOn_of_interior_scales": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.GraphPDE.column": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graphColumn_hasFDerivAt": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graph_pde_jet": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graph_jet_of_holder": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.interiorJet_of_C2": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.graph_jet_step": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.level_shape_stationary": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.level_curvature_extension": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.continuousOn_convex_sublevel_integral": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_level_null": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.levelTilt_gradient": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.tilt_field_radial": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.select_convex_tube": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.signed_moll_euler_bound": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.moll_hasFDerivAt_integral": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.tube_gauss_limit": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.tube_gauss_step": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.tubeLevel_residual": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.tubeLevel_smooth_strict": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.approx_stress_integral": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.reciprocal_scalar_bound": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.defect_plan": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.integral_secantCost_tendsto": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.linearCost_le_secantCost": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.continuous_volumeReal_inter_closedBall": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_small_ball_shell": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.ballFill_shell_volume_le": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.ballFill_perimeter": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_fill_center": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.outside_volume_tendsto": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.splice_second_marginal": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.splice_coupling": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.OT.rewire_near": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.OT.rewire_probability": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.all_plans_upper": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.exists_small_defect": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.equality_small_defect": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.interior_slopes_of_push": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.envelope_slope_chord_le": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.envelope_slope_tight": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.subgradient_bound_of_directional_mass": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.inverse_loss_controls_test": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.displacement_test_defect": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.inner_test_defect": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.LipSmoothing.outer_pairings": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.WeakInverse.bounded_target": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.MetricOT.root_cut_gap": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.MetricOT.root_excess_le": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.metric_root_control": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.inverse_cost_controls": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.uniform_root_control": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.rootControl_mono": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.inverse_derivative_on_image": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.derivative_lower_of_antilipschitz": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.displacement_average_deriv": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.displacement_average_local": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.bregman_lower_of_midpoint_gap": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.strict_sets_eq_of_bregman_zero": [
+   1,
+   2,
+   3
+  ],
+  "Crossing.Contact.centered_quadratic_translate": [
+   3
+  ],
+  "Crossing.Contact.centered_inner_integral_zero": [
+   3
+  ],
+  "Crossing.Contact.volume_le_squareCost_of_separation": [
+   3
+  ],
+  "Crossing.Contact.sharpQuadratic_gradient": [
+   3,
+   4
+  ],
+  "Crossing.Contact.real_energy_of_linear_comparison": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.integral_bregmanCost": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.correlationPrice_integral": [
+   2,
+   4
+  ],
+  "Crossing.Contact.norm_potential": [
+   2,
+   4
+  ],
+  "Crossing.Contact.gap_nonneg_first_moment": [
+   2,
+   4
+  ],
+  "Crossing.Contact.tubeLevel_quadratic_support": [
+   2,
+   4
+  ],
+  "Crossing.Jacobian.inverse_bound_of_quadratic_form": [
+   2,
+   4
+  ],
+  "Crossing.Jacobian.envelope_slope_deriv_lower": [
+   2,
+   4
+  ],
+  "Crossing.Contact.smooth_sequence_in_collar_with": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_center_of_density_approx": [
+   2,
+   4
+  ],
+  "Crossing.Contact.InteriorDisplacementRate.translated_test": [
+   2,
+   4
+  ],
+  "Crossing.Contact.smooth_test_direction": [
+   2,
+   4
+  ],
+  "Crossing.Contact.smooth_core_displacement": [
+   2,
+   4
+  ],
+  "Crossing.Contact.DisplacementProductLimit.core_uniform": [
+   2,
+   4
+  ],
+  "Crossing.Contact.DisplacementProductLimit.inverse_uniform": [
+   2,
+   4
+  ],
+  "Crossing.Contact.monotone_graph_uniform": [
+   2,
+   4
+  ],
+  "Crossing.Contact.roof_transport_core_control": [
+   2,
+   4
+  ],
+  "Crossing.Contact.DisplacementProductLimit.roof_strong": [
+   2,
+   4
+  ],
+  "Crossing.Contact.transport_core_graph_control": [
+   2,
+   4
+  ],
+  "Crossing.Contact.transport_backward_support": [
+   2,
+   4
+  ],
+  "Crossing.Contact.aligned_transport_family": [
+   2,
+   4
+  ],
+  "Crossing.Contact.convex_min_collar_transport_core": [
+   2,
+   4
+  ],
+  "Crossing.Contact.positive_mass_ball": [
+   2,
+   4
+  ],
+  "Crossing.Contact.uniform_mass_ball": [
+   2,
+   4
+  ],
+  "Crossing.Contact.vague_directional_tendsto": [
+   2,
+   4
+  ],
+  "Crossing.Contact.horizontalConstant_of_unit": [
+   2,
+   4
+  ],
+  "Crossing.Contact.translate_mixture_ae": [
+   2,
+   4
+  ],
+  "Crossing.Contact.translate_mixture_dirac": [
+   2,
+   4
+  ],
+  "Crossing.Contact.gap_small_asymmetry_of_perimeter": [
+   2,
+   4
+  ],
+  "Crossing.Contact.gap_interior_test": [
+   4
+  ],
+  "Crossing.Contact.gap_zero_iff_translate": [
+   4
+  ],
+  "Crossing.Contact.SquareFailure.calibrate_with": [
+   2,
+   4
+  ],
+  "Crossing.Contact.CalibratedFailure.scale_limit": [
+   2,
+   4
+  ],
+  "Crossing.Contact.form_le_trace_mul_inverse": [
+   2,
+   4
+  ],
+  "Crossing.Contact.TransportDefect.chart_trace": [
+   2,
+   4
+  ],
+  "Crossing.Contact.InverseExcess.trace_of_chart": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_thin_core": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_core_compact": [
+   2,
+   4
+  ],
+  "Crossing.Contact.weighted_collar_test_of_stationary": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_mixed_smooth_center": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_center_of_mixed_approx": [
+   2,
+   4
+  ],
+  "Crossing.Contact.mixedSlope_budget": [
+   2,
+   4
+  ],
+  "Crossing.Contact.halfChord_square_le": [
+   2,
+   4
+  ],
+  "Crossing.Contact.mixedSlope_continuous": [
+   2,
+   4
+  ],
+  "Crossing.Contact.halfChord_integrated": [
+   2,
+   4
+  ],
+  "Crossing.Contact.halfChord_fubini": [
+   2,
+   4
+  ],
+  "Crossing.Contact.InteriorSlopeCover.aligned_test": [
+   2,
+   4
+  ],
+  "Crossing.Contact.QuadraticWeakTest.change_center": [
+   2,
+   4
+  ],
+  "Crossing.Contact.weak_mixedSlope_budget": [
+   2,
+   4
+  ],
+  "Crossing.Contact.bounded_moll_tendsto_ae": [
+   2,
+   4
+  ],
+  "Crossing.Contact.displacement_boundary_test": [
+   2,
+   4
+  ],
+  "Crossing.Contact.inverse_boundary_test": [
+   2,
+   4
+  ],
+  "Crossing.Contact.QuadraticWeakTest.approx": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_amplitude": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_two_point": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_scale": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_stationary_law": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collarWeight_gradient": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collarWeight_bounds": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_relative_trace": [
+   2,
+   4
+  ],
+  "Crossing.Contact.relative_trace_bound": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_weighted_error": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_relative_weight": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_pair_lip": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_passage_of_chord": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_local_square_integrable": [
+   2,
+   4
+  ],
+  "Crossing.Contact.collar_trunc_at_median": [
+   2,
+   4
+  ],
+  "Crossing.Contact.signed_layer_band": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.layer_integral_gap": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.compact_trace_smul_bound": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.norm_extension_collar": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.convex_flux_trace": [
+   2,
+   4
+  ],
+  "Crossing.Contact.signedSupport_of_outer_inclusion": [
+   2,
+   4
+  ],
+  "Crossing.Contact.exists_outer_amplitude": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lifted_tilt": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lifted_forward": [
+   2,
+   4
+  ],
+  "Crossing.Contact.liftedDist_triangle": [
+   2,
+   4
+  ],
+  "Crossing.Contact.liftedDist_comm": [
+   2,
+   4
+  ],
+  "Crossing.Contact.liftedCone_slope": [
+   2,
+   4
+  ],
+  "Crossing.Contact.liftedCone_bound": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lifted_secant": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lifted_jet": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layerMoll_deriv": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layerMoll_value": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layerMoll_limit_deriv": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layerMoll_limit": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_budget_direction": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_budget_derivative": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_budget_gap": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layerFluxDensity_le": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layerFluxDensity_eq": [
+   2,
+   4
+  ],
+  "Crossing.Contact.LayerFluxPair.majorant": [
+   2,
+   4
+  ],
+  "Crossing.Contact.LayerFluxPair.slack": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_budget_relative": [
+   2,
+   4
+  ],
+  "Crossing.Contact.signed_layer_error": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "Crossing.Contact.layer_graph_measurable": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_flux_scalar": [
+   2,
+   4
+  ],
+  "Crossing.Contact.layer_relative_absorb": [
+   2,
+   4
+  ],
+  "Crossing.Contact.shear_core": [
+   2
+  ],
+  "Crossing.Contact.shear_core_margin": [
+   2
+  ],
+  "Crossing.Contact.shear_abs_det": [
+   2
+  ],
+  "Crossing.Contact.shear_directions": [
+   2
+  ],
+  "Crossing.Contact.power_two_obstruction": [
+   2
+  ],
+  "Crossing.Contact.shear_admissible": [
+   2
+  ],
+  "Crossing.Contact.compact_couplings_of_finite_volume": [
+   2,
+   4
+  ],
+  "Crossing.Contact.lowerSemicontinuousOn_correlation_deficit": [
+   2,
+   4
+  ],
+  "Crossing.Contact.outsideNorm_tendsto": [
+   2,
+   4
+  ],
+  "Crossing.Contact.sharpened_gradient": [
+   4
+  ],
+  "Crossing.OT.dot_quadratic_identity": [
+   4
+  ],
+  "Crossing.OT.DotOptimal.restrict": [
+   4
+  ],
+  "Crossing.OT.liftFirst_return": [
+   4
+  ],
+  "Crossing.OT.dotOptimal_of_lift": [
+   4
+  ],
+  "OrderedProjection.Tuple": [],
+  "OrderedProjection.erase": [],
+  "OrderedProjection.projection": [],
+  "OrderedProjection.cost": [],
+  "OrderedProjection.ratio": [],
+  "OrderedProjection.D": [],
+  "OrderedProjection.grid_ratio": [],
+  "OrderedProjection.fiber": [],
+  "OrderedProjection.fiber_nonempty": [],
+  "OrderedProjection.boundary": [],
+  "OrderedProjection.consecutive": [],
+  "OrderedProjection.two_faces": [],
+  "OrderedProjection.consecutive_faces": [],
+  "OrderedProjection.faces": [],
+  "OrderedProjection.faces_lower": [],
+  "OrderedProjection.faces_equal": [],
+  "PaperIV51.divAmbient": [
+   1,
+   4
+  ],
+  "PaperIV51.unitNormal": [
+   1,
+   4
+  ],
+  "PaperIV51.smoothLevels": [
+   1,
+   4
+  ],
+  "PaperIV51.stationary_geometry_iff": [
+   4
+  ],
+  "PaperIV51.stationary_iff": [],
+  "PaperIV51.supportOffset": [
+   1
+  ],
+  "PaperIV51.pressure": [
+   1
+  ],
+  "PaperIV51.pressure_eq": [],
+  "PaperIV51.supporting": [
+   1
+  ],
+  "PaperIV51.rolling": [
+   1
+  ],
+  "PaperIV51.plane": [
+   1
+  ],
+  "PaperIV51.depth": [
+   1
+  ],
+  "PaperIV51.graphPoint": [
+   1
+  ],
+  "PaperIV51.graphCurvature": [
+   1
+  ],
+  "PaperIV51.graphRegularity": [
+   1
+  ],
+  "PaperIV51.levelRegularity": [
+   1
+  ],
+  "PaperIV51.drop_boundary_iff": [
+   1
+  ],
+  "PaperIV51.drops_expanded": [
+   1
+  ],
+  "PaperIV51.stationary_expanded": [
+   4
+  ],
+  "PaperIV51.bounded_target_expanded": [
+   4
+  ]
+ },
+ "all_proof_nodes": 3217,
+ "all_local_modules": 681,
+ "all_anchors": 673,
+ "direct_anchors": 649
+}

@@ -1,0 +1,12 @@
+CrossingQuestion.Family	CrossingQuestion	def	
+CrossingQuestion.pathEdge	CrossingQuestion	def	
+CrossingQuestion.ContainsPath	CrossingQuestion	def	CrossingQuestion.Family CrossingQuestion.pathEdge
+CrossingQuestion.ex	CrossingQuestion	def	CrossingQuestion.ContainsPath CrossingQuestion.Family
+CrossingQuestion.HasConstant	CrossingQuestion	def	CrossingQuestion.ex
+CrossingQuestion.ProjectionConjecture	CrossingQuestion	def	CrossingQuestion.HasConstant OrderedProjection.D
+OrderedProjection.D	OrderedProjection	def	OrderedProjection.ratio OrderedProjection.Tuple
+OrderedProjection.Tuple	OrderedProjection	def	
+OrderedProjection.ratio	OrderedProjection	def	OrderedProjection.Tuple OrderedProjection.cost
+OrderedProjection.cost	OrderedProjection	def	OrderedProjection.Tuple OrderedProjection.projection
+OrderedProjection.projection	OrderedProjection	def	OrderedProjection.Tuple OrderedProjection.erase
+OrderedProjection.erase	OrderedProjection	def	OrderedProjection.Tuple

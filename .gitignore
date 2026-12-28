@@ -1,0 +1,8 @@
+.lake/
+local-check/
+/*.olean
+/*.ilean
+/*.olean.*
+/graph.tsv
+/question-graph.tsv
+__pycache__/
