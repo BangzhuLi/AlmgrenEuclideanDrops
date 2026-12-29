@@ -95,7 +95,7 @@ theorem rank_trace_ball (hY : LocallyLipschitz Y) (h0 : ∀ x, R ≤ ‖x‖ →
     filter_upwards [hz] with x hx
     change dist x 0 ≠ R at hx
     rw [mem_ball,mem_closedBall]
-    exact propext (lt_iff_le_and_ne.trans (and_iff_left hx))
+    exact (lt_iff_le_and_ne.trans (and_iff_left hx))
   rw [setIntegral_congr_set he]
   rw [setIntegral_eq_integral_of_forall_compl_eq_zero]
   · exact (rank_trace_integral hY h0).2

@@ -16,6 +16,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Check comparison targets
+        run: python3 checks/verify.py --source
       - name: Set up Lean and Mathlib
         run: |
           set -eo pipefail
@@ -51,6 +53,7 @@ jobs:
           grep -F 'KERNEL PASS 0 proofs, 6 objects.' question.log
           lake env lean --stdin < checks/Audit.lean.in | tee replay.log
           grep -F 'KERNEL PASS 602 proofs, 71 objects.' replay.log
+          python3 checks/verify.py
           if grep -E 'sorryAx|declaration uses .sorry.|^error:' signatures.log question.log replay.log; then exit 1; fi
       - uses: actions/upload-artifact@v4
         if: always()

@@ -30,7 +30,6 @@ theorem convex_closure_ae (he : Convex ℝ E) : closure E =ᵐ[volume] E := by
     rw [ae_iff]
     simpa using he.addHaar_frontier volume
   filter_upwards [h] with x hx
-  apply propext
   refine ⟨fun h => interior_subset ?_, fun h => subset_closure h⟩
   by_contra h'
   exact hx ⟨h,h'⟩

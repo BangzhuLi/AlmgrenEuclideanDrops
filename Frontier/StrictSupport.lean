@@ -36,7 +36,7 @@ theorem sets_ae_eq_of_diagonal (hk : MeasurableSet K) (he : MeasurableSet E)
   have hn : ∀ᵐ x ∂volume.restrict E, x ∈ K := hm ▸ ae_restrict_mem hk
   have hn' : ∀ᵐ x ∂volume.restrict K, x ∈ E := hm.symm ▸ ae_restrict_mem he
   filter_upwards [(ae_restrict_iff' he).mp hn, (ae_restrict_iff' hk).mp hn'] with x hx hy
-  exact propext ⟨hx,hy⟩
+  exact ⟨hx,hy⟩
 
 end Crossing.Contact
 end

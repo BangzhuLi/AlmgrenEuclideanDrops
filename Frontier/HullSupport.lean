@@ -62,7 +62,6 @@ theorem ae_eq_closure_hull (he : MeasurableSet E) (hp : 0 < volume E)
     exact support_exclusion (h z hz) hz'
   have ha : ∀ᵐ z ∂volume, z ∉ frontier K := ae_iff.mpr (by simpa using hc.addHaar_frontier volume)
   filter_upwards [ha,ae_support_contains he,ae_support_contains he.compl] with z hz hz₁ hz₂
-  apply propext
   exact ⟨fun h' => subset_closure (subset_convexHull ℝ _ (hz₁ h')),fun hk => by
     by_contra he'
     exact hb z (by by_contra hi; exact hz ⟨hk,hi⟩) (hz₂ he')⟩

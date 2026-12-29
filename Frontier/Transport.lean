@@ -23,7 +23,7 @@ theorem core_of_ae {P : X → Prop} (hk : MeasurableSet K) (h : ∀ᵐ x ∂μ.r
       rw [ae_iff]
       simpa only [not_not, ofPred_mem_eq] using hn
     filter_upwards [ha] with x hx
-    exact propext ⟨fun h => h.1, fun h => ⟨h, hx⟩⟩
+    exact ⟨fun h => h.1, fun h => ⟨h, hx⟩⟩
   · intro x hx
     by_contra h'
     exact hx.2 (hN (fun h => h' (h hx.1)))

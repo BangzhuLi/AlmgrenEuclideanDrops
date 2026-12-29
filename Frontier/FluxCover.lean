@@ -58,7 +58,7 @@ theorem weighted_measureReal_le_of_closedBall (hμ : ∀ᵐ x ∂μ, x ∈ S)
       _ ≤ τ (E ∩ S) + ↑ε := hsum
       _ ≤ τ E + ↑ε := add_le_add_left (measure_mono inter_subset_left) _
   have hES : E =ᵐ[μ] E ∩ S := hμ.mono fun _ hx =>
-    propext ⟨fun h => ⟨h,hx⟩, fun h => h.1⟩
+    ⟨fun h => ⟨h,hx⟩, fun h => h.1⟩
   have h : ν.real (E ∩ S) ≤ τ.real E :=
     (ENNReal.toReal_le_toReal (measure_ne_top ν _) (measure_ne_top τ _)).mpr hcover
   rw [flux_weight_real μ ha, flux_weight_real σ hb, ← measureReal_congr hES] at h

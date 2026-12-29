@@ -38,10 +38,9 @@ theorem ae_eq_translate (he : E =ᵐ[volume] F) (a : Model.X n) :
     (fun x => x + a) '' E =ᵐ[volume] (fun x => x + a) '' F := by
   have h : ∀ᵐ z ∂volume, z ∈ E ↔ z ∈ F := by
     filter_upwards [he] with z hz
-    exact iff_of_eq hz
+    exact hz
   filter_upwards [(measurePreserving_add_right volume (-a)).quasiMeasurePreserving.ae h]
     with x hx
-  apply propext
   rw [mem_shift_iff,mem_shift_iff]
   exact hx
 

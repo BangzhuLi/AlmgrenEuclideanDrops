@@ -65,7 +65,6 @@ theorem translate_mixture_ae (hk : MeasurableSet K) (hf : MeasurableSet F)
   refine ⟨h₁,?_⟩
   filter_upwards [(ae_ae_comm (p := fun y u => y ∈ F ↔ y-u ∈ K) hmeas).mp h₂] with u hu
   filter_upwards [hu] with y hy
-  apply propext
   rw [hy]
   exact ⟨fun hK => ⟨y-u,hK,sub_add_cancel y u⟩, by rintro ⟨x,hx,rfl⟩; simpa⟩
 

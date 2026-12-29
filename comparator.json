@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AlmgrenDrops.drops_expanded",
+    "AlmgrenDrops.shape_check",
+    "AlmgrenDrops.quadratic_check",
+    "AlmgrenDrops.sharp_check",
+    "AlmgrenDrops.stationary_expanded",
+    "AlmgrenDrops.bounded_target_expanded"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

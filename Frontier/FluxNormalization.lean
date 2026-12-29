@@ -39,7 +39,7 @@ theorem projected_flux (hn : 1 ≤ n) (hk : Model.body K) (hr : 0 < r)
   have hm : σ.real A = σ.real (closedBall p t) := by
     apply measureReal_congr
     filter_upwards [hsup] with y hy
-    exact propext (and_iff_right hy)
+    exact (and_iff_right hy)
   have hpr := prism_flux hk hr hs hp hg hnrm hc inter_subset_left hsub
   have hi : IntegrableOn (fun y => inner ℝ (N y) u) A σ := by
     have hsub' : A ⊆ skin K := by

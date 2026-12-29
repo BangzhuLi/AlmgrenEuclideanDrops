@@ -43,7 +43,7 @@ theorem implicit_ray_deriv {G : ℝ × ℝ → ℝ} {θ : ℝ} (hg : ContDiffAt 
     ∃ r : ℝ → ℝ, r 0 = θ ∧ ContDiffAt ℝ 2 r 0 ∧ ∀ᶠ t in 𝓝 (0:ℝ), G (t,r t) = 0 := by
   have hs : HasFDerivAt (fun s => G (0,s))
       (fderiv ℝ G (0,θ) ∘L ContinuousLinearMap.inr ℝ ℝ ℝ) θ :=
-    (hg.hasStrictFDerivAt (by decide)).hasFDerivAt.comp θ
+    (hg.hasStrictFDerivAt_fderiv (by decide)).hasFDerivAt.comp θ
       (ContinuousLinearMap.inr ℝ ℝ ℝ).hasFDerivAt
   rw [hs.hasDerivAt.deriv] at hvert
   exact implicit_ray hg hzero hvert

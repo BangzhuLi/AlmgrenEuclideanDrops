@@ -37,7 +37,7 @@ theorem implicit_scalar_unique {E : Type*} [NormedAddCommGroup E] [NormedSpace �
       (∀ᶠ q in 𝓝 (a,b), F q = 0 ↔ s q.1 = q.2) := by
   have hline : HasDerivAt (fun t => (a,t)) (0, (1 : ℝ)) b :=
     ((hasFDerivAt_const (𝕜 := ℝ) a b).prodMk (hasFDerivAt_id (𝕜 := ℝ) b)).hasDerivAt
-  have hd := (hF.hasStrictFDerivAt hk).hasFDerivAt.comp_hasDerivAt b hline
+  have hd := (hF.hasStrictFDerivAt_fderiv hk).hasFDerivAt.comp_hasDerivAt b hline
   change deriv (F ∘ (fun t => (a,t))) b ≠ 0 at hvert
   rw [hd.deriv] at hvert
   have hi : (fderiv ℝ F (a,b) ∘L ContinuousLinearMap.inr ℝ E ℝ).IsInvertible :=

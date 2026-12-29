@@ -48,8 +48,8 @@ theorem convex_min_ae_bounded (hn : 1 ≤ n) (hv : 0 < v)
   let F := E ∩ closure T
   have hEF : E =ᵐ[volume] F := by
     filter_upwards [hET] with x hx
-    change (x ∈ E) = (x ∈ E ∩ closure T)
-    exact propext ⟨fun h => ⟨h,subset_closure (hx ▸ h)⟩,fun h => h.1⟩
+    change (x ∈ E) ↔ (x ∈ E ∩ closure T)
+    exact ⟨fun h => ⟨h,subset_closure (hx.mp h)⟩,fun h => h.1⟩
   have hF : Model.adm v F := by
     refine ⟨hv,⟨hf.2.1.1.inter isClosed_closure.measurableSet,?_⟩,?_⟩
     · rw [← perimeter_congr_ae hEF]
