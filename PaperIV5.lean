@@ -203,7 +203,7 @@ theorem bounded_target_check (hn : 2 ≤ n) (hg : ContDiff ℝ 2 g)
   let B := toMeasurable volume E ∩ closure E
   have e : B =ᵐ[volume] E := by
     have h' := ae_eq_set_inter he.toMeasurable_ae_eq
-      (show closure E =ᵐ[volume] closure E from EventuallyEq.rfl)
+      (show closure E =ᵐ[volume] closure E from EventuallyEqSet.rfl)
     rw [Set.inter_eq_left.mpr (show E ⊆ closure E from subset_closure)] at h'
     exact h'
   have hB : MeasurableSet B :=

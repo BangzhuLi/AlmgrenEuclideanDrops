@@ -123,7 +123,7 @@ theorem sharp_coefficient_of_global {n : ℕ}
       le_iInf fun hT => hglobalK.2.2.2 T hT)
   refine ⟨g,K,E,hg,hmin.1,hglobalK,hE,?_⟩
   have heq := convex_min_translate_equality hn' hv hpot hmin
-    (show Model.translate K E from ⟨u,Filter.EventuallyEq.rfl⟩)
+    (show Model.translate K E from ⟨u,Filter.EventuallyEqSet.rfl⟩)
   have hcost : Model.bregman g K E = ENNReal.ofReal (m/2) * Model.squareCost K E :=
     sharpQuadratic_bregman hm K E
   rw [hcost, hreal] at heq

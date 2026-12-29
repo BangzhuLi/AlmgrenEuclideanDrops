@@ -7,7 +7,6 @@ permissions:
   contents: read
 jobs:
   check:
-    if: ${{ !startsWith(github.event.head_commit.message, 'Palomar only') }}
     runs-on: ubuntu-latest
     timeout-minutes: 210
     env:
@@ -31,10 +30,10 @@ jobs:
           tail -c 1500 mathlib.log
       - uses: actions/cache/restore@v4
         with:
-          path: .lake/build/lib/lean
-          key: project-436-${{ github.sha }}
+          path: .lake/build
+          key: project-436-ir-${{ github.sha }}
           restore-keys: |
-            project-436-
+            project-436-ir-
       - name: Build the paper and its six verification statements
         run: |
           set -eo pipefail
@@ -43,8 +42,10 @@ jobs:
       - uses: actions/cache/save@v4
         if: always() && hashFiles('build.log') != ''
         with:
-          path: .lake/build/lib/lean
-          key: project-436-${{ github.sha }}
+          path: .lake/build
+          key: project-436-ir-${{ github.sha }}
+      - name: Elaborate the independent statement module
+        run: lake build Challenge
       - name: Check indexed types and replay proof terms
         run: |
           set -eo pipefail
@@ -64,7 +65,8 @@ jobs:
             *.tsv
           if-no-files-found: ignore
   palomar-preflight:
-    if: startsWith(github.event.head_commit.message, 'Palomar')
+    needs: check
+    if: success() && startsWith(github.event.head_commit.message, 'Palomar')
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: ${{ github.repository }}

@@ -1,0 +1,173 @@
+version: "v0.4"
+project:
+  name: "Almgren's Convexity Problem and Sharp Stability for Euclidean Drops"
+  authors: ["Bangzhu Li"]
+  responsible_maintainers: ["Bangzhu Li"]
+  license: "CC-BY-4.0"
+  description: >-
+    At any prescribed positive volume in Euclidean dimension n ≥ 2, consider
+    perimeter plus the integral of a finite convex coercive potential. A
+    minimizer exists and all minimizers are translates of one convex body up
+    to null sets. Its boundary has positive principal curvatures and is
+    C² with locally β-Hölder second derivatives for every 0 < β < 1.
+    The energy excess controls the optimal Bregman transport cost plus a
+    quadratic penalty for symmetric difference modulo translations. The
+    remaining linear comparison has sharp exponent two for each fixed
+    problem. For an m-strongly convex potential, the sharp uniform coefficient
+    of the squared displacement cost is m/2, with a characterization of
+    equality at finite energy. For a convex body with smooth boundary,
+    positive principal curvatures and constant pressure in a convex C² potential, a volume-preserving map invertible
+    modulo null sets realizes the quantitative linear comparison without
+    assuming coercivity.
+classification:
+  arxiv: ["math.AP", "math.OC"]
+  msc2020: ["49Q20", "49Q10", "49Q22"]
+sources:
+  - title: "Almgren's Convexity Problem and Sharp Stability for Euclidean Drops"
+    authors: ["Bangzhu Li"]
+    type: paper
+    id: "https://github.com/BangzhuLi/AlmgrenEuclideanDrops/blob/33d04d67e8e409ecb247524786fd820aa2f04d76/Euclidean-Drops-v5.2.pdf"
+    location: "Paper I v5.2, Theorems 1.1–1.4"
+    relationship: formalizes
+    license: "CC-BY-4.0"
+    note: >-
+      The manuscript and the Lean development evolved together. The pinned
+      paper gives the informal statements and proofs. Section 1.8 describes
+      an independent combinatorial motivation.
+  - title: "Equilibrium shapes for planar crystals in an external field"
+    authors: ["Robert J. McCann"]
+    type: paper
+    id: "https://www.math.toronto.edu/mccann/papers/crystal.pdf"
+    relationship: background
+    note: "The planar problem and the attribution of the convexity question to Almgren."
+  - title: "A two-point function approach to connectedness of drops in convex potentials"
+    authors: ["Guido De Philippis", "Michael Goldman"]
+    type: paper
+    id: "https://doi.org/10.4310/CAG.2022.v30.n4.a4"
+    relationship: background
+    note: "Connectedness of minimizers and its role in the planar case."
+  - title: "A mass transportation approach to quantitative isoperimetric inequalities"
+    authors: ["Alessio Figalli", "Francesco Maggi", "Aldo Pratelli"]
+    type: paper
+    id: "https://doi.org/10.1007/s00222-010-0261-z"
+    relationship: background
+    note: "Transport estimates in quantitative isoperimetry."
+related_formalizations:
+  - id: "https://github.com/BangzhuLi/AlmgrenEuclideanDrops/tree/33d04d67e8e409ecb247524786fd820aa2f04d76"
+    relationship: adapts
+    note: >-
+      This project ports the Lean 4.34.0 development to Lean 4.36.0 and
+      restates the six endpoints of PaperIV5 and PaperIV51 in a separate
+      Challenge importing only Mathlib. The proof sources are included here.
+  - id: "https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/Analysis/BiholderTransport"
+    relationship: adapts
+    note: "The OAI modules adapt Apache-2.0 sources identified in External/source-lock.json."
+  - id: "https://github.com/leanprover-community/mathlib4/blob/5ed2965256430c3649e86755f9576b54eca72435/Mathlib/MeasureTheory/Function/Jacobian.lean"
+    relationship: adapts
+    note: "LiMath/Measure/Source.lean adapts a covering argument by Sébastien Gouëzel under Apache-2.0."
+status:
+  scope: >-
+    Six compared theorems cover the four main statements in Paper I v5.2.
+    They concern Euclidean perimeter. General anisotropic surface tension
+    and the value of the stability constant as a function of the data
+    remain outside the claims. The independent crossing-path conjecture
+    is neither proved nor assumed here. The six deliberate proof holes in
+    Challenge.lean specify the statements that Solution.lean must prove.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6.3 Astra Pro"]
+      framework: "OpenAI ChatGPT and Codex"
+      tool_setup: "Mathematical research, proof construction, Lean formalization, writing and source review."
+    - method: other
+      models: ["Gemini Neon High"]
+      framework: "Google Gemini"
+      tool_setup: "Editorial feedback on the manuscript."
+    - method: agent
+      framework: "OpenAI Codex"
+      tool_setup: "Migration to Lean 4.36.0, comparison modules and submission packaging."
+  notes: >-
+    Bangzhu Li posed the motivating combinatorial question and directed the
+    project. AI systems generated the geometric analysis, the project-specific
+    Lean proofs and the manuscript. Li understands the combinatorial material
+    in Section 1.8. He has neither independently verified nor understood the
+    noncombinatorial arguments.
+fidelity:
+  divergences: >-
+    The comparison uses unnormalized restricted Lebesgue measures. Sets are
+    Lebesgue measurable, with null changes allowed. The perimeter test uses
+    compactly supported C¹ fields on the whole space. The extended integral
+    shifts the potential by its infimum. The Bregman integrand is truncated
+    below at zero, which leaves the integral unchanged because the first
+    marginal gives zero mass to nondifferentiability points. Boundary
+    regularity is expressed through local graphs and defining functions,
+    with the sum convention for curvature. Maps have pointwise ranges on
+    measurable representatives and inverse identities almost everywhere.
+    No weakening of the four main statements is known.
+review:
+  status: agent-reviewed
+  reviewers: ["OpenAI Codex", "Google Gemini"]
+  notes: >-
+    AI reviews included manuscript feedback and comparison of the statements
+    with the Lean sources. The earlier repository records Lean 4.34.0 kernel
+    replay. That evidence applies to the earlier version only. No independent
+    human verification is claimed. Novelty and priority remain unverified.
+alignment:
+  namespace: AlmgrenDrops
+  statements:
+    - source: "Theorem 1.1"
+      lean: AlmgrenDrops.drops_expanded
+      module: Solution
+      note: >-
+        At finite energy, every translate and only a translate attains
+        equality in the Bregman comparison. Minimizing translations are
+        precisely those along which the potential is constant on each swept
+        segment from the body. These shifts form a compact convex set.
+        Strict convexity gives uniqueness up to null sets. Smooth potentials
+        give smooth local levels.
+    - source: "Theorem 1.2"
+      lean: AlmgrenDrops.shape_check
+      module: Solution
+      note: >-
+        For any minimizing body one positive constant works in the linear
+        remainder bound for finite-perimeter targets of finite first moment
+        and in the energy bound for all equal-volume targets. The linear
+        remainder is the supremum over couplings of the perimeter difference
+        plus linearized work. For every smaller positive exponent and every
+        positive coefficient, arbitrarily close convex targets violate that
+        proposed remainder bound.
+    - source: "Theorem 1.3, bound and equality"
+      lean: AlmgrenDrops.quadratic_check
+      module: Solution
+      note: >-
+        Subtract the quadratic of curvature m > 0 centered at the barycenter
+        of the minimizing body. If the residual is convex, the energy excess
+        dominates m/2 times the infimum of the integrated squared displacement.
+        At finite energy, equality holds exactly for translations along
+        which the residual stays constant on every swept segment.
+    - source: "Theorem 1.3, sharpness"
+      lean: AlmgrenDrops.sharp_check
+      module: Solution
+      note: >-
+        For each fixed dimension, volume and m, every larger coefficient
+        fails for some smooth potential with Hessian bounded below by mI.
+    - source: "Theorem 1.4, map and inverse"
+      lean: AlmgrenDrops.stationary_expanded
+      module: Solution
+      note: >-
+        Given a convex body with smooth boundary and positive principal
+        curvatures solving the constant pressure equation for a finite
+        convex C² potential, fix a positive constant before choosing any
+        equal-volume target of finite perimeter and first moment. One
+        invertible map modulo null sets gives a linearized deficit between
+        that constant times squared asymmetry and the supremum over plans.
+    - source: "Theorem 1.4, bounded targets"
+      lean: AlmgrenDrops.bounded_target_expanded
+      module: Solution
+      note: >-
+        Under the same source assumptions each bounded equal-volume target
+        of finite perimeter admits a coupling with integrable linearized
+        work and nonnegative linearized deficit.

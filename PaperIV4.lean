@@ -28,7 +28,7 @@ theorem alpha_congr (K : Set (Model.X n)) (h : E =ᵐ[volume] F) :
   apply iInf_congr
   intro t
   rw [measure_congr (ae_eq_set_symmDiff h
-    (show ((fun x => x + t) '' K) =ᵐ[volume] ((fun x => x + t) '' K) from EventuallyEq.rfl))]
+    (show ((fun x => x + t) '' K) =ᵐ[volume] ((fun x => x + t) '' K) from EventuallyEqSet.rfl))]
 
 theorem zero_shift (K E : Set (Model.X n)) :
     Model.asymmetry K E ≤ volume.real (symmDiff E K) := by

@@ -1,5 +1,6 @@
 module
 
+public import Mathlib.Analysis.Calculus.ContDiff.Comp
 public import Frontier.Model
 public import Frontier.Optimality
 

@@ -11,11 +11,22 @@ AI systems generated the manuscript and proofs under the author's direction. The
 ## Reproduce the checks
 
 ```sh
+python3 checks/verify.py --source
 lake exe cache get $(cat checks/imports.txt)
 lake build PaperIV51 CrossingQuestion Solution
-lake env lean --stdin < checks/Text.lean.in
-lake env lean --stdin < checks/AuditQuestion.lean.in
-lake env lean --stdin < checks/Audit.lean.in
+lake build Challenge
+lake env lean --stdin < checks/Text.lean.in > signatures.log
+lake env lean --stdin < checks/AuditQuestion.lean.in > question.log
+lake env lean --stdin < checks/Audit.lean.in > replay.log
+python3 checks/verify.py
 ```
 
 The audit programs read the compiled declarations, follow their dependencies and replay them in an empty kernel environment. Archived upstream source files under External have a .orig suffix. See the [source lock](External/source-lock.json) and [upstream license](External/LICENSE).
+
+## Scope and licensing
+
+The six comparisons in [comparator.json](comparator.json) concern Euclidean surface tension only. Their precise hypotheses and conclusions are in [Challenge.lean](Challenge.lean). The [alignment notes](formalization.yaml) identify the result in the paper corresponding to each comparison. Proof replay is separate from checking the fidelity of the English statements, the literature, or priority.
+
+Bangzhu Li licenses the original material in this snapshot, including the original Lean code and scripts, under [CC BY 4.0](LICENSE). Credit Bangzhu Li and identify the repository and revision used. The cited paper is also licensed under CC BY 4.0.
+
+Third-party material retains its own licensing. The archived OpenAI sources and the code adapted from them in OAI, and the Mathlib material adapted in LiMath/Measure/Source.lean, retain their Apache-2.0 notices. The adaptations include module headers and changes for this project. See [External/LICENSE](External/LICENSE), the source headers and [the upstream revisions](formalization.yaml). Dependencies fetched by Lake retain their respective licenses.
