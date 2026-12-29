@@ -1,5 +1,9 @@
-import Frontier.GeneralDrops
-import Mathlib.Tactic.Module
+module
+
+public import Frontier.GeneralDrops
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-! Triangular volume-preserving shears. A reflection conjugates each shear
 to its inverse, so its determinant has absolute value one. -/

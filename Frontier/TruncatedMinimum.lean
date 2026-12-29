@@ -1,4 +1,8 @@
-import Frontier.MomentGap
+module
+
+public import Frontier.MomentGap
+
+@[expose] public section
 
 /-! Attainment of a truncated second moment, with no moment assumptions on the
 displacement law. The distribution may live on any finite measure space. -/

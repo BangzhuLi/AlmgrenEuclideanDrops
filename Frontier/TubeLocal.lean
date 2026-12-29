@@ -1,5 +1,9 @@
-import Frontier.TubeLipschitz
-import Frontier.TubeCylinder
+module
+
+public import Frontier.TubeLipschitz
+public import Frontier.TubeCylinder
+
+@[expose] public section
 
 /-! The normal saturation of a surface-null set in one patch is volume-null. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

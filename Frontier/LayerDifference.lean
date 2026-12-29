@@ -1,6 +1,10 @@
-import Frontier.LayerIntegral
-import Frontier.LayerAmbient
-import Frontier.LayerConvergence
+module
+
+public import Frontier.LayerIntegral
+public import Frontier.LayerAmbient
+public import Frontier.LayerConvergence
+
+@[expose] public section
 
 /-! Difference of integrals against a field agreeing with the signed
 normal in the collar. Only the symmetric difference needs the identity. -/

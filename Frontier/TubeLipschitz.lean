@@ -1,4 +1,8 @@
-import Frontier.EulerCharts
+module
+
+public import Frontier.EulerCharts
+
+@[expose] public section
 
 /-! Control in ambient cylinder coordinates. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

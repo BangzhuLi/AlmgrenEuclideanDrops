@@ -1,4 +1,8 @@
-import Frontier.RankPressure
+module
+
+public import Frontier.RankPressure
+
+@[expose] public section
 
 /-! The divergence inequality for finite translations follows from the a.e.
 Euler equation, for each fixed step independently. No differentiation of

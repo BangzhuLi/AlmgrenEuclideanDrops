@@ -1,5 +1,9 @@
-import Frontier.CollarSpectrum
-import Frontier.CollarJetBound
+module
+
+public import Frontier.CollarSpectrum
+public import Frontier.CollarJetBound
+
+@[expose] public section
 
 /-! From spectral relative error to the weighted trace and displacement
 terms in the collar, with the degenerating factors kept explicit. -/

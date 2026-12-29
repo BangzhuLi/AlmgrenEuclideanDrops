@@ -1,8 +1,12 @@
-import Frontier.Radius
-import Frontier.TightBodies
-import Frontier.ConvexSelection
-import Frontier.HausdorffVolume
-import Frontier.MinSequence
+module
+
+public import Frontier.Radius
+public import Frontier.TightBodies
+public import Frontier.ConvexSelection
+public import Frontier.HausdorffVolume
+public import Frontier.MinSequence
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal
 noncomputable section

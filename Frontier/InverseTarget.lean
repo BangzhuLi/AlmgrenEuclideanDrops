@@ -1,6 +1,10 @@
-import Frontier.InversePullback
-import Frontier.RoofTransport
-import Frontier.Envelope
+module
+
+public import Frontier.InversePullback
+public import Frontier.RoofTransport
+public import Frontier.Envelope
+
+@[expose] public section
 
 /-! Pull the source inverse and the weighted defect back to the physical target.
 All derivative assertions for the target displacement are relative to the

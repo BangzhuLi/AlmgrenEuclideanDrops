@@ -1,4 +1,8 @@
-import Frontier.SlopeControl
+module
+
+public import Frontier.SlopeControl
+
+@[expose] public section
 
 /-! A compact slope cutoff, flat on a neighbourhood of the specified core. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

@@ -1,5 +1,9 @@
-import Frontier.HorizontalMarginal
-import Frontier.InteriorTestExtension
+module
+
+public import Frontier.HorizontalMarginal
+public import Frontier.InteriorTestExtension
+
+@[expose] public section
 
 /-! Interior constancy and control of the first marginal imply factorization. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

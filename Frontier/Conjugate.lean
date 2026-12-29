@@ -1,4 +1,8 @@
-import OAI.Analysis.BiholderTransport.Contact.Subgradient
+module
+
+public import OAI.Analysis.BiholderTransport.Contact.Subgradient
+
+@[expose] public section
 
 /-! A restricted dual potential for the inverse transport map of §5. -/
 open Set OAI.WeakMTWTransport

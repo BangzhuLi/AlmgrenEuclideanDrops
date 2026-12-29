@@ -1,4 +1,8 @@
-import Frontier.WeightedShift
+module
+
+public import Frontier.WeightedShift
+
+@[expose] public section
 
 /-! Pairwise comparison of arbitrary interior test averages. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

@@ -1,6 +1,10 @@
-import Frontier.Model
-import Frontier.GaussStress
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+module
+
+public import Frontier.Model
+public import Frontier.GaussStress
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+
+@[expose] public section
 
 /-! Compactly supported tests for bounded sets and smooth unit-ball calibration. -/
 open Set Filter MeasureTheory LiMath.Analysis

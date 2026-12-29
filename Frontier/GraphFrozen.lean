@@ -1,5 +1,9 @@
-import Frontier.TangentGraphEuler
-import Frontier.Normal
+module
+
+public import Frontier.TangentGraphEuler
+public import Frontier.Normal
+
+@[expose] public section
 
 /-! Freeze the curvature equation on a tangent chart. Removing the
 area factor leaves a rank-one perturbation, with no dimension factor. -/

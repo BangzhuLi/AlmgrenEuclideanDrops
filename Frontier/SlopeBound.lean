@@ -1,4 +1,8 @@
-import Frontier.SlopeJet
+module
+
+public import Frontier.SlopeJet
+
+@[expose] public section
 
 /-! The weight for a compact slope test depends only on the two derivative
 bounds, the slope radius and its normal margin. -/

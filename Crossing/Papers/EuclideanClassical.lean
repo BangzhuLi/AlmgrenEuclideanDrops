@@ -1,6 +1,10 @@
-import Frontier.DropBoundary
-import Frontier.MeasurableDrops
-import Frontier.GlobalDrops
+module
+
+public import Frontier.DropBoundary
+public import Frontier.MeasurableDrops
+public import Frontier.GlobalDrops
+
+@[expose] public section
 
 /-! Paper I 5.1 and 1.1. The choice of body precedes all competitors.
 The regularity assertion includes the original pressure equation and

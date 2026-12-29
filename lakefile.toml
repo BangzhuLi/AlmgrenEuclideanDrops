@@ -1,15 +1,15 @@
 name = "crossing_structure"
-version = "0.40.0"
-defaultTargets = ["Crossing", "Frontier"]
+version = "0.52.0"
+fixedToolchain = true
+defaultTargets = ["PaperIV51", "CrossingQuestion", "Solution"]
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "5ed2965256430c3649e86755f9576b54eca72435"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 
 [[lean_lib]]
 name = "Crossing"
-
 
 [[lean_lib]]
 name = "LiMath"
@@ -19,3 +19,24 @@ name = "Frontier"
 
 [[lean_lib]]
 name = "OAI"
+
+[[lean_lib]]
+name = "PaperIV4"
+
+[[lean_lib]]
+name = "PaperIV5"
+
+[[lean_lib]]
+name = "PaperIV51"
+
+[[lean_lib]]
+name = "OrderedProjection"
+
+[[lean_lib]]
+name = "CrossingQuestion"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

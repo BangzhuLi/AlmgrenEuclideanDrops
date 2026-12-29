@@ -1,5 +1,9 @@
-import Frontier.LayerPoint
-import Frontier.CollarPaired
+module
+
+public import Frontier.LayerPoint
+public import Frontier.CollarPaired
+
+@[expose] public section
 
 /-! The weighted trace comparison on the true transport graph.
 The shift t is applied to the source before evaluating the target test. -/

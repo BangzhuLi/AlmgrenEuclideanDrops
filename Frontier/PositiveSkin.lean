@@ -1,4 +1,8 @@
-import Frontier.FiniteSkin
+module
+
+public import Frontier.FiniteSkin
+
+@[expose] public section
 open Set Filter Metric
 open scoped Topology ContDiff
 noncomputable section

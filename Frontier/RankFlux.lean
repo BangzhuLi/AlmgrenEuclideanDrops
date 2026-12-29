@@ -1,5 +1,9 @@
-import Frontier.RankSupport
-import Frontier.RankKernel
+module
+
+public import Frontier.RankSupport
+public import Frontier.RankKernel
+
+@[expose] public section
 
 /-! Differential identities for the radial test. Symmetry cancels the
 gradient of the second difference without differentiating its drift. -/

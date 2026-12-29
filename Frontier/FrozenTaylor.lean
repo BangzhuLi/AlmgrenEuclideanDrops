@@ -1,4 +1,8 @@
-import Frontier.RadialTaylor
+module
+
+public import Frontier.RadialTaylor
+
+@[expose] public section
 
 /-! Taylor bound for a single ellipsoidal smoothing of a Lipschitz field.
 Both the mean at the base point and the translated mean use the same

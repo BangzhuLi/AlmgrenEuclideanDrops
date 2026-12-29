@@ -1,5 +1,9 @@
-import Frontier.VagueMarginal
-import Frontier.DisplacementConvolution
+module
+
+public import Frontier.VagueMarginal
+public import Frontier.DisplacementConvolution
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped Topology ENNReal

@@ -1,4 +1,8 @@
-import Frontier.StressLimit
+module
+
+public import Frontier.StressLimit
+
+@[expose] public section
 
 /-! One and the same field, shift and regularization in the integrated
 stress estimates and the pointwise transport comparison. -/

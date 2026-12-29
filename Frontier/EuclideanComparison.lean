@@ -1,6 +1,10 @@
-import Frontier.UniformGraph
-import Frontier.SupportGap
-import Frontier.LocalComparison
+module
+
+public import Frontier.UniformGraph
+public import Frontier.SupportGap
+public import Frontier.LocalComparison
+
+@[expose] public section
 
 /-! R22 Theorem 2. Neither the atlas, a surface measure, finite perimeter
 of K nor a transport plan is an input to the geometric statement. -/

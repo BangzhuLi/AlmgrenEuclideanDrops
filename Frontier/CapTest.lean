@@ -1,4 +1,8 @@
-import Frontier.PerimeterTest
+module
+
+public import Frontier.PerimeterTest
+
+@[expose] public section
 open Set Filter Metric LiMath.Analysis
 open scoped Topology
 noncomputable section

@@ -1,6 +1,10 @@
-import Frontier.Model
-import LiMath.Analysis.HessianSupport
-import Mathlib.Tactic.Linarith
+module
+
+public import Frontier.Model
+public import LiMath.Analysis.HessianSupport
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! Global support and coercivity from the uniform Hessian bound. -/
 open Set

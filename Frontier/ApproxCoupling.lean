@@ -1,7 +1,11 @@
-import Frontier.EuclideanComparison
-import Frontier.ApproxBoundary
-import Frontier.ApproxStress
-import Frontier.ApproxDefect
+module
+
+public import Frontier.EuclideanComparison
+public import Frontier.ApproxBoundary
+public import Frontier.ApproxStress
+public import Frontier.ApproxDefect
+
+@[expose] public section
 
 /-! Quantitative comparison for a positively curved body with a uniform
 Euler residual on the frontier. The reference geometry uses its true

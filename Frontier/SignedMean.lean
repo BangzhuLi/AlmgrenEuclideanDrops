@@ -1,6 +1,10 @@
-import Frontier.NormalTrace
-import Frontier.SurfaceRademacher
-import Frontier.SignedLimit
+module
+
+public import Frontier.NormalTrace
+public import Frontier.SurfaceRademacher
+public import Frontier.SignedLimit
+
+@[expose] public section
 
 /-! Mean curvature on the boundary of a convex minimizer. The trace
 uses the outward normal and is not divided by n-1. -/

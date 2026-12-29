@@ -1,5 +1,9 @@
-import Frontier.UniformBalance
-import Frontier.LayerBand
+module
+
+public import Frontier.UniformBalance
+public import Frontier.LayerBand
+
+@[expose] public section
 
 /-! Quantitative signed layer formula. The same constants and small-time
 threshold work for all fields with the indicated divergence controls. -/

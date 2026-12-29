@@ -1,5 +1,9 @@
-import Frontier.DotBounded
-import Frontier.GraphExhaustion
+module
+
+public import Frontier.DotBounded
+public import Frontier.GraphExhaustion
+
+@[expose] public section
 
 /-! A finite optimizing plan with absolutely continuous marginals is
 bi-deterministic even if the unbounded marginal has infinite variance. -/

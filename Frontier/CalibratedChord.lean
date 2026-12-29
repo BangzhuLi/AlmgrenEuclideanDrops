@@ -1,5 +1,9 @@
-import Frontier.CalibratedFailure
-import Frontier.ChordData
+module
+
+public import Frontier.CalibratedFailure
+public import Frontier.ChordData
+
+@[expose] public section
 
 /-! The support modulus is chosen once for the entire approximating
 family, before a competitor or transport graph is selected. -/

@@ -1,6 +1,10 @@
-import Frontier.SlopePull
-import Frontier.SlopeRoot
-import Frontier.SlopeRate
+module
+
+public import Frontier.SlopePull
+public import Frontier.SlopeRoot
+public import Frontier.SlopeRate
+
+@[expose] public section
 
 /-! Interior displacement estimate for a smooth bounded scalar
 weight. The slopes need to be bounded only on the test support. -/

@@ -1,4 +1,8 @@
-import Frontier.MovingInverse
+module
+
+public import Frontier.MovingInverse
+
+@[expose] public section
 
 /-! A relative two-sided spectral error. This is uniform in the
 conditioning of the matrix G. -/

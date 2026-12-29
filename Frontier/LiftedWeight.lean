@@ -1,4 +1,8 @@
-import Frontier.LiftedNear
+module
+
+public import Frontier.LiftedNear
+
+@[expose] public section
 
 /-! One constant works simultaneously on all slopes. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

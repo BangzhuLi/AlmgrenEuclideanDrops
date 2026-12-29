@@ -1,4 +1,8 @@
-import Frontier.AlignedCost
+module
+
+public import Frontier.AlignedCost
+
+@[expose] public section
 
 /-! Paper I, §10.1. Approximate a prescribed diagonal pair along the
 entire sequence on any prescribed full-measure graphs. -/

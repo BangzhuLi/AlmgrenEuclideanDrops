@@ -1,4 +1,8 @@
-import Frontier.AffineScales
+module
+
+public import Frontier.AffineScales
+
+@[expose] public section
 
 /-! An interior affine approximation of order t^(2k+4) on a ball of
 radius t^(k+3) controls oscillations of a known derivative on the same

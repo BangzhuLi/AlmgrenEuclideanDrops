@@ -1,4 +1,8 @@
-import Frontier.CollarCore
+module
+
+public import Frontier.CollarCore
+
+@[expose] public section
 
 /-! The reference core can be chosen on the fixed limiting body. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

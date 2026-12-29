@@ -1,4 +1,8 @@
-import Frontier.LayerBudget
+module
+
+public import Frontier.LayerBudget
+
+@[expose] public section
 
 /-! Regular density of the boundary layer test, written in the original
 slope variable. The argument D differentiates the scalar slope extension. -/

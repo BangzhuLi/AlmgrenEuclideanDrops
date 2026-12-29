@@ -1,4 +1,8 @@
-import Frontier.FiniteSkin
+module
+
+public import Frontier.FiniteSkin
+
+@[expose] public section
 
 /-! Projection onto the tangent plane is nearly isometric on small pieces
 of a rolling convex boundary. Both bounds concern the actual Hausdorff

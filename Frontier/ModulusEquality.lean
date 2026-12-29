@@ -1,4 +1,8 @@
-import Frontier.ModulusCenter
+module
+
+public import Frontier.ModulusCenter
+
+@[expose] public section
 
 /-! Paper I E5. A prescribed nonnegative quadratic modulus and all cases
 of equality. Neither regularity of the potential beyond convexity nor

@@ -1,5 +1,9 @@
-import Frontier.TransportBounds
-import Frontier.ComparisonPerimeter
+module
+
+public import Frontier.TransportBounds
+public import Frontier.ComparisonPerimeter
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped Topology NNReal ENNReal

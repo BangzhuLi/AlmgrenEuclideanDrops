@@ -1,5 +1,9 @@
-import Frontier.TangentGraphEuler
-import Frontier.NormalTrace
+module
+
+public import Frontier.TangentGraphEuler
+public import Frontier.NormalTrace
+
+@[expose] public section
 
 /-! Ambient defining functions recovered from the actual tangent-height chart.
 The chart is extended in the normal direction with slope one. -/

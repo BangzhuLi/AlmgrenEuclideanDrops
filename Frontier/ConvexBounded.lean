@@ -1,5 +1,9 @@
-import Frontier.CutTail
-import Mathlib.Tactic.Module
+module
+
+public import Frontier.CutTail
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-! A full-dimensional convex set of finite volume is bounded. -/
 open Set Filter MeasureTheory Metric

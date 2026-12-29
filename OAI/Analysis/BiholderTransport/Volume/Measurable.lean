@@ -1,15 +1,19 @@
 /- Adapted for Crossing Structure L02 from openai/math, commit
 25d68c071b4859f800ddbe07a3d51f37830104d2. Apache-2.0, see External/LICENSE.
 Changed the affine integral evaluation, imports and scopes for Lean 4.34.0. The original is under External/OAI. -/
-import Mathlib.Analysis.Calculus.Rademacher
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.MeasureTheory.Function.Jacobian
-import Mathlib.MeasureTheory.Measure.Hausdorff
-import Mathlib.Analysis.InnerProductSpace.Adjoint
-import Mathlib.Analysis.Convex.Continuous
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
-import OAI.Analysis.BiholderTransport.Contact.Subgradient
+module
+
+public import Mathlib.Analysis.Calculus.Rademacher
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.MeasureTheory.Function.Jacobian
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Analysis.Convex.Continuous
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+public import OAI.Analysis.BiholderTransport.Contact.Subgradient
+
+@[expose] public section
 
 namespace OAI
 

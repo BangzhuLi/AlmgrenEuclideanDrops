@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Convex.Caratheodory
-import Mathlib.Basic.Real.Basic
+module
+
+public import Mathlib.Analysis.Convex.Caratheodory
+public import Mathlib.Basic.Real.Basic
+
+@[expose] public section
 
 /-! A finite positive representation for points of a graph hull.
 The two projected identities share the same weights and points. -/

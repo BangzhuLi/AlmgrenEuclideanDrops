@@ -1,6 +1,10 @@
-import Frontier.DisplacementPropagation
-import Mathlib.Order.Filter.Curry
-import Mathlib.Topology.Ultrafilter
+module
+
+public import Frontier.DisplacementPropagation
+public import Mathlib.Order.Filter.Curry
+public import Mathlib.Topology.Ultrafilter
+
+@[expose] public section
 
 open Set Filter Metric MeasureTheory MeasureTheory.Measure
 open scoped Topology

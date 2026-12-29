@@ -1,6 +1,10 @@
-import Frontier.GaussStress
-import Frontier.MollSequence
-import Frontier.StressProduct
+module
+
+public import Frontier.GaussStress
+public import Frontier.MollSequence
+public import Frontier.StressProduct
+
+@[expose] public section
 
 /-! Passage from the smooth divergence formula to fields that are only
 Lipschitz on the body. The normal need only be continuous on the skin. -/

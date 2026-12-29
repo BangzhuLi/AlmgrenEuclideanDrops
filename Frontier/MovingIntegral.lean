@@ -1,5 +1,9 @@
-import Frontier.LayerControl
-import Frontier.MovingSurface
+module
+
+public import Frontier.LayerControl
+public import Frontier.MovingSurface
+
+@[expose] public section
 
 /-! Moving weights with controlled amplitude and scaled Lipschitz norm.
 The result is on the original convex hull deformation, including for

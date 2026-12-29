@@ -1,9 +1,13 @@
-import Frontier.Model
-import Mathlib.Analysis.Convex.Continuous
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import Mathlib.Data.EReal.Operations
-import Mathlib.Tactic.Ring
+module
+
+public import Frontier.Model
+public import Mathlib.Analysis.Convex.Continuous
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.Data.EReal.Operations
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! Ordinary real-valued energies for admissible sets and bounded competitors. -/
 open Set Filter MeasureTheory

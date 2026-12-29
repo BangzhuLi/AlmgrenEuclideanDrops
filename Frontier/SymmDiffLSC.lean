@@ -1,5 +1,9 @@
-import Frontier.PerimeterLSC
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+module
+
+public import Frontier.PerimeterLSC
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+
+@[expose] public section
 
 open Set Filter MeasureTheory
 open scoped Topology ENNReal

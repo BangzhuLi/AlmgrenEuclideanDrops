@@ -1,5 +1,9 @@
-import Frontier.Jacobian
-import Mathlib.MeasureTheory.Measure.AEMeasurable
+module
+
+public import Frontier.Jacobian
+public import Mathlib.MeasureTheory.Measure.AEMeasurable
+
+@[expose] public section
 
 /-! Common-set extraction and composition for R22, equation (inverse).
 No target inverse derivative or determinant identity is assumed. -/

@@ -1,7 +1,11 @@
-import Frontier.TranslateMixture
-import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
-import Mathlib.Topology.UrysohnsLemma
+module
+
+public import Frontier.TranslateMixture
+public import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+public import Mathlib.Topology.UrysohnsLemma
+
+@[expose] public section
 
 /-! Paper I §10.1. Push a product law forward by addition, identify the
 density by Fubini and translation invariance, then test on compact sets. -/

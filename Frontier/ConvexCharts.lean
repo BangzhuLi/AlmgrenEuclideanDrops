@@ -1,6 +1,10 @@
-import Frontier.FibreSlopes
-import Frontier.SupportGradient
-import Frontier.ConvexRolling
+module
+
+public import Frontier.FibreSlopes
+public import Frontier.SupportGradient
+public import Frontier.ConvexRolling
+
+@[expose] public section
 
 /-! The defining functions use the same sign as Model.stationary. -/
 open Set Filter Metric

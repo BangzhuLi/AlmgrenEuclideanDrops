@@ -1,4 +1,8 @@
-import Frontier.RollingArea
+module
+
+public import Frontier.RollingArea
+
+@[expose] public section
 
 /-! Testing the Gauss law by a clipped scalar multiple. The boundary
 of the positivity set need not be null. -/

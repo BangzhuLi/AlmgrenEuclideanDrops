@@ -1,4 +1,8 @@
-import Frontier.ForwardLimit
+module
+
+public import Frontier.ForwardLimit
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped Topology NNReal ENNReal

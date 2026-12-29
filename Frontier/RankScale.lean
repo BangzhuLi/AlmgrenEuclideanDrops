@@ -1,4 +1,8 @@
-import Frontier.RankDyadic
+module
+
+public import Frontier.RankDyadic
+
+@[expose] public section
 
 /-! A positive gap at a fixed length and the mean inequality imply a
 quadratic lower bound at every small scale in every tangent plane. -/

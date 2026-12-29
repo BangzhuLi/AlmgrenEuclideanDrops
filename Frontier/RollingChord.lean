@@ -1,4 +1,8 @@
-import Frontier.CalibratedChord
+module
+
+public import Frontier.CalibratedChord
+
+@[expose] public section
 
 /-! Transfer the one-sided upper estimate to a tilted mollification.
 Only the base point must lie in the collar. The resulting rolling radius

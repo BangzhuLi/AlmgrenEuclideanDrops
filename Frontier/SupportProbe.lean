@@ -1,4 +1,8 @@
-import Frontier.VariationUpper
+module
+
+public import Frontier.VariationUpper
+
+@[expose] public section
 
 /-! Moving a short distance along the difference of two unit vectors
 exits a support plane yet lowers the original signed distance. -/

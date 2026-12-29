@@ -1,6 +1,10 @@
-import Frontier.LayerWeight
-import Frontier.MollSequence
-import Frontier.TubeMoll
+module
+
+public import Frontier.LayerWeight
+public import Frontier.MollSequence
+public import Frontier.TubeMoll
+
+@[expose] public section
 
 /-! Scalar projection of the existing vector mollifier, with control by
 a local bound holding only at almost every slope. -/

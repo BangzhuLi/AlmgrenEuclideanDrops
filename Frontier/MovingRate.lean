@@ -1,5 +1,9 @@
-import Frontier.LayerError
-import Frontier.MovingSandwich
+module
+
+public import Frontier.LayerError
+public import Frontier.MovingSandwich
+
+@[expose] public section
 
 /-! A scale-dependent right derivative. The auxiliary vector fields and
 their divergences are controlled after multiplication by the scale. -/

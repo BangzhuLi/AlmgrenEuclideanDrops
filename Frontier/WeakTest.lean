@@ -1,5 +1,9 @@
-import Frontier.InnerTest
-import Frontier.OuterTest
+module
+
+public import Frontier.InnerTest
+public import Frontier.OuterTest
+
+@[expose] public section
 
 /-! Distributional derivative of the displacement at one transport scale. -/
 open Set Filter MeasureTheory MeasureTheory.Measure Metric

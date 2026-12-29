@@ -1,5 +1,9 @@
-import Frontier.TranslationEquality
-import Frontier.BodyPerimeter
+module
+
+public import Frontier.TranslationEquality
+public import Frontier.BodyPerimeter
+
+@[expose] public section
 
 /-! Sufficiency of translations for the Bregman equality under bounded
 comparison. No smoothness of the potential or of the boundary is required. -/

@@ -1,6 +1,10 @@
-import Frontier.SlopeQuantile
-import Frontier.SlopeTight
-import Frontier.DirectionMass
+module
+
+public import Frontier.SlopeQuantile
+public import Frontier.SlopeTight
+public import Frontier.DirectionMass
+
+@[expose] public section
 
 /-! Uniform interior slopes for moving source and target. -/
 open Set Filter MeasureTheory Metric

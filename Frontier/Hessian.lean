@@ -1,7 +1,11 @@
-import Frontier.Local
-import Frontier.Positive
-import Frontier.Transport
-import Mathlib.Analysis.Calculus.FDeriv.Measurable
+module
+
+public import Frontier.Local
+public import Frontier.Positive
+public import Frontier.Transport
+public import Mathlib.Analysis.Calculus.FDeriv.Measurable
+
+@[expose] public section
 
 /-! Borel representatives for the two Alexandrov fields. -/
 open Set Filter MeasureTheory MeasureTheory.Measure OAI.WeakMTWTransport

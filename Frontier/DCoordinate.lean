@@ -1,7 +1,11 @@
-import Frontier.SlopeData
-import Frontier.Symmetry
-import Frontier.Coordinates
-import LiMath.Geometry.StressMetric
+module
+
+public import Frontier.SlopeData
+public import Frontier.Symmetry
+public import Frontier.Coordinates
+public import LiMath.Geometry.StressMetric
+
+@[expose] public section
 
 open Set Filter
 open scoped Topology

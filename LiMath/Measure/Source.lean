@@ -6,7 +6,11 @@ Released under the Apache License, Version 2.0.
 Here the ball estimate uses the Lipschitz constant directly and the
 result is applied to the inverse on the image of the slope map.
 -/
-import Mathlib.MeasureTheory.Function.Jacobian
+module
+
+public import Mathlib.MeasureTheory.Function.Jacobian
+
+@[expose] public section
 /-! Absolute continuity of the source measure in the slope coordinates of §5. -/
 open Set MeasureTheory MeasureTheory.Measure Filter Metric Module
 open scoped ENNReal NNReal Topology

@@ -1,4 +1,8 @@
-import Frontier.MomentGap
+module
+
+public import Frontier.MomentGap
+
+@[expose] public section
 /-! First-moment exhaustion, retaining the true transport loss. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis
 open MeasureTheory.Measure

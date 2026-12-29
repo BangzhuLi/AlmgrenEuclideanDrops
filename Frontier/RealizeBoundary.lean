@@ -1,5 +1,9 @@
-import Frontier.InverseWeightedTrace
-import Frontier.InverseBoundaryTest
+module
+
+public import Frontier.InverseWeightedTrace
+public import Frontier.InverseBoundaryTest
+
+@[expose] public section
 
 /-! Passage from a realized comparison deficit to weak inverse estimates.
 The same displacement is used on every target ball. -/

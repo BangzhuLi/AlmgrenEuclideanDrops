@@ -1,4 +1,8 @@
-import Frontier.HullPerimeter
+module
+
+public import Frontier.HullPerimeter
+
+@[expose] public section
 
 /-! Euler equation on the boundary of every convex-class minimizer.
 There is no stationarity, curvature or variation assumption on that minimizer. -/

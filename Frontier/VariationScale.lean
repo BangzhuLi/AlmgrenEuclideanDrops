@@ -1,5 +1,9 @@
-import Frontier.VariationBody
-import Frontier.MeanZeroVariation
+module
+
+public import Frontier.VariationBody
+public import Frontier.MeanZeroVariation
+
+@[expose] public section
 
 /-! Two-sided mass restoration by the exact origin-centred homothety
 in restoredVariation. All bounds include both signs of the defect. -/

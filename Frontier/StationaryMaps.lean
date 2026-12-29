@@ -1,5 +1,9 @@
-import Frontier.GraphRealization
-import Frontier.StationaryGraphs
+module
+
+public import Frontier.GraphRealization
+public import Frontier.StationaryGraphs
+
+@[expose] public section
 
 /-! Realize the comparison by an invertible transport on the original
 Borel representatives. The positive constant is uniform over all targets. -/

@@ -1,5 +1,9 @@
-import Frontier.ForwardTrace
-import Frontier.Hessian
+module
+
+public import Frontier.ForwardTrace
+public import Frontier.Hessian
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped Topology NNReal ENNReal

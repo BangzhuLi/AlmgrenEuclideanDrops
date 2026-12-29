@@ -1,7 +1,11 @@
-import Frontier.HorizontalProduct
-import Frontier.HorizontalRate
-import Frontier.VagueSource
-import Frontier.AlignedPassage
+module
+
+public import Frontier.HorizontalProduct
+public import Frontier.HorizontalRate
+public import Frontier.VagueSource
+public import Frontier.AlignedPassage
+
+@[expose] public section
 
 /-! Recover mass without assuming tightness of the displacement variables.
 The interior estimate is explicit. No hypothesis of convergence to

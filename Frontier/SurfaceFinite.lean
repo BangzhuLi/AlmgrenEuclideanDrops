@@ -1,4 +1,8 @@
-import Frontier.SmoothGauss
+module
+
+public import Frontier.SmoothGauss
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped NNReal ENNReal Topology

@@ -1,5 +1,9 @@
-import Frontier.DisplacementCluster
-import Frontier.SignedSupport
+module
+
+public import Frontier.DisplacementCluster
+public import Frontier.SignedSupport
+
+@[expose] public section
 
 /-! From averaged displacement to a single translation taking the entire
 fixed convex target into the limiting source. -/

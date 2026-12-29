@@ -1,5 +1,9 @@
-import Frontier.GraphInterior
-import Frontier.GraphPDE
+module
+
+public import Frontier.GraphInterior
+public import Frontier.GraphPDE
+
+@[expose] public section
 
 /-! The actual tangent-height equation in normalized frozen frames. -/
 open Set Metric MeasureTheory LiMath.Analysis

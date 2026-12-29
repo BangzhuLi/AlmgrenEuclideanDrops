@@ -1,7 +1,11 @@
-import Frontier.BVCauchy
-import Frontier.BVConcentration
-import Frontier.StationaryBalance
-import Frontier.PerimeterTranslation
+module
+
+public import Frontier.BVCauchy
+public import Frontier.BVConcentration
+public import Frontier.StationaryBalance
+public import Frontier.PerimeterTranslation
+
+@[expose] public section
 
 /-! Recentring a uniformly bounded perimeter sequence of fixed positive volume. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

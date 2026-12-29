@@ -1,5 +1,9 @@
-import Frontier.TangentGraphEuler
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+module
+
+public import Frontier.TangentGraphEuler
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.AbsolutelyContinuousFun
+
+@[expose] public section
 
 open Set Filter Metric MeasureTheory MeasureTheory.Measure LiMath.Analysis
 open scoped Topology NNReal ContDiff Interval

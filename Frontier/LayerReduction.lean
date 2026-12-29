@@ -1,7 +1,11 @@
-import Frontier.LayerAssembly
-import Frontier.RollingChord
-import Frontier.ChordPlane
-import Frontier.LiftedWeight
+module
+
+public import Frontier.LayerAssembly
+public import Frontier.RollingChord
+public import Frontier.ChordPlane
+public import Frontier.LiftedWeight
+
+@[expose] public section
 
 /-! Conditional reduction to the scalar slope extension. This interface has
 no reference to competing sets, transport maps, energy or flux bounds. -/

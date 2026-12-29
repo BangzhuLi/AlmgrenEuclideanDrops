@@ -1,5 +1,9 @@
-import Frontier.CalibratedShift
-import Frontier.WeakStationaryFamily
+module
+
+public import Frontier.CalibratedShift
+public import Frontier.WeakStationaryFamily
+
+@[expose] public section
 
 /-! The actual graph sequence from a failed square estimate supplies all
 the hypotheses for the stationary alignment argument except the common

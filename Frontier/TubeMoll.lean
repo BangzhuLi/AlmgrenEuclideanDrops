@@ -1,6 +1,10 @@
-import Frontier.PotentialMoll
-import Frontier.LayerControl
-import LiMath.Analysis.StressDiv
+module
+
+public import Frontier.PotentialMoll
+public import Frontier.LayerControl
+public import LiMath.Analysis.StressDiv
+
+@[expose] public section
 
 open Set Filter MeasureTheory Metric LiMath.Analysis
 open scoped Topology NNReal ContDiff

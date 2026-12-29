@@ -1,8 +1,12 @@
-import Frontier.Slopes
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Analysis.Calculus.FDeriv.Comp
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+module
+
+public import Frontier.Slopes
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Analysis.Calculus.FDeriv.Comp
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+
+@[expose] public section
 
 open Set Filter Asymptotics
 open scoped Topology NNReal

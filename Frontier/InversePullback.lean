@@ -1,5 +1,9 @@
-import Frontier.LipschitzInverse
-import Frontier.MovingInverse
+module
+
+public import Frontier.LipschitzInverse
+public import Frontier.MovingInverse
+
+@[expose] public section
 
 /-! Passing from the inverse transport defect to a bound for the derivative
 of the displacement on the target. -/

@@ -1,6 +1,10 @@
-import Frontier.MarginLimit
-import Frontier.InteriorSlopes
-import Frontier.EqualityDefect
+module
+
+public import Frontier.MarginLimit
+public import Frontier.InteriorSlopes
+public import Frontier.EqualityDefect
+
+@[expose] public section
 
 /-! Strict local loss in the presence of an interior support hull. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

@@ -1,5 +1,9 @@
-import Frontier.ShearPerimeter
-import Frontier.ShearPotential
+module
+
+public import Frontier.ShearPerimeter
+public import Frontier.ShearPotential
+
+@[expose] public section
 
 /-! Quadratic upper variation for volume-preserving shears of a minimizing
 body. One-sided increments are controlled using minimality at the other sign. -/

@@ -1,8 +1,12 @@
-import Frontier.GraphInterior
-import Frontier.ChordBall
-import Frontier.Slopes
-import Frontier.AmbientShape
-import Frontier.SurfaceRademacher
+module
+
+public import Frontier.GraphInterior
+public import Frontier.ChordBall
+public import Frontier.Slopes
+public import Frontier.AmbientShape
+public import Frontier.SurfaceRademacher
+
+@[expose] public section
 
 /-! Uniform quadratic support of the body implies a lower bound for
 every classical tangent Hessian. -/

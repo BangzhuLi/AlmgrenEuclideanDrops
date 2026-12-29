@@ -1,4 +1,8 @@
-import Frontier.LocalGraph
+module
+
+public import Frontier.LocalGraph
+
+@[expose] public section
 open Filter Set MeasureTheory
 open scoped Topology ContDiff
 noncomputable section

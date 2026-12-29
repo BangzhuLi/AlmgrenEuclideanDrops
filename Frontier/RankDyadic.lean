@@ -1,4 +1,8 @@
-import Frontier.RankSeparation
+module
+
+public import Frontier.RankSeparation
+
+@[expose] public section
 
 /-! Expansion of the displacement by dyadic steps. Translations are
 paid for by decreasing the integration radius by the step length. -/

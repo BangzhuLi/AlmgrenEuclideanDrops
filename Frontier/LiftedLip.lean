@@ -1,5 +1,9 @@
-import Frontier.LiftedExtension
-import Frontier.NormalLip
+module
+
+public import Frontier.LiftedExtension
+public import Frontier.NormalLip
+
+@[expose] public section
 
 /-! An elementary global Lipschitz constant. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

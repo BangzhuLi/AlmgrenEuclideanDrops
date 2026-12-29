@@ -1,4 +1,8 @@
-import Frontier.GapSeparation
+module
+
+public import Frontier.GapSeparation
+
+@[expose] public section
 
 /-! Reduce the uniform rate to bounded competitors arbitrarily close to the
 translation orbit. Only this direction needs qualitative separation.

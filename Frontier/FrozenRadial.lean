@@ -1,4 +1,8 @@
-import Frontier.RadialVector
+module
+
+public import Frontier.RadialVector
+
+@[expose] public section
 
 /-! Transfer the radial mean error to a fixed symmetric square-root
 coordinate system. The Jacobian is used only to pull back null sets. -/

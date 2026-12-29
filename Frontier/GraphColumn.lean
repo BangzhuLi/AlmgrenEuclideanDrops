@@ -1,4 +1,8 @@
-import Mathlib.Analysis.Calculus.FDeriv.Basic
+module
+
+public import Mathlib.Analysis.Calculus.FDeriv.Basic
+
+@[expose] public section
 
 /-! A fixed directional derivative and the differentiated forcing term. -/
 noncomputable section

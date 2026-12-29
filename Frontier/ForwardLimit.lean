@@ -1,5 +1,9 @@
-import Frontier.ForwardCost
-import Frontier.FatouBound
+module
+
+public import Frontier.ForwardCost
+public import Frontier.FatouBound
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped Topology NNReal ENNReal

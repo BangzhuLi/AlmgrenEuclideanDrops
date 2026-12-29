@@ -1,4 +1,8 @@
-import Frontier.CalibratedFrequent
+module
+
+public import Frontier.CalibratedFrequent
+
+@[expose] public section
 
 /-! Paper I §10.1 along the actual sequence selected from the negation
 of the square-rate estimate, under a common quadratic support constant.

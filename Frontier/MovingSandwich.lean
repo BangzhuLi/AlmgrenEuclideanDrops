@@ -1,4 +1,8 @@
-import Frontier.HullRate
+module
+
+public import Frontier.HullRate
+
+@[expose] public section
 
 /-! Hull transfer for bounded time-dependent weights. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

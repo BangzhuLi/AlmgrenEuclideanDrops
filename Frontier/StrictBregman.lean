@@ -1,5 +1,9 @@
-import Frontier.BregmanAE
-import Mathlib.MeasureTheory.Measure.Regular
+module
+
+public import Frontier.BregmanAE
+public import Mathlib.MeasureTheory.Measure.Regular
+
+@[expose] public section
 
 open Set Filter MeasureTheory
 open scoped Topology ENNReal

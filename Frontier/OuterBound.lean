@@ -1,6 +1,10 @@
-import Frontier.OuterPair
-import Frontier.OuterFlux
-import Frontier.InverseMargin
+module
+
+public import Frontier.OuterPair
+public import Frontier.OuterFlux
+public import Frontier.InverseMargin
+
+@[expose] public section
 
 /-! A variational exterior flux bound and the truncated cost give
 the first exterior moment without a perimeter measure representation. -/

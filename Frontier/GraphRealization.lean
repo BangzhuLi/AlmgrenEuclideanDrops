@@ -1,4 +1,8 @@
-import Frontier.MaxCoupling
+module
+
+public import Frontier.MaxCoupling
+
+@[expose] public section
 
 /-! Choose total measurable representatives on the prescribed sets,
 retaining the plan and both inverse identities modulo null sets. -/

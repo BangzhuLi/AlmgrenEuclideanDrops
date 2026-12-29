@@ -1,5 +1,9 @@
-import Frontier.LiftedSupply
-import Frontier.LayerReduction
+module
+
+public import Frontier.LiftedSupply
+public import Frontier.LayerReduction
+
+@[expose] public section
 
 /-! Paper I, shape inequality. The original chord modulus is the only
 extra geometric input in general dimension. There is no such additional

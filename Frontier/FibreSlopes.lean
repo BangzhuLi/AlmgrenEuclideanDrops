@@ -1,4 +1,8 @@
-import Frontier.FibreLevel
+module
+
+public import Frontier.FibreLevel
+
+@[expose] public section
 
 /-! Slopes of the fibre defining function. -/
 open Set Filter Metric

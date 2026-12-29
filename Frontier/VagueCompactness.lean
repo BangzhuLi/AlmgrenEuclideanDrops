@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Measure.Prokhorov
-import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
-import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
+module
+
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
+public import Mathlib.Analysis.Normed.Module.Ball.Homeomorph
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure Metric Topology
 open scoped Topology ENNReal NNReal

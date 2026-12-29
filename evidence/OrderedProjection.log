@@ -1,6 +1,0 @@
-'OrderedProjection.grid_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
-'OrderedProjection.fiber_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
-'OrderedProjection.two_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
-'OrderedProjection.consecutive_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
-'OrderedProjection.faces_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
-'OrderedProjection.faces_equal' depends on axioms: [propext, Classical.choice, Quot.sound]

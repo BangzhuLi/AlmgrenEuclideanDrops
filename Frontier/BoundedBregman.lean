@@ -1,7 +1,11 @@
-import Frontier.ConvexMinComparison
-import Frontier.BoundedDrops
-import Frontier.TranslationEquality
-import Frontier.MinProperties
+module
+
+public import Frontier.ConvexMinComparison
+public import Frontier.BoundedDrops
+public import Frontier.TranslationEquality
+public import Frontier.MinProperties
+
+@[expose] public section
 
 /-! General finite potentials and almost everywhere bounded targets. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

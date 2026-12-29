@@ -1,4 +1,8 @@
-import Frontier.StrictInterior
+module
+
+public import Frontier.StrictInterior
+
+@[expose] public section
 
 /-! A single compact target for the rigidity step. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

@@ -1,7 +1,11 @@
-import Frontier.AmbientShape
-import Frontier.PlaneClassical
-import Frontier.UniformSupport
-import Frontier.ConvexExistence
+module
+
+public import Frontier.AmbientShape
+public import Frontier.PlaneClassical
+public import Frontier.UniformSupport
+public import Frontier.ConvexExistence
+
+@[expose] public section
 
 /-! Defining functions and positive curvature on the actual planar
 convex-class minimizer. Smoothness of the potential is only required

@@ -1,7 +1,11 @@
-import Frontier.SlabDerivative
-import Frontier.PerimeterTest
-import Mathlib.Analysis.Calculus.ParametricIntegral
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Frontier.SlabDerivative
+public import Frontier.PerimeterTest
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 /-! Scalar translation estimate dual to the variational perimeter.
 No regularity or boundedness of the set is needed. -/

@@ -1,4 +1,8 @@
-import Frontier.BVLocalSelection
+module
+
+public import Frontier.BVLocalSelection
+
+@[expose] public section
 
 /-! Transfer of local mass and local L¹ convergence along the selected
 subsequence. Every finite-measure window is allowed. -/

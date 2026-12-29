@@ -1,5 +1,9 @@
-import Frontier.TubeFoot
-import Frontier.TubeShift
+module
+
+public import Frontier.TubeFoot
+public import Frontier.TubeShift
+
+@[expose] public section
 
 /-! A quantitative Euler residual for volume-a.e. point in the normal tube. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

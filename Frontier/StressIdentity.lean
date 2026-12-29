@@ -1,4 +1,8 @@
-import Frontier.SmoothTrace
+module
+
+public import Frontier.SmoothTrace
+
+@[expose] public section
 
 /-! R22, stress identity. Test fields are currently C². The actual Z only
 needs to be Lipschitz on K. Two global geometric inputs are isolated:

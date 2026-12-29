@@ -1,6 +1,10 @@
-import Frontier.GraphFrozenData
-import Frontier.GraphClassical
-import Frontier.FrozenAffine
+module
+
+public import Frontier.GraphFrozenData
+public import Frontier.GraphClassical
+public import Frontier.FrozenAffine
+
+@[expose] public section
 
 /-! Classical tangent charts in all dimensions. The frozen mean argument
 gives a polynomial 1/3-Hölder modulus of the Hessian on interior balls. -/

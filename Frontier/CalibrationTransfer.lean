@@ -1,5 +1,9 @@
-import Frontier.CalibrationScale
-import Frontier.MovingIntegral
+module
+
+public import Frontier.CalibrationScale
+public import Frontier.MovingIntegral
+
+@[expose] public section
 
 /-! Calibrate the old body and its deformation with the same test. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

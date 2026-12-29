@@ -1,7 +1,11 @@
-import Frontier.Envelope
-import Frontier.DCoordinate
-import Frontier.Model
-import Frontier.Normal
+module
+
+public import Frontier.Envelope
+public import Frontier.DCoordinate
+public import Frontier.Model
+public import Frontier.Normal
+
+@[expose] public section
 
 /-! Quantitative lower bounds for the interior slope coordinates, uniform over
 all source bodies in a fixed ball and all regularizations 0 < δ ≤ 1. -/

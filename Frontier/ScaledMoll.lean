@@ -1,4 +1,8 @@
-import Frontier.MollSequence
+module
+
+public import Frontier.MollSequence
+
+@[expose] public section
 
 /-! Uniform spatial control of scaled derivatives of a fixed mollification.
 The bound uses only the first derivative of the chosen compact kernel. -/

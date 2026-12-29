@@ -1,5 +1,9 @@
-import Frontier.SupportFrontier
-import LiMath.Analysis.Beta
+module
+
+public import Frontier.SupportFrontier
+public import LiMath.Analysis.Beta
+
+@[expose] public section
 
 /-! R22 §4. Uniform estimates from a single fixed chord. -/
 open Set

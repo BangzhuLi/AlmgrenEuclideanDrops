@@ -1,7 +1,11 @@
-import Frontier.LayerDifference
-import Frontier.VariationRepair
-import Frontier.VariationEnclosure
-import Frontier.LayerSandwich
+module
+
+public import Frontier.LayerDifference
+public import Frontier.VariationRepair
+public import Frontier.VariationEnclosure
+public import Frontier.LayerSandwich
+
+@[expose] public section
 
 /-! First variations for weighted volume of the actual convex hull.
 The weight and speed may both change sign. -/

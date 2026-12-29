@@ -1,5 +1,9 @@
-import Frontier.Cycles
-import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+module
+
+public import Frontier.Cycles
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+
+@[expose] public section
 
 /-! Equal-mass reduction for the two bounded marginals in §5. -/
 open Set MeasureTheory MeasureTheory.Measure

@@ -1,6 +1,10 @@
-import Frontier.LayerConvergence
-import Mathlib.Analysis.Convex.Measure
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import Frontier.LayerConvergence
+public import Mathlib.Analysis.Convex.Measure
+public import Mathlib.Topology.Order.IntermediateValue
+
+@[expose] public section
 
 /-! Continuous volume and exact volume selection for convex sublevels. -/
 open Set Filter MeasureTheory

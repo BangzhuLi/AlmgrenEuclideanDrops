@@ -1,4 +1,8 @@
-import Frontier.ConvexExistence
+module
+
+public import Frontier.ConvexExistence
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal
 noncomputable section

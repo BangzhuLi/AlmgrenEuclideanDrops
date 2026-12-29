@@ -1,4 +1,8 @@
-import Frontier.LevelDomain
+module
+
+public import Frontier.LevelDomain
+
+@[expose] public section
 
 /-! Exact unnormalized mass matching by selecting the level of the smooth tube. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

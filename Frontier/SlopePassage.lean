@@ -1,5 +1,9 @@
-import Frontier.SlopeFatou
-import Frontier.InverseMargin
+module
+
+public import Frontier.SlopeFatou
+public import Frontier.InverseMargin
+
+@[expose] public section
 
 /-! The bounded-target, zero-boundary-weight compensated passage rule.
 No assumption that the test field is supported inside the target. -/

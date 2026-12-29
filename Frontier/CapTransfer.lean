@@ -1,7 +1,11 @@
-import Frontier.LayerGain
-import Frontier.CapGain
-import Frontier.CapTest
-import Frontier.CapBlending
+module
+
+public import Frontier.LayerGain
+public import Frontier.CapGain
+public import Frontier.CapTest
+public import Frontier.CapBlending
+
+@[expose] public section
 open Set MeasureTheory
 open scoped Topology ENNReal
 noncomputable section

@@ -1,5 +1,9 @@
-import Frontier.BoundaryEnvelope
-import Mathlib.Topology.ExtendFrom
+module
+
+public import Frontier.BoundaryEnvelope
+public import Mathlib.Topology.ExtendFrom
+
+@[expose] public section
 
 /-! Extend supporting vectors from the interior. The slope, not the value
 of the envelope, is extended first. Projecting a compact sublevel set

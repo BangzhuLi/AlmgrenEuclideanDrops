@@ -1,4 +1,8 @@
-import Frontier.RankMean
+module
+
+public import Frontier.RankMean
+
+@[expose] public section
 
 /-! A segment of zero height extends past its endpoint by testing the
 mean inequality at a nearby interior point of the segment. Compactness

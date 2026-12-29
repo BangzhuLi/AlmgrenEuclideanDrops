@@ -1,4 +1,8 @@
-import Frontier.TiltPerimeter
+module
+
+public import Frontier.TiltPerimeter
+
+@[expose] public section
 
 /-! The error is relative to the unknown moving perimeter itself.
 Solve the two inequalities before taking limits. No uniform perimeter

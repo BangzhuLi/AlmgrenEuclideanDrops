@@ -1,4 +1,8 @@
-import Frontier.RankFlux
+module
+
+public import Frontier.RankFlux
+
+@[expose] public section
 
 /-! The compact test field is locally Lipschitz across the edge of the
 radial cutoff. No regularity outside the tangent chart is assumed. -/

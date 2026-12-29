@@ -1,7 +1,11 @@
-import Frontier.GraphPDE
-import Frontier.GraphJet
-import Frontier.PowerIteration
-import Frontier.PowerHolder
+module
+
+public import Frontier.GraphPDE
+public import Frontier.GraphJet
+public import Frontier.PowerIteration
+public import Frontier.PowerHolder
+
+@[expose] public section
 
 /-! A local C¹ symmetric solution of a graph equation with C¹ data
 has the jet bounds needed by the difference-quotient argument. -/

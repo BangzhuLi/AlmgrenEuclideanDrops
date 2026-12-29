@@ -1,5 +1,9 @@
-import Frontier.WeakInverse
-import Frontier.SlabDerivative
+module
+
+public import Frontier.WeakInverse
+public import Frontier.SlabDerivative
+
+@[expose] public section
 
 /-! Bounds for arbitrary local scalar tests of the inverse displacement. -/
 

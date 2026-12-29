@@ -1,5 +1,9 @@
-import Frontier.AlignedLimit
-import Frontier.BVRecenter
+module
+
+public import Frontier.AlignedLimit
+public import Frontier.BVRecenter
+
+@[expose] public section
 
 /-! The preliminary translation and the residual atom give a single shift. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

@@ -1,4 +1,8 @@
-import Frontier.SignedSupport
+module
+
+public import Frontier.SignedSupport
+
+@[expose] public section
 open Set Filter
 open scoped Topology
 noncomputable section

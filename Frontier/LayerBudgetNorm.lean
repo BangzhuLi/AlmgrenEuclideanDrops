@@ -1,4 +1,8 @@
-import Frontier.CollarJetBound
+module
+
+public import Frontier.CollarJetBound
+
+@[expose] public section
 
 /-! Support budget for the one-sided passage test of the boundary layer. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

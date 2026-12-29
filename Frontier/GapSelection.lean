@@ -1,6 +1,10 @@
-import Frontier.MomentSequence
-import Frontier.AsymTransfer
-import Frontier.FixedDefect
+module
+
+public import Frontier.MomentSequence
+public import Frontier.AsymTransfer
+public import Frontier.FixedDefect
+
+@[expose] public section
 
 /-! Choose a single bounded approximation at any requested accuracy,
 with perimeter control. The limiting body remains fixed. -/

@@ -1,5 +1,9 @@
-import Frontier.ConcaveVariation
-import Frontier.PositiveSkin
+module
+
+public import Frontier.ConcaveVariation
+public import Frontier.PositiveSkin
+
+@[expose] public section
 
 /-! The centered normal speed used in R40 §2. No pressure identity is
 assumed. The energy derivative of the raw hull, feasibility of the

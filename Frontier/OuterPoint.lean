@@ -1,6 +1,10 @@
-import Frontier.OuterGradient
-import Frontier.OuterAmplitude
-import Frontier.OuterTransfer
+module
+
+public import Frontier.OuterGradient
+public import Frontier.OuterAmplitude
+public import Frontier.OuterTransfer
+
+@[expose] public section
 
 /-! Positive-part flux to control the first exterior moment. The test field
 vanishes inside the convex body, and the estimate uses no inner regularity. -/

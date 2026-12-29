@@ -1,4 +1,8 @@
-import Frontier.ChordApprox
+module
+
+public import Frontier.ChordApprox
+
+@[expose] public section
 
 /-! Uniform geometric witnesses retained across all tolerances. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

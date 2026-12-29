@@ -1,4 +1,8 @@
-import Frontier.Alexandrov
+module
+
+public import Frontier.Alexandrov
+
+@[expose] public section
 
 /-! A direct bounded-target form of the classical Rockafellar construction.
 Each list contains an arbitrary finite sequence of points of the relation.

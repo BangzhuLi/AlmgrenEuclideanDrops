@@ -1,4 +1,8 @@
-import Frontier.RankFlux
+module
+
+public import Frontier.RankFlux
+
+@[expose] public section
 
 /-! Bounds for the radial coefficient and the derivative of a variable
 matrix field applied to the position vector. -/

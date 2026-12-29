@@ -1,5 +1,9 @@
-import LiMath.Measure.Source
-import Frontier.EulerCharts
+module
+
+public import LiMath.Measure.Source
+public import Frontier.EulerCharts
+
+@[expose] public section
 
 /-! Null-set transport for a cylinder chart. No measurability of the predicate is required. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

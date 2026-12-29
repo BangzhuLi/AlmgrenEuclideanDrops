@@ -1,4 +1,8 @@
-import Frontier.InteriorSlopes
+module
+
+public import Frontier.InteriorSlopes
+
+@[expose] public section
 
 /-! Topological propagation inside the essential convex hull. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

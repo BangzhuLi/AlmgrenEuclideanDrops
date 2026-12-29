@@ -1,4 +1,8 @@
-import Frontier.LayerFluxSmooth
+module
+
+public import Frontier.LayerFluxSmooth
+
+@[expose] public section
 
 /-! First smooth the convex inverse potential at a fixed slope test,
 then remove the slope smoothing using absolute continuity of the paired

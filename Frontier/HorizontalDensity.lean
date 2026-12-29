@@ -1,5 +1,9 @@
-import Frontier.HorizontalLimit
-import Frontier.HorizontalAverage
+module
+
+public import Frontier.HorizontalLimit
+public import Frontier.HorizontalAverage
+
+@[expose] public section
 
 /-! Recover the horizontal distributional equation for compactly
 supported continuous weights and C¹ source tests. The two smooth

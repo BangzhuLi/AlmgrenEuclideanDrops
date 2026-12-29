@@ -1,6 +1,10 @@
-import Frontier.OuterPoint
-import Frontier.LevelApprox
-import Frontier.PotLocal
+module
+
+public import Frontier.OuterPoint
+public import Frontier.LevelApprox
+public import Frontier.PotLocal
+
+@[expose] public section
 
 open Set MeasureTheory Metric LiMath.Analysis
 open scoped Topology ContDiff NNReal

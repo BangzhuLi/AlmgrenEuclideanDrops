@@ -1,4 +1,8 @@
-import Frontier.ExtendSupport
+module
+
+public import Frontier.ExtendSupport
+
+@[expose] public section
 
 /-! L07. The same supporting field works for every positive parameter.
 The transport data and their full measure set may depend on that parameter. -/

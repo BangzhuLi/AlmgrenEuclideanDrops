@@ -1,4 +1,8 @@
-import Frontier.RealizeBoundary
+module
+
+public import Frontier.RealizeBoundary
+
+@[expose] public section
 
 /-! Bounds for arbitrary local scalar tests of the inverse displacement. -/
 

@@ -1,5 +1,9 @@
-import Frontier.GaussStress
-import Frontier.Reciprocity
+module
+
+public import Frontier.GaussStress
+public import Frontier.Reciprocity
+
+@[expose] public section
 
 /-! Smooth extensions of scalar normal traces and uniform control of reciprocal fluxes. -/
 open LiMath.Analysis

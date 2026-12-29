@@ -1,9 +1,13 @@
-import Frontier.ReciprocalBound
-import Frontier.ApproxLift
-import Frontier.AEDiff
-import Frontier.ClipExtend
-import Frontier.SmoothScalar
-import Frontier.NormalLip
+module
+
+public import Frontier.ReciprocalBound
+public import Frontier.ApproxLift
+public import Frontier.AEDiff
+public import Frontier.ClipExtend
+public import Frontier.SmoothScalar
+public import Frontier.NormalLip
+
+@[expose] public section
 
 /-! No second derivatives of the original Lipschitz Z are used. A globally
 smooth extension of the boundary normal and the divergence theorem remain

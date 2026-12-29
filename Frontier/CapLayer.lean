@@ -1,6 +1,10 @@
-import Frontier.RollingBall
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import Mathlib.Analysis.Convex.Topology
+module
+
+public import Frontier.RollingBall
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.Convex.Topology
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ENNReal Pointwise
 noncomputable section

@@ -1,4 +1,8 @@
-import Frontier.RollingNormal
+module
+
+public import Frontier.RollingNormal
+
+@[expose] public section
 open Set Filter
 open scoped Topology
 noncomputable section

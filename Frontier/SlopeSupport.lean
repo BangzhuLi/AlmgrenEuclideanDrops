@@ -1,5 +1,9 @@
-import Frontier.SlopeTight
-import Frontier.LevelDomain
+module
+
+public import Frontier.SlopeTight
+public import Frontier.LevelDomain
+
+@[expose] public section
 
 /-! Uniform bounds on the slopes of any fixed compact source core under
 signed inner collars. No upper curvature bounds are involved. -/

@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Measure.Support
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.Analysis.InnerProductSpace.Basic
+module
+
+public import Mathlib.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.Analysis.InnerProductSpace.Basic
+
+@[expose] public section
 
 /-! Localization on the support. No disjointness of neighborhoods is used. -/
 open Set Filter MeasureTheory MeasureTheory.Measure

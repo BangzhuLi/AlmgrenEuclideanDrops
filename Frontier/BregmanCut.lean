@@ -1,6 +1,10 @@
-import Frontier.TruncateFill
-import Frontier.CostTail
-import Frontier.SpliceBound
+module
+
+public import Frontier.TruncateFill
+public import Frontier.CostTail
+public import Frontier.SpliceBound
+
+@[expose] public section
 
 /-! Simultaneous approximation of energy and Bregman transport. -/
 open Set Filter MeasureTheory Metric

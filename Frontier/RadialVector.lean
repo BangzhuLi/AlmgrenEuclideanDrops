@@ -1,5 +1,9 @@
-import Frontier.RadialUnit
-import Frontier.RadialMean
+module
+
+public import Frontier.RadialUnit
+public import Frontier.RadialMean
+
+@[expose] public section
 
 /-! The radial kernel is fixed independently of the center and radius. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

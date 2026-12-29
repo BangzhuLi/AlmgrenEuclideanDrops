@@ -1,6 +1,10 @@
-import Frontier.RayArc
-import Frontier.GraphChord
-import Frontier.ClosedGradient
+module
+
+public import Frontier.RayArc
+public import Frontier.GraphChord
+public import Frontier.ClosedGradient
+
+@[expose] public section
 
 /-! A geometric input independent of the envelope. The curvature equation
 is used only in the boundary law. The graph bounds have a common radius. -/

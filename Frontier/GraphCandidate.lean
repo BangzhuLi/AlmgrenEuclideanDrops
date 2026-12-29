@@ -1,5 +1,9 @@
-import Frontier.GraphShape
-import Frontier.GraphSmooth
+module
+
+public import Frontier.GraphShape
+public import Frontier.GraphSmooth
+
+@[expose] public section
 
 /-! A smooth finite convex coercive potential suffices for full
 stationarity on the actual convex-class minimizer. -/

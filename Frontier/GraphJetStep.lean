@@ -1,5 +1,9 @@
-import Frontier.GraphColumns
-import Frontier.GraphDQMean
+module
+
+public import Frontier.GraphColumns
+public import Frontier.GraphDQMean
+
+@[expose] public section
 open Set Metric Filter MeasureTheory
 open scoped ContDiff
 noncomputable section

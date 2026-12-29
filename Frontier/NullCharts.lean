@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Measure.Hausdorff
-import Mathlib.Analysis.Calculus.Rademacher
+module
+
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+public import Mathlib.Analysis.Calculus.Rademacher
+
+@[expose] public section
 
 /-! A chart need not be injective to transfer null exceptional sets.
 The exponent is the dimension of the parameter space. -/

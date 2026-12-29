@@ -1,4 +1,8 @@
-import Frontier.LocalDerivative
+module
+
+public import Frontier.LocalDerivative
+
+@[expose] public section
 
 /-! Signed losses for localized tests. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

@@ -1,4 +1,8 @@
-import Frontier.FrozenAffine
+module
+
+public import Frontier.FrozenAffine
+
+@[expose] public section
 
 /-! Difference quotients of first order jets on the two nested scales
 used for the interior regularity step. -/

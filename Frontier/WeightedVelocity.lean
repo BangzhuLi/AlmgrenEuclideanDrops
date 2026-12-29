@@ -1,4 +1,8 @@
-import Frontier.SphereGap
+module
+
+public import Frontier.SphereGap
+
+@[expose] public section
 
 /-! Cancellation of the inverse chord scale in the weighted contact velocity. -/
 

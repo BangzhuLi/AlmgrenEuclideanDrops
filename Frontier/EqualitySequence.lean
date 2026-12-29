@@ -1,5 +1,9 @@
-import Frontier.InteriorLoss
-import Frontier.ReplacementLimit
+module
+
+public import Frontier.InteriorLoss
+public import Frontier.ReplacementLimit
+
+@[expose] public section
 
 /-! Equality implies small defect on an exhausting sequence. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

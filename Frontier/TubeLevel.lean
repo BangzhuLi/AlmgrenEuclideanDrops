@@ -1,6 +1,10 @@
-import Frontier.TubeControl
-import Frontier.TiltRegular
-import Frontier.TubeProjection
+module
+
+public import Frontier.TubeControl
+public import Frontier.TiltRegular
+public import Frontier.TubeProjection
+
+@[expose] public section
 
 /-! Smooth strictly convex levels with quantitative Euler control. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

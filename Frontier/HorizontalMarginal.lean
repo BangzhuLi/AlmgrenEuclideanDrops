@@ -1,5 +1,9 @@
-import Frontier.HorizontalPair
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+module
+
+public import Frontier.HorizontalPair
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+
+@[expose] public section
 
 /-! Select one finite displacement law, common to all interior tests. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

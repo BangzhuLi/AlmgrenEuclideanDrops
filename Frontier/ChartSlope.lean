@@ -1,10 +1,14 @@
-import Frontier.HeavyContact
-import Frontier.ChordEstimate
-import Frontier.RayChart
-import Frontier.RayTest
-import Frontier.WeightedVelocity
-import Frontier.UpperTests
-import Frontier.SlopeRegularity
+module
+
+public import Frontier.HeavyContact
+public import Frontier.ChordEstimate
+public import Frontier.RayChart
+public import Frontier.RayTest
+public import Frontier.WeightedVelocity
+public import Frontier.UpperTests
+public import Frontier.SlopeRegularity
+
+@[expose] public section
 
 /-! Geometry-to-envelope estimate. No support, optimality, derivative of the
 envelope, or uniformity of the moving radii is assumed in ChartData. -/

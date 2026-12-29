@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
-import Mathlib.Analysis.Calculus.Gradient.Basic
-import Mathlib.Tactic.Linarith
-import Frontier.Roof
+module
+
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.Tactic.Linarith
+public import Frontier.Roof
+
+@[expose] public section
 
 /-! Differentiating the support field. No continuity of its derivative
 and no extension of that field across the boundary are required. -/

@@ -1,6 +1,10 @@
-import Frontier.SlopeInterior
-import Frontier.SlopeSupport
-import Frontier.HorizontalRate
+module
+
+public import Frontier.SlopeInterior
+public import Frontier.SlopeSupport
+public import Frontier.HorizontalRate
+
+@[expose] public section
 
 /-! Uniform source testing in a two-sided signed collar. Neither smooth
 stationarity nor a common bound on target diameters is needed. -/

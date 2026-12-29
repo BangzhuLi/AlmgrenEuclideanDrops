@@ -1,6 +1,10 @@
-import Crossing.Papers.EuclideanShape
-import Frontier.RankComparison
-import Frontier.GlobalDrops
+module
+
+public import Crossing.Papers.EuclideanShape
+public import Frontier.RankComparison
+public import Frontier.GlobalDrops
+
+@[expose] public section
 
 /-! Paper I, Theorem 1.2. The uniform chord modulus is a conclusion of
 the original variational problem. No high-dimensional classical

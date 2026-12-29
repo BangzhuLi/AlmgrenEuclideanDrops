@@ -1,5 +1,9 @@
-import Frontier.MovingCost
-import Frontier.BodyPerimeter
+module
+
+public import Frontier.MovingCost
+public import Frontier.BodyPerimeter
+
+@[expose] public section
 
 /-! Lower semicontinuity for a moving transport comparison. -/
 open Set Filter MeasureTheory Metric

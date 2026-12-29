@@ -1,5 +1,9 @@
-import Frontier.ShearMap
-import Frontier.SlopeTight
+module
+
+public import Frontier.ShearMap
+public import Frontier.SlopeTight
+
+@[expose] public section
 
 /-! A common homothetic core for a convex body and the inverse shear.
 The part left out has volume at most linear in the shear parameter. -/

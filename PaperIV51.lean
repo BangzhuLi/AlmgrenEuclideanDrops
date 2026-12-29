@@ -1,4 +1,8 @@
-import PaperIV5
+module
+
+public import PaperIV5
+
+@[expose] public section
 
 /-! Paper I v5.1. Geometric specification audit.
 

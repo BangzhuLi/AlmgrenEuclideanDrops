@@ -1,8 +1,12 @@
-import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
-import Mathlib.Analysis.Convex.Measure
-import Mathlib.Topology.MetricSpace.HausdorffDistance
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
+public import Mathlib.Analysis.Convex.Measure
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 open Set Filter MeasureTheory Metric
 open scoped Topology ENNReal

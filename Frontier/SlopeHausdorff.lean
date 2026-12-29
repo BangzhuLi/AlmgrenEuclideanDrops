@@ -1,5 +1,9 @@
-import Frontier.SlopeCluster
-import Frontier.ConvexRolling
+module
+
+public import Frontier.SlopeCluster
+public import Frontier.ConvexRolling
+
+@[expose] public section
 
 /-! Paper I §8.3 and §10.1. Local uniform convergence of the regularized
 slope maps follows from Hausdorff convergence and unique outer normals

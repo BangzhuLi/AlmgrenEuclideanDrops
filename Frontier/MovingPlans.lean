@@ -1,5 +1,9 @@
-import Frontier.MaxCoupling
-import Frontier.PerimeterLSC
+module
+
+public import Frontier.MaxCoupling
+public import Frontier.PerimeterLSC
+
+@[expose] public section
 
 /-! Moving couplings and compactly supported first marginals. -/
 open Set Filter MeasureTheory Metric

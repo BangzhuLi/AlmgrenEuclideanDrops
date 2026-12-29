@@ -1,10 +1,14 @@
-import Frontier.Model
-import Mathlib.MeasureTheory.Measure.Support
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.Analysis.Convex.Hull
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Choose
+module
+
+public import Frontier.Model
+public import Mathlib.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.Analysis.Convex.Hull
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Choose
+
+@[expose] public section
 
 /-! Uniform mass in all directions from an interior point of the support hull.
 The sets witnessing the directions may vary, but all lie in one bounded ball.

@@ -1,5 +1,9 @@
-import Frontier.SkinGauss
-import Frontier.ChartSurface
+module
+
+public import Frontier.SkinGauss
+public import Frontier.ChartSurface
+
+@[expose] public section
 
 /-! A rank-one flux test with a clipped affine profile. At either corner,
 differentiability of the composite forces a zero directional derivative. -/

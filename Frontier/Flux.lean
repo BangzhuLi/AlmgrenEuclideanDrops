@@ -1,4 +1,8 @@
-import Frontier.BoundaryAtlas
+module
+
+public import Frontier.BoundaryAtlas
+
+@[expose] public section
 
 /-! Contraction of the stress with the outer normal. The ambient normal
 derivatives of the fields need not be determined by the boundary data. -/

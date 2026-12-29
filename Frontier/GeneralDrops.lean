@@ -1,5 +1,9 @@
-import Frontier.GlobalDrops
-import Frontier.EqualityTranslate
+module
+
+public import Frontier.GlobalDrops
+public import Frontier.EqualityTranslate
+
+@[expose] public section
 
 /-! General-potential conclusions at every positive volume. -/
 open Set Filter MeasureTheory

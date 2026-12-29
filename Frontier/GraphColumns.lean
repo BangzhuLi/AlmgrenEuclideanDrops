@@ -1,4 +1,8 @@
-import Frontier.GraphLevel
+module
+
+public import Frontier.GraphLevel
+
+@[expose] public section
 
 /-! Reassembling smoothness from directional columns, including dimension zero. -/
 open Set Metric

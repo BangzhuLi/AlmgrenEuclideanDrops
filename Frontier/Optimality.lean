@@ -1,4 +1,8 @@
-import Frontier.Existence
+module
+
+public import Frontier.Existence
+
+@[expose] public section
 
 /-! Unnormalized squared cost. The comparison runs over all joint measures
 with the indicated marginals, including measures not induced by maps. -/

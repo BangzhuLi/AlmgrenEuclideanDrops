@@ -1,4 +1,8 @@
-import Frontier.CollarTraceJet
+module
+
+public import Frontier.CollarTraceJet
+
+@[expose] public section
 
 /-! Uniform trace control despite degeneration of the graph normal.
 The derivative loss is measured against the full inverse cost. -/

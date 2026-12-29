@@ -1,5 +1,9 @@
-import Frontier.MeasurableDrops
-import Frontier.GlobalDrops
+module
+
+public import Frontier.MeasurableDrops
+public import Frontier.GlobalDrops
+
+@[expose] public section
 
 /-! R53 E5. The body is chosen before the modulus or any competitor. -/
 open Set MeasureTheory

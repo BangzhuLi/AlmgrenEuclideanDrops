@@ -1,4 +1,8 @@
-import Frontier.BoundaryEnvelope
+module
+
+public import Frontier.BoundaryEnvelope
+
+@[expose] public section
 
 /-! Short optimal representations on a common sphere and their chord identities. -/
 open Set

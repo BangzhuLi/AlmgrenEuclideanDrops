@@ -1,5 +1,9 @@
-import Frontier.SphereGap
-import LiMath.Analysis.DoubleZero
+module
+
+public import Frontier.SphereGap
+public import LiMath.Analysis.DoubleZero
+
+@[expose] public section
 
 /-! A fourth-order bound for the actual normal derivative along a short chord.
 The derivative estimates assumed here concern the surface parametrization. -/

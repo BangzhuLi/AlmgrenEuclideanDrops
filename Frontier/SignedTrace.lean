@@ -1,4 +1,8 @@
-import Frontier.SignedCollar
+module
+
+public import Frontier.SignedCollar
+
+@[expose] public section
 open Set Filter
 open scoped Topology
 noncomputable section

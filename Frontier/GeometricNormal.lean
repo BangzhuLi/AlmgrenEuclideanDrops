@@ -1,5 +1,9 @@
-import Frontier.StationaryGeometry
-import Frontier.NormalExtension
+module
+
+public import Frontier.StationaryGeometry
+public import Frontier.NormalExtension
+
+@[expose] public section
 open Set Filter
 open scoped ContDiff Topology
 noncomputable section

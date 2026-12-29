@@ -1,4 +1,8 @@
-import Frontier.SlopeControl
+module
+
+public import Frontier.SlopeControl
+
+@[expose] public section
 
 /-! A product test for the difference variable. Along diagonal directions
 the derivative on the weight cancels exactly. -/

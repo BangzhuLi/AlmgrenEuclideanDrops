@@ -1,5 +1,9 @@
-import Frontier.FluxFunctional
-import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+module
+
+public import Frontier.FluxFunctional
+public import Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap
+
+@[expose] public section
 
 /-! A first-order Gauss formula when the true outward unit normal is
 only continuous on the supporting boundary. The positive trace of the

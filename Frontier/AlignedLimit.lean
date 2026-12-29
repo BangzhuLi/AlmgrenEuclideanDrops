@@ -1,5 +1,9 @@
-import Frontier.AlignedMass
-import Frontier.AlignedPairs
+module
+
+public import Frontier.AlignedMass
+public import Frontier.AlignedPairs
+
+@[expose] public section
 
 /-! Paper I §10.1. Global convergence of the translated targets from
 product tests on the displacement graph. -/

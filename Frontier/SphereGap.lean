@@ -1,4 +1,8 @@
-import Frontier.BoundaryMotion
+module
+
+public import Frontier.BoundaryMotion
+
+@[expose] public section
 
 /-! Derivatives along a curve of the gap below an enclosing sphere.
 The bounds on the path use powers of the chord length, not a bound

@@ -1,7 +1,11 @@
-import Frontier.DirectionalCost
-import Frontier.DirectionParts
-import Frontier.InverseLimit
-import Frontier.GradientSequence
+module
+
+public import Frontier.DirectionalCost
+public import Frontier.DirectionParts
+public import Frontier.InverseLimit
+public import Frontier.GradientSequence
+
+@[expose] public section
 
 /-! R53, local core step. A weighted inverse trace is bounded on any
 target by the whole-space variation of the nonnegative scalar test. -/

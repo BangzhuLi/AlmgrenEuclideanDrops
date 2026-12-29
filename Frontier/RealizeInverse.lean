@@ -1,4 +1,8 @@
-import Frontier.WeakInverse
+module
+
+public import Frontier.WeakInverse
+
+@[expose] public section
 
 /-! Passage from a realized comparison deficit to weak inverse estimates.
 The same displacement is used on every target ball. -/

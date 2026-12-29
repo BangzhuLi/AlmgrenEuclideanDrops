@@ -1,6 +1,10 @@
-import Frontier.SourceLocality
-import Frontier.StationaryFirstMoment
-import Frontier.SupportGap
+module
+
+public import Frontier.SourceLocality
+public import Frontier.StationaryFirstMoment
+public import Frontier.SupportGap
+
+@[expose] public section
 
 /-! Reduce the stationary problem to a coercive variational problem
 without changing the gap at any target. -/

@@ -1,5 +1,9 @@
-import Frontier.CouplingError
-import Frontier.MaxCoupling
+module
+
+public import Frontier.CouplingError
+public import Frontier.MaxCoupling
+
+@[expose] public section
 
 /-! Global comparison from geometric data. The proof maximizes the linear
 cost on a compact class once, before quantifying over the regularization

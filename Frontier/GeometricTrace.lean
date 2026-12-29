@@ -1,5 +1,9 @@
-import Frontier.GeometricNormal
-import Frontier.RayArc
+module
+
+public import Frontier.GeometricNormal
+public import Frontier.RayArc
+
+@[expose] public section
 
 open Set Filter
 open scoped ContDiff Topology

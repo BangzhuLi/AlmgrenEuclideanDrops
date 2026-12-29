@@ -1,6 +1,10 @@
-import Frontier.GlobalBregman
-import Frontier.SharpCoefficient
-import Frontier.SquareCost
+module
+
+public import Frontier.GlobalBregman
+public import Frontier.SharpCoefficient
+public import Frontier.SquareCost
+
+@[expose] public section
 
 /-! Global consequences without a smoothness or growth-rate assumption on the potential. -/
 open Set Filter MeasureTheory Metric

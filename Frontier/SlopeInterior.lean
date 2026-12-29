@@ -1,5 +1,9 @@
-import Frontier.SlopeScalar
-import Frontier.SlopeCutoff
+module
+
+public import Frontier.SlopeScalar
+public import Frontier.SlopeCutoff
+
+@[expose] public section
 
 /-! The unweighted interior part of Paper I, Lemma 9.2, for one bounded
 target. The estimate has no dependence on the global forward slope bound. -/

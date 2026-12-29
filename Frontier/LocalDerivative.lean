@@ -1,6 +1,10 @@
-import Frontier.InverseTrace
-import Frontier.FatouDefect
-import Frontier.MarginLimit
+module
+
+public import Frontier.InverseTrace
+public import Frontier.FatouDefect
+public import Frontier.MarginLimit
+
+@[expose] public section
 
 /-! Local signed trace bounds for compositions in the target. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

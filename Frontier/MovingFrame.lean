@@ -1,5 +1,9 @@
-import Frontier.RootExcess
-import Frontier.Bridge
+module
+
+public import Frontier.RootExcess
+public import Frontier.Bridge
+
+@[expose] public section
 
 /-! A directional estimate for the inverse transport derivative.
 All spectral computations concern S N S⁻¹, which is symmetric in

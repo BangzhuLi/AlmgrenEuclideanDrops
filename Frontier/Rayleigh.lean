@@ -1,8 +1,12 @@
-import Crossing.Spectral
-import LiMath.Geometry.Transport27
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.LinearAlgebra.Trace
-import Mathlib.Tactic.Ring
+module
+
+public import Crossing.Spectral
+public import LiMath.Geometry.Transport27
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.LinearAlgebra.Trace
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! The weighted trace estimate on endomorphisms in a common orthonormal frame. -/
 namespace Crossing.MetricOT

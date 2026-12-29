@@ -1,5 +1,9 @@
-import Frontier.GraphPressure
-import Frontier.GraphCandidate
+module
+
+public import Frontier.GraphPressure
+public import Frontier.GraphCandidate
+
+@[expose] public section
 
 /-! Paper I, regularity in the original coordinates. Local graphs cover
 the actual boundary. The level-set bound is on the derivative of the

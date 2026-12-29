@@ -1,7 +1,11 @@
-import Frontier.GraphCoercive
-import Frontier.RankComparison
-import Frontier.PlaneStationary
-import Frontier.ChordPositive
+module
+
+public import Frontier.GraphCoercive
+public import Frontier.RankComparison
+public import Frontier.PlaneStationary
+public import Frontier.ChordPositive
+
+@[expose] public section
 
 /-! Positive principal curvatures and the pointwise pressure equation
 for C² defining functions in all dimensions at least two. -/

@@ -1,5 +1,9 @@
-import Frontier.Pointwise
-import Mathlib.Analysis.InnerProductSpace.Spectrum
+module
+
+public import Frontier.Pointwise
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
+
+@[expose] public section
 
 /-! The sign used before applying Fatou to the forward approximations.
 The test Hessian can be singular and has no determinant constraint. -/

@@ -1,4 +1,8 @@
-import Frontier.RadialDerivative
+module
+
+public import Frontier.RadialDerivative
+
+@[expose] public section
 
 /-! The derivative of a radial average of a curl-free Lipschitz field
 depends only on its divergence on the weighted ball. The estimate

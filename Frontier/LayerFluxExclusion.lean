@@ -1,4 +1,8 @@
-import Frontier.LayerFluxWitness
+module
+
+public import Frontier.LayerFluxWitness
+
+@[expose] public section
 
 /-! Contradiction on the same minimizing translations. A common
 geometric cutoff and slope approximation on a tail suffice. -/

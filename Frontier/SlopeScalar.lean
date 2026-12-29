@@ -1,5 +1,9 @@
-import Frontier.SmoothScalar
-import Frontier.SlopeCoreTest
+module
+
+public import Frontier.SmoothScalar
+public import Frontier.SlopeCoreTest
+
+@[expose] public section
 
 /-! Uniformly approximate the scalar weight while preserving its two
 bounds. Only the source marginal is used in the limiting integral. -/

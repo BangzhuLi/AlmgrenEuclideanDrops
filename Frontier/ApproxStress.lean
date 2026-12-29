@@ -1,4 +1,8 @@
-import Frontier.StressLimit
+module
+
+public import Frontier.StressLimit
+
+@[expose] public section
 
 /-! A uniform error in the prescribed scalar curvature contributes only
 a boundary flux proportional to the norm of the test field. -/

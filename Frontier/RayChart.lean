@@ -1,5 +1,9 @@
-import Frontier.MovingPair
-import Frontier.ShortChord
+module
+
+public import Frontier.MovingPair
+public import Frontier.ShortChord
+
+@[expose] public section
 
 /-! Local radial parametrization from a second supporting point and its
 consequences for an optimal barycentric representation. -/

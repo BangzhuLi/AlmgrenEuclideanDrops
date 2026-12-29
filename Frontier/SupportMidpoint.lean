@@ -1,9 +1,13 @@
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Analysis.Convex.Function
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Module
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Convex.Function
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 open Set
 noncomputable section
 namespace Crossing.Contact

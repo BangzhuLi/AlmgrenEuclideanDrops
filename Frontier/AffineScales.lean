@@ -1,4 +1,8 @@
-import Frontier.TangentGraphEuler
+module
+
+public import Frontier.TangentGraphEuler
+
+@[expose] public section
 
 /-! A power-scale Campanato criterion for vector fields. At scale t
 the averaging radius may be t², but the affine approximation needs

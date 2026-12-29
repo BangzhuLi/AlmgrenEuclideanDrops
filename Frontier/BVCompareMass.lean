@@ -1,5 +1,9 @@
-import Frontier.BVLoss
-import Frontier.BVOverlap
+module
+
+public import Frontier.BVLoss
+public import Frontier.BVOverlap
+
+@[expose] public section
 
 /-! Positive local concentration from translation loss by averaging over shifts. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

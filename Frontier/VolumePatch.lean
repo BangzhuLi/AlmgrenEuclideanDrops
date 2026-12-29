@@ -1,5 +1,9 @@
-import Frontier.FillRadius
-import Frontier.BallFill
+module
+
+public import Frontier.FillRadius
+public import Frontier.BallFill
+
+@[expose] public section
 
 /-! Preserving the mass by filling a small ball. -/
 open Set Filter MeasureTheory Metric

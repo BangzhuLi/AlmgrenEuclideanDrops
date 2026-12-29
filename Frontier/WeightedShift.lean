@@ -1,4 +1,8 @@
-import Frontier.BVShiftTest
+module
+
+public import Frontier.BVShiftTest
+
+@[expose] public section
 
 /-! Distributions with zero horizontal derivative, tested along translated segments. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

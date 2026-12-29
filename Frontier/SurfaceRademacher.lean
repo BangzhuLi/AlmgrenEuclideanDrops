@@ -1,6 +1,10 @@
-import Frontier.ChartSurface
-import Frontier.NormalFoot
-import Frontier.NullCharts
+module
+
+public import Frontier.ChartSurface
+public import Frontier.NormalFoot
+public import Frontier.NullCharts
+
+@[expose] public section
 
 /-! Rademacher on the tangent charts, followed by projection. Applying
 ambient Rademacher directly to the boundary would lose the entire surface. -/

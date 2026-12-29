@@ -1,4 +1,8 @@
-import Frontier.Loss
+module
+
+public import Frontier.Loss
+
+@[expose] public section
 
 noncomputable section
 namespace Crossing.MetricOT

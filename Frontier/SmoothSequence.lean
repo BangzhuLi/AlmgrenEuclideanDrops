@@ -1,5 +1,9 @@
-import Frontier.EqualVolume
-import Frontier.LevelBounds
+module
+
+public import Frontier.EqualVolume
+public import Frontier.LevelBounds
+
+@[expose] public section
 
 /-! Equivolume smooth approximation with a fixed inball. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

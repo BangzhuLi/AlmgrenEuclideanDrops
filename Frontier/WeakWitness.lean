@@ -1,4 +1,8 @@
-import Frontier.RealizeBoundary
+module
+
+public import Frontier.RealizeBoundary
+
+@[expose] public section
 open Set Filter MeasureTheory MeasureTheory.Measure Metric
 open scoped Topology NNReal ENNReal
 noncomputable section

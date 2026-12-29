@@ -1,5 +1,9 @@
-import Frontier.ProductConvergence
-import Frontier.AlignedCost
+module
+
+public import Frontier.ProductConvergence
+public import Frontier.AlignedCost
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure Metric
 open scoped Topology ENNReal

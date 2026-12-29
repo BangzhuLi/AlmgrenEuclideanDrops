@@ -1,7 +1,11 @@
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.Analysis.Convex.Function
-import Mathlib.Analysis.InnerProductSpace.Dual
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Analysis.Convex.Function
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 open Set
 

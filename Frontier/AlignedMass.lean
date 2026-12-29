@@ -1,4 +1,8 @@
-import Frontier.AlignedCost
+module
+
+public import Frontier.AlignedCost
+
+@[expose] public section
 
 /-! A fixed-translation estimate for Paper I §10.1. A truncated quadratic
 displacement controls the cube of the global symmetric difference. This

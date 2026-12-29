@@ -1,4 +1,8 @@
-import Frontier.DotExhaustion
+module
+
+public import Frontier.DotExhaustion
+
+@[expose] public section
 
 /-! Transfer of a correlation maximizer along an injective source field
 with a measurable left inverse on the source distribution. -/

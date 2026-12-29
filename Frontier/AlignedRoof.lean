@@ -1,5 +1,9 @@
-import Frontier.AlignedTransport
-import Frontier.UniformSlope
+module
+
+public import Frontier.AlignedTransport
+public import Frontier.UniformSlope
+
+@[expose] public section
 
 /-! Core estimates for the regularized roof maps. The lower modulus is
 inherited from the common source radius, including when the good points

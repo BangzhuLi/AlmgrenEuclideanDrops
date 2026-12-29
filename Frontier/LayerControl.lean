@@ -1,4 +1,8 @@
-import Frontier.HullRate
+module
+
+public import Frontier.HullRate
+
+@[expose] public section
 
 /-! Uniform divergence estimates for products of a fixed vector field
 with a bounded equi-Lipschitz family on a compact neighbourhood. -/

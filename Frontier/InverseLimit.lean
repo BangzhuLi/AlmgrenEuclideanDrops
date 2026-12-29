@@ -1,5 +1,9 @@
-import Frontier.FatouBound
-import Frontier.InverseIntegral
+module
+
+public import Frontier.FatouBound
+public import Frontier.InverseIntegral
+
+@[expose] public section
 
 /-! The singular part of a limiting derivative need not be measured or
 assumed to vanish. Only an a.e. limit of two smooth fields enters. -/

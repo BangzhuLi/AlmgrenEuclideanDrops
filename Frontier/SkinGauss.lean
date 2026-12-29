@@ -1,8 +1,12 @@
-import Frontier.RadialGauss
-import Frontier.ConcaveVariation
-import Frontier.BodyPerimeter
-import Mathlib.Geometry.Manifold.PartitionOfUnity
-import Frontier.PerimeterSurface
+module
+
+public import Frontier.RadialGauss
+public import Frontier.ConcaveVariation
+public import Frontier.BodyPerimeter
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+public import Frontier.PerimeterSurface
+
+@[expose] public section
 
 /-! Continuous unit normal data suffice to calibrate the variational
 perimeter. A partition of unity preserves the unit ball constraint. -/

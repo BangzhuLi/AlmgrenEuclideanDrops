@@ -1,4 +1,8 @@
-import Frontier.SlopeControl
+module
+
+public import Frontier.SlopeControl
+
+@[expose] public section
 
 /-! Compensated passage for a Lipschitz inverse, localized in slope
 space. The target may have empty interior. -/

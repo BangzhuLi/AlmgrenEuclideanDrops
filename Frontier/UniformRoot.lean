@@ -1,4 +1,8 @@
-import Frontier.SqrtError
+module
+
+public import Frontier.SqrtError
+
+@[expose] public section
 
 /-! A common L¹ majorant, independent of the test and both directions. -/
 open Set Filter MeasureTheory

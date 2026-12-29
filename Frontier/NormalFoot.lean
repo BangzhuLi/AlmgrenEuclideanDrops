@@ -1,5 +1,9 @@
-import Frontier.DistanceGradient
-import Frontier.SignedTrace
+module
+
+public import Frontier.DistanceGradient
+public import Frontier.SignedTrace
+
+@[expose] public section
 
 /-! Project to the boundary before differentiating a normal. On the
 boundary the distance factor vanishes, so differentiability of the normal

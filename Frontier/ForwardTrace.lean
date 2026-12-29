@@ -1,9 +1,13 @@
-import Frontier.FatouBound
-import Frontier.SmoothGauss
-import Frontier.ForwardTest
-import Frontier.Slopes
-import Frontier.Symmetry
-import Frontier.AEDiff
+module
+
+public import Frontier.FatouBound
+public import Frontier.SmoothGauss
+public import Frontier.ForwardTest
+public import Frontier.Slopes
+public import Frontier.Symmetry
+public import Frontier.AEDiff
+
+@[expose] public section
 
 /-! Forward transport: bounded boundary data control the integrated trace.
 The Lipschitz constants are allowed to diverge along the approximations. -/

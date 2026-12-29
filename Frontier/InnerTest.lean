@@ -1,6 +1,10 @@
-import Frontier.SignedDefect
-import Frontier.DirectionParts
-import Frontier.DirectionalLimit
+module
+
+public import Frontier.SignedDefect
+public import Frontier.DirectionParts
+public import Frontier.DirectionalLimit
+
+@[expose] public section
 
 /-! Remove the mollification of the backward potential with a fixed smooth outer field. -/
 open Set Filter MeasureTheory MeasureTheory.Measure Metric

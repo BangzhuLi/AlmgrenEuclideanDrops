@@ -1,4 +1,8 @@
-import Frontier.HullRate
+module
+
+public import Frontier.HullRate
+
+@[expose] public section
 
 /-! A common pair of constant-speed layers and a uniform bound for their
 volume gap. Both the moving sublevel and the initial body lie in the band. -/

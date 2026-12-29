@@ -1,5 +1,9 @@
-import Frontier.SmoothOuter
-import Frontier.DirectionalLimit
+module
+
+public import Frontier.SmoothOuter
+public import Frontier.DirectionalLimit
+
+@[expose] public section
 
 /-! Convergence of scalar pairings for the outer limit. -/
 open Set Filter MeasureTheory MeasureTheory.Measure Metric

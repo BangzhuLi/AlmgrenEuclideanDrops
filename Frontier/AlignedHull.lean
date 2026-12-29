@@ -1,4 +1,8 @@
-import Frontier.AlignedTransport
+module
+
+public import Frontier.AlignedTransport
+
+@[expose] public section
 
 /-! Interior inclusion from dense limiting pairs by separation. This avoids
 perturbing simplices. Preliminary translations may depend on the index. -/

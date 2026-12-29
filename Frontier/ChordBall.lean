@@ -1,4 +1,8 @@
-import Frontier.LevelApprox
+module
+
+public import Frontier.LevelApprox
+
+@[expose] public section
 
 /-! An outer ball gives a supporting lower bound for the signed distance,
 also for points strictly inside the body. -/

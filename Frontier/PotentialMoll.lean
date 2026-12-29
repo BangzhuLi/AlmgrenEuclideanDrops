@@ -1,8 +1,12 @@
-import Frontier.VectorSmooth
-import Frontier.AffineNull
-import Mathlib.Analysis.Calculus.Gradient.Basic
-import Mathlib.Analysis.Calculus.Rademacher
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import Frontier.VectorSmooth
+public import Frontier.AffineNull
+public import Mathlib.Analysis.Calculus.Gradient.Basic
+public import Mathlib.Analysis.Calculus.Rademacher
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+
+@[expose] public section
 
 open Set MeasureTheory Filter Metric ContinuousLinearMap
 open scoped Topology NNReal Convolution

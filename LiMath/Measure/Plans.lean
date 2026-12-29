@@ -1,10 +1,14 @@
-import Mathlib.MeasureTheory.Measure.Sub
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.MeasureTheory.Measure.Prokhorov
-import Mathlib.MeasureTheory.Measure.Prod
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Topology.ContinuousMap.Bounded.Normed
+module
+
+public import Mathlib.MeasureTheory.Measure.Sub
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+public import Mathlib.MeasureTheory.Measure.Prod
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+
+@[expose] public section
 
 /-! Existence of a maximizing transport plan. Keeping probabilities on the
 ambient product space avoids any extension or identification of measures

@@ -1,5 +1,9 @@
-import Frontier.Replacement
-import Frontier.Splice
+module
+
+public import Frontier.Replacement
+public import Frontier.Splice
+
+@[expose] public section
 
 /-! Stability of the Bregman infimum under a change of the second marginal. -/
 open Set Filter MeasureTheory Metric

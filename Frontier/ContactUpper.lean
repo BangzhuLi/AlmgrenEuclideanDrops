@@ -1,8 +1,12 @@
-import Frontier.RegularizedComparison
-import Frontier.ForwardTest
-import LiMath.Geometry.Trace26
-import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
-import Mathlib.Analysis.Convex.Jensen
+module
+
+public import Frontier.RegularizedComparison
+public import Frontier.ForwardTest
+public import LiMath.Geometry.Trace26
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
+public import Mathlib.Analysis.Convex.Jensen
+
+@[expose] public section
 
 /-!
 Crossing Structure L05, L06 replay. R22 §§3–5, R30 lines 245–267 and 375–398.

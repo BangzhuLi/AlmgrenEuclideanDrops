@@ -1,5 +1,9 @@
-import Frontier.StressBoundary
-import Frontier.BoundaryIntegral
+module
+
+public import Frontier.StressBoundary
+public import Frontier.BoundaryIntegral
+
+@[expose] public section
 
 /-! The divergence theorem remains an independent input. All measures
 are explicit. No identification of surface mass with BV perimeter is made. -/

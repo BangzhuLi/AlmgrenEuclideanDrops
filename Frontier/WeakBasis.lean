@@ -1,6 +1,10 @@
-import Frontier.WeakSaturation
-import Frontier.MixedApproximation
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Frontier.WeakSaturation
+public import Frontier.MixedApproximation
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 open Set MeasureTheory MeasureTheory.Measure Filter Metric
 open scoped Topology ENNReal ContDiff
 noncomputable section

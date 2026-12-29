@@ -1,4 +1,8 @@
-import Frontier.HalfChord
+module
+
+public import Frontier.HalfChord
+
+@[expose] public section
 
 /-! Integrating a half-chord estimate over a bounded convex set.
 The moving endpoint has coefficient at least one half. -/

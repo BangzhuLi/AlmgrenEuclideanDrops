@@ -1,4 +1,8 @@
-import Frontier.RadialScale
+module
+
+public import Frontier.RadialScale
+
+@[expose] public section
 
 /-! Construction of an even normalized radial kernel from a scalar
 bump applied to the squared norm, in every finite dimension. -/

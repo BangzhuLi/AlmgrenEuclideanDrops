@@ -1,6 +1,10 @@
-import Frontier.TubeMoll
-import Mathlib.Analysis.Calculus.Rademacher
-import Mathlib.Analysis.Calculus.ContDiff.RCLike
+module
+
+public import Frontier.TubeMoll
+public import Mathlib.Analysis.Calculus.Rademacher
+public import Mathlib.Analysis.Calculus.ContDiff.RCLike
+
+@[expose] public section
 
 /-! A radial integration by parts for Lipschitz vector fields. The
 Jacobian may be defined only almost everywhere. No derivative of the

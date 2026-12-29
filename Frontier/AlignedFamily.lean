@@ -1,6 +1,10 @@
-import Frontier.CollarAlignment
-import Frontier.ZeroAlignment
-import Frontier.AlignedHull
+module
+
+public import Frontier.CollarAlignment
+public import Frontier.ZeroAlignment
+public import Frontier.AlignedHull
+
+@[expose] public section
 
 /-! One shift and one subsequence simultaneously for target volume,
 the forward maps and every inverse subgradient on all interior cores. -/

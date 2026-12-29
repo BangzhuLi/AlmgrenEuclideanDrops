@@ -1,4 +1,8 @@
-import Mathlib.Analysis.InnerProductSpace.Spectrum
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
+
+@[expose] public section
 
 namespace Crossing.MetricOT
 

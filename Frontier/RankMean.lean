@@ -1,5 +1,9 @@
-import Frontier.RankUniform
-import Frontier.ChordBall
+module
+
+public import Frontier.RankUniform
+public import Frontier.ChordBall
+
+@[expose] public section
 
 /-! Geometric reduction. The scalar mean inequality is the only explicit
 analytic premise in this part. It applies at the origin of every chart,

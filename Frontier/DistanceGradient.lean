@@ -1,5 +1,9 @@
-import Frontier.SignedCollar
-import Frontier.SupportGradient
+module
+
+public import Frontier.SignedCollar
+public import Frontier.SupportGradient
+
+@[expose] public section
 
 /-! The support formula realizes the signed distance, and its gradient
 on a collar realizes every maximizing direction. -/

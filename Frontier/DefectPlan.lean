@@ -1,6 +1,10 @@
-import Frontier.ApproxCoupling
-import Frontier.SmoothSequence
-import Frontier.MovingLimit
+module
+
+public import Frontier.ApproxCoupling
+public import Frontier.SmoothSequence
+public import Frontier.MovingLimit
+
+@[expose] public section
 
 /-! Uniform error at equal volume for mollified data. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

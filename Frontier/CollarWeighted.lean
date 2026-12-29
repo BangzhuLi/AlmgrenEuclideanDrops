@@ -1,5 +1,9 @@
-import Frontier.CollarPaired
-import Frontier.WeightedPass
+module
+
+public import Frontier.CollarPaired
+public import Frontier.WeightedPass
+
+@[expose] public section
 
 /-! The measured weighted displacement test for the collar field. A
 geometric trace bound on the source controls the moving metric error. -/

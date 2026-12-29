@@ -1,4 +1,8 @@
-import Frontier.BVCompareMass
+module
+
+public import Frontier.BVCompareMass
+
+@[expose] public section
 
 /-! Positive local concentration from translation loss by averaging over shifts. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

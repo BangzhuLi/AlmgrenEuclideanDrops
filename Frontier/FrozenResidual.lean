@@ -1,4 +1,8 @@
-import Frontier.FrozenAffine
+module
+
+public import Frontier.FrozenAffine
+
+@[expose] public section
 
 /-! Subtract an affine field before smoothing. The mean preserves its
 linear part exactly. A smaller Lipschitz bound on the residual can

@@ -1,5 +1,9 @@
-import Frontier.OuterTransfer
-import Frontier.GapObstruction
+module
+
+public import Frontier.OuterTransfer
+public import Frontier.GapObstruction
+
+@[expose] public section
 
 /-! A sequence of actual defects on the unmodified bounded competitors.
 The small parameter simultaneously controls relative loss and source error.

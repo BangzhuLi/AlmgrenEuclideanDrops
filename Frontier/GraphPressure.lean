@@ -1,6 +1,10 @@
-import Frontier.GraphShape
-import Frontier.GraphHolder
-import Frontier.ForwardTest
+module
+
+public import Frontier.GraphShape
+public import Frontier.GraphHolder
+public import Frontier.ForwardTest
+
+@[expose] public section
 
 /-! Pointwise pressure gap and boundary charts of a convex-class
 minimizer of any positive volume. -/

@@ -1,4 +1,8 @@
-import Frontier.EulerCharts
+module
+
+public import Frontier.EulerCharts
+
+@[expose] public section
 
 /-! Divergence form of the prescribed-curvature equation on the actual
 tangent graph. No second differentiability of a graph is assumed. -/

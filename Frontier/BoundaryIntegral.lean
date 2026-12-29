@@ -1,4 +1,8 @@
-import Frontier.BoundaryAtlas
+module
+
+public import Frontier.BoundaryAtlas
+
+@[expose] public section
 
 /-! Boundary integrals of the stress remainder and the scalar normal factor. -/
 

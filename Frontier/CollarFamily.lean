@@ -1,4 +1,8 @@
-import Frontier.CollarTruncation
+module
+
+public import Frontier.CollarTruncation
+
+@[expose] public section
 
 /-! Paper I §10.1. Subsequence-local control implies one constant
 uniform over a family, even at indices with zero loss. -/

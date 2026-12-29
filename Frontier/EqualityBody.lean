@@ -1,7 +1,11 @@
-import Frontier.EqualityInterior
-import Frontier.HullSupport
-import Frontier.ZeroBall
-import Frontier.ConvexBounded
+module
+
+public import Frontier.EqualityInterior
+public import Frontier.HullSupport
+public import Frontier.ZeroBall
+public import Frontier.ConvexBounded
+
+@[expose] public section
 
 /-! Convex representative of an arbitrary equality target. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

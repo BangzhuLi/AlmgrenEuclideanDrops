@@ -1,4 +1,8 @@
-import Frontier.TangentGraphEuler
+module
+
+public import Frontier.TangentGraphEuler
+
+@[expose] public section
 
 /-! Sixth-order scale parameter for a first derivative with
 1/6-Hölder modulus. This criterion does not assume differentiability. -/

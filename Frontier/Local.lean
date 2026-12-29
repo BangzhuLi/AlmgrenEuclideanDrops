@@ -1,5 +1,9 @@
-import OAI.Analysis.BiholderTransport.Contact.SubgradientDifferential
-import OAI.Analysis.BiholderTransport.Coordinates.Taylor
+module
+
+public import OAI.Analysis.BiholderTransport.Contact.SubgradientDifferential
+public import OAI.Analysis.BiholderTransport.Coordinates.Taylor
+
+@[expose] public section
 
 /-! The relative derivative is taken on the full differentiability set of f.
 No neighbourhood of differentiability, continuity of a Hessian, or inverse

@@ -1,5 +1,9 @@
-import Frontier.MovingFrame
-import Frontier.ApproxDefect
+module
+
+public import Frontier.MovingFrame
+public import Frontier.ApproxDefect
+
+@[expose] public section
 
 /-! Applying the moving-metric estimate to the same inverse derivative
 that occurs in the weighted transport defect. -/

@@ -1,6 +1,10 @@
-import Frontier.LayerCutoff
-import Frontier.LayerFluxApproximation
-import Frontier.LayerFluxExclusion
+module
+
+public import Frontier.LayerCutoff
+public import Frontier.LayerFluxApproximation
+public import Frontier.LayerFluxExclusion
+
+@[expose] public section
 
 /-! A single distance cutoff and a scalar extension determine the whole
 family of witnesses, before the competitor's test field is selected. -/

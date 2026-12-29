@@ -1,6 +1,10 @@
-import Frontier.ZeroBallBump
-import Mathlib.MeasureTheory.Covering.Differentiation
-import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
+module
+
+public import Frontier.ZeroBallBump
+public import Mathlib.MeasureTheory.Covering.Differentiation
+public import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
+
+@[expose] public section
 
 /-! A zero local variational perimeter forces the characteristic function
 to be almost everywhere constant on the entire open ball. -/

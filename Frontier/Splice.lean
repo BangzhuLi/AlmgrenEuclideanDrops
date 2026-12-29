@@ -1,4 +1,8 @@
-import Frontier.MaxCoupling
+module
+
+public import Frontier.MaxCoupling
+
+@[expose] public section
 
 /-! Replacing a tail of the second marginal while leaving the rest of a
 coupling untouched. No positive lower bound on the mass of the tail is needed. -/

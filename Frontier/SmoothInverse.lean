@@ -1,4 +1,8 @@
-import Frontier.MollSequence
+module
+
+public import Frontier.MollSequence
+
+@[expose] public section
 
 /-! Simultaneous approximation of a global vector-valued Lipschitz map at
 all its differentiability points, with no extension or loss in the norm. -/

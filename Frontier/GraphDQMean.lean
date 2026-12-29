@@ -1,6 +1,10 @@
-import Frontier.GraphQuotient
-import Frontier.AffineSix
-import Frontier.GraphPDE
+module
+
+public import Frontier.GraphQuotient
+public import Frontier.AffineSix
+public import Frontier.GraphPDE
+
+@[expose] public section
 
 /-! Interior differentiability of the directional derivatives of a C¹ field.
 A single frozen frame is used at both centers. -/

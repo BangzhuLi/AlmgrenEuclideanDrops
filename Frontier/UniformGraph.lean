@@ -1,5 +1,9 @@
-import Frontier.CompactGraph
-import LiMath.Analysis.RayDerivatives
+module
+
+public import Frontier.CompactGraph
+public import LiMath.Analysis.RayDerivatives
+
+@[expose] public section
 
 /-! A uniform tangent graph from the original local equations alone. -/
 open Filter Set

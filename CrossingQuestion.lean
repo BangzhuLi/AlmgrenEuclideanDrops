@@ -1,7 +1,11 @@
-import OrderedProjection
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Data.Nat.Choose.Basic
+module
+
+public import OrderedProjection
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Data.Nat.Choose.Basic
+
+@[expose] public section
 
 /-!
 The circular crossing-path question. This module defines a proposition.

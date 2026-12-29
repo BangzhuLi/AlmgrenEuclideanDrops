@@ -1,7 +1,11 @@
-import Frontier.SupportGlobal
-import Frontier.SupportFrontier
-import Frontier.UniformSupport
-import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
+module
+
+public import Frontier.SupportGlobal
+public import Frontier.SupportFrontier
+public import Frontier.UniformSupport
+public import Mathlib.Analysis.InnerProductSpace.Projection.Minimal
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal Pointwise
 noncomputable section

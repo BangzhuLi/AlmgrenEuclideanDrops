@@ -1,4 +1,8 @@
-import Frontier.CorrelationBlocks
+module
+
+public import Frontier.CorrelationBlocks
+
+@[expose] public section
 
 /-! Local determinism of plans maximizing correlation, in both directions. -/
 open Set Filter MeasureTheory MeasureTheory.Measure

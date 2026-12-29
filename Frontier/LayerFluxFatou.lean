@@ -1,4 +1,8 @@
-import Frontier.FatouBound
+module
+
+public import Frontier.FatouBound
+
+@[expose] public section
 
 /-! One-sided compensated passage with a prescribed nonzero flux. -/
 open MeasureTheory Filter

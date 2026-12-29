@@ -1,5 +1,9 @@
-import Frontier.ModulusCenter
-import Frontier.FlatTranslations
+module
+
+public import Frontier.ModulusCenter
+public import Frontier.FlatTranslations
+
+@[expose] public section
 
 /-! A subprobability mixture of translates that is characteristic on
 the whole target and nonzero cannot lose mass or split. -/

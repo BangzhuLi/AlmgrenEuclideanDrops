@@ -1,6 +1,10 @@
-import Frontier.BudgetDefect
-import Frontier.InteriorLoss
-import Frontier.ReplacementLimit
+module
+
+public import Frontier.BudgetDefect
+public import Frontier.InteriorLoss
+public import Frontier.ReplacementLimit
+
+@[expose] public section
 
 /-! Exhaustion under a real bound on the Bregman comparison remainder. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

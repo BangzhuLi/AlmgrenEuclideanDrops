@@ -1,6 +1,10 @@
-import Frontier.VagueCompactness
-import Mathlib.Topology.UrysohnsLemma
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+module
+
+public import Frontier.VagueCompactness
+public import Mathlib.Topology.UrysohnsLemma
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure Metric Topology
 open scoped Topology ENNReal NNReal

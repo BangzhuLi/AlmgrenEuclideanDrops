@@ -1,6 +1,10 @@
-import Frontier.CollarShift
-import Frontier.LipschitzInverse
-import Frontier.UniformSlope
+module
+
+public import Frontier.CollarShift
+public import Frontier.LipschitzInverse
+public import Frontier.UniformSlope
+
+@[expose] public section
 
 /-! Actual inverse and integral data in the coordinates of a single translation. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

@@ -1,7 +1,11 @@
-import Frontier.CalibrationTransfer
-import Frontier.UnitMoll
-import Frontier.ScaledMollTrace
-import Frontier.PerimeterRate
+module
+
+public import Frontier.CalibrationTransfer
+public import Frontier.UnitMoll
+public import Frontier.ScaledMollTrace
+public import Frontier.PerimeterRate
+
+@[expose] public section
 
 /-! First variation of the variational perimeter of the actual hull.
 The same area coefficient works for every continuous concave speed,

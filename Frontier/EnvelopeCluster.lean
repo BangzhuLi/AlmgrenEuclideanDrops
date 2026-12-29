@@ -1,4 +1,8 @@
-import Frontier.EnvelopeTransfer
+module
+
+public import Frontier.EnvelopeTransfer
+
+@[expose] public section
 
 /-! Stability of supporting planes and regularized slopes at moving interior
 points. Neither boundary convergence of the fields nor a uniform curvature

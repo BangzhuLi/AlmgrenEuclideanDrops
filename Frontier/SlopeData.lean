@@ -1,9 +1,13 @@
-import Frontier.Roof
-import Frontier.Slopes
-import Frontier.SourceAC
-import Mathlib.Analysis.Calculus.Rademacher
-import Mathlib.Analysis.Convex.Measure
-import Mathlib.MeasureTheory.Measure.AEMeasurable
+module
+
+public import Frontier.Roof
+public import Frontier.Slopes
+public import Frontier.SourceAC
+public import Mathlib.Analysis.Calculus.Rademacher
+public import Mathlib.Analysis.Convex.Measure
+public import Mathlib.MeasureTheory.Measure.AEMeasurable
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped NNReal

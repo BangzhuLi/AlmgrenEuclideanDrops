@@ -1,6 +1,10 @@
-import Frontier.GradientSequence
-import Frontier.BregmanAE
-import Frontier.InverseIntegral
+module
+
+public import Frontier.GradientSequence
+public import Frontier.BregmanAE
+public import Frontier.InverseIntegral
+
+@[expose] public section
 
 /-! Retaining local slope bounds while approximating inverse gradients. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

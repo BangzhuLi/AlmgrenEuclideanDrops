@@ -1,4 +1,8 @@
-import Frontier.FrozenTaylor
+module
+
+public import Frontier.FrozenTaylor
+
+@[expose] public section
 
 /-! A linear residual in the frozen equation yields an affine
 approximation with error O(t⁴) on every ball of radius t³, by

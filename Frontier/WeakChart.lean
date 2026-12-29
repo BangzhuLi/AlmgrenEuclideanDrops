@@ -1,4 +1,8 @@
-import Frontier.WeakLink
+module
+
+public import Frontier.WeakLink
+
+@[expose] public section
 
 /-! The lower chart estimate in (9.2) controls the *excess* of the
 regular inverse trace. The loss is paid by the existing transport

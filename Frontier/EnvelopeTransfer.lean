@@ -1,6 +1,10 @@
-import Frontier.UniformSlope
-import Frontier.BoundaryEnvelope
-import Frontier.HausdorffMembership
+module
+
+public import Frontier.UniformSlope
+public import Frontier.BoundaryEnvelope
+public import Frontier.HausdorffMembership
+
+@[expose] public section
 
 /-! Moving convex envelopes for Paper I §8.3. An affine support can be
 transferred across a Hausdorff perturbation by lowering its intercept.

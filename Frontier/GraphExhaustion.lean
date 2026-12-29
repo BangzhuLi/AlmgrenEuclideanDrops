@@ -1,4 +1,8 @@
-import Frontier.Optimality
+module
+
+public import Frontier.Optimality
+
+@[expose] public section
 
 /-! A full graph can be recovered from a countable exhaustion of a
 plan by graphs. The local maps need only agree on the plan almost surely. -/

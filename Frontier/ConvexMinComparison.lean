@@ -1,6 +1,10 @@
-import Frontier.ApproxPlan
-import Frontier.SecantBridge
-import Frontier.PotLocal
+module
+
+public import Frontier.ApproxPlan
+public import Frontier.SecantBridge
+public import Frontier.PotLocal
+
+@[expose] public section
 
 /-! Bounded comparison under the actual variational hypothesis. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

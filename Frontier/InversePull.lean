@@ -1,6 +1,10 @@
-import Frontier.InverseLimit
-import Frontier.DoubleTransport
-import Frontier.ForwardCost
+module
+
+public import Frontier.InverseLimit
+public import Frontier.DoubleTransport
+public import Frontier.ForwardCost
+
+@[expose] public section
 
 /-! Pull the limiting inverse cost back by the actual transport, then use
 the inverse derivative identity stored in Applied to cancel the two traces. -/

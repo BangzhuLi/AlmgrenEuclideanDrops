@@ -1,6 +1,10 @@
-import Frontier.LiftedDirectional
-import Frontier.ChordBall
-import Frontier.WeakMollLimit
+module
+
+public import Frontier.LiftedDirectional
+public import Frontier.ChordBall
+public import Frontier.WeakMollLimit
+
+@[expose] public section
 
 /-! Physical distance is an input only on the source, through its
 one-sided modulus. The slope extension is global. -/

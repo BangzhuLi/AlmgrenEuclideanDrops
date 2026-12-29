@@ -1,4 +1,8 @@
-import Frontier.WeightedShift
+module
+
+public import Frontier.WeightedShift
+
+@[expose] public section
 
 /-! Paper I §10.1. Compact tests on the joint law detect horizontal
 distributional derivatives. The position derivative lies in the source

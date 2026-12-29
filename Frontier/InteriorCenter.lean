@@ -1,4 +1,8 @@
-import Frontier.MixedApproximation
+module
+
+public import Frontier.MixedApproximation
+
+@[expose] public section
 
 /-! The interior estimate used at the start of the collar argument.
 After smoothing, the absolutely continuous energy and the singular

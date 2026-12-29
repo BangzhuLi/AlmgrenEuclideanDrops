@@ -1,4 +1,8 @@
-import Frontier.StressLipschitz
+module
+
+public import Frontier.StressLipschitz
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped Topology NNReal ENNReal

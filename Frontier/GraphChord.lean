@@ -1,5 +1,9 @@
-import Frontier.ShortChord
-import Frontier.ChordEstimate
+module
+
+public import Frontier.ShortChord
+public import Frontier.ChordEstimate
+
+@[expose] public section
 
 /-! The short chord hypothesis from a local graph with bounds along tangent
 rays. No power of the particular chord length occurs in the chart bounds. -/

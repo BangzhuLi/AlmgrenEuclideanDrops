@@ -1,4 +1,8 @@
-import Frontier.DisplacementConvolution
+module
+
+public import Frontier.DisplacementConvolution
+
+@[expose] public section
 
 /-! Paper I §10.1. Compact product tests suffice when the first
 marginal has uniformly compact support and masses are bounded. -/

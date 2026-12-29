@@ -1,6 +1,10 @@
-import Frontier.PerimeterScale
-import Frontier.MassRepair
-import Frontier.MinProperties
+module
+
+public import Frontier.PerimeterScale
+public import Frontier.MassRepair
+public import Frontier.MinProperties
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal Pointwise
 noncomputable section

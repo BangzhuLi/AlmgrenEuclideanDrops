@@ -1,8 +1,12 @@
-import Frontier.Envelope
-import Frontier.Short
-import Frontier.Plane
-import Frontier.UniquePlane
-import Mathlib.Analysis.Convex.StrictCombination
+module
+
+public import Frontier.Envelope
+public import Frontier.Short
+public import Frontier.Plane
+public import Frontier.UniquePlane
+public import Mathlib.Analysis.Convex.StrictCombination
+
+@[expose] public section
 
 /-! Extremal boundary values and compression onto an exposed contact set. -/
 open Set

@@ -1,4 +1,8 @@
-import Frontier.TubeMoll
+module
+
+public import Frontier.TubeMoll
+
+@[expose] public section
 
 /-! A divergence identity for compactly supported, locally Lipschitz
 fields. Differentiate the translation-invariant integral in every

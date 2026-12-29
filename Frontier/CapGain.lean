@@ -1,6 +1,10 @@
-import Frontier.TransferredTests
-import Frontier.CapScalar
-import Frontier.CapLayer
+module
+
+public import Frontier.TransferredTests
+public import Frontier.CapScalar
+public import Frontier.CapLayer
+
+@[expose] public section
 open Set MeasureTheory
 open scoped Topology ENNReal
 noncomputable section

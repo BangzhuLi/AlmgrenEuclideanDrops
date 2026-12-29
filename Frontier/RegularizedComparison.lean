@@ -1,7 +1,11 @@
-import Frontier.RoofTransport
-import Frontier.MetricGeometry
-import Frontier.Pointwise
-import Frontier.Bridge
+module
+
+public import Frontier.RoofTransport
+public import Frontier.MetricGeometry
+public import Frontier.Pointwise
+public import Frontier.Bridge
+
+@[expose] public section
 
 /-! The trace calculation for the very same two optimal graphs and
 Alexandrov fields as in the change of variables theorem. -/

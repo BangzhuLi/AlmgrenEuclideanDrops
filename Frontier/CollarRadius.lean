@@ -1,7 +1,11 @@
-import Frontier.HeavyContact
-import Frontier.SlopeSupport
-import Frontier.SlopeRegular
-import Frontier.UniformSlope
+module
+
+public import Frontier.HeavyContact
+public import Frontier.SlopeSupport
+public import Frontier.SlopeRegular
+public import Frontier.UniformSlope
+
+@[expose] public section
 
 /-! A bound for s W(p) uniform in the smoothing parameter, and the
 two-point inverse estimate at the local scale s(x). -/

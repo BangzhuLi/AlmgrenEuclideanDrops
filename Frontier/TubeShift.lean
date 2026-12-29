@@ -1,4 +1,8 @@
-import Frontier.EulerCharts
+module
+
+public import Frontier.EulerCharts
+
+@[expose] public section
 
 /-! Normal transport in an inner rolling collar.
 The translation parameter is constant when taking the ambient derivative. -/

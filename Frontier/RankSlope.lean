@@ -1,5 +1,9 @@
-import Frontier.TangentGraphEuler
-import OAI.Analysis.BiholderTransport.Convexity.AlexandrovDerivative
+module
+
+public import Frontier.TangentGraphEuler
+public import OAI.Analysis.BiholderTransport.Convexity.AlexandrovDerivative
+
+@[expose] public section
 
 /-! On an interior half-ball, the first-order Taylor error of a convex
 function controls the square of the gradient increment. The larger ball

@@ -1,4 +1,8 @@
-import Frontier.CollarJetBound
+module
+
+public import Frontier.CollarJetBound
+
+@[expose] public section
 
 /-! Transfer of the weighted tangent norm across the support of a
 unit-scale convolution kernel. All slopes, including zero, are allowed. -/

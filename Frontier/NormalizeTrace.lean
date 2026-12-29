@@ -1,4 +1,8 @@
-import Frontier.NormalTrace
+module
+
+public import Frontier.NormalTrace
+
+@[expose] public section
 
 /-! Pointwise divergence under normalization of a nonvanishing field.
 Only differentiability at the evaluation point is required. -/

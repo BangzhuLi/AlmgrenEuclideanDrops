@@ -1,7 +1,11 @@
-import Frontier.OuterBound
-import Frontier.OuterFailure
-import Frontier.SignedLayer
-import Frontier.LevelDomain
+module
+
+public import Frontier.OuterBound
+public import Frontier.OuterFailure
+public import Frontier.SignedLayer
+public import Frontier.LevelDomain
+
+@[expose] public section
 
 /-! What a putative counterexample must force on the *same* translated
 target. The witnesses are ordinary C¹ test fields controlled by the

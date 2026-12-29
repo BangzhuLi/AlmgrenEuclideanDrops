@@ -1,4 +1,8 @@
-import Frontier.RadialScale
+module
+
+public import Frontier.RadialScale
+
+@[expose] public section
 
 /-! Quantitative radial mean property for curl-free Lipschitz fields.
 Only an almost-everywhere trace error on one open ball enters. -/

@@ -1,4 +1,8 @@
-import Frontier.TubeWeights
+module
+
+public import Frontier.TubeWeights
+
+@[expose] public section
 
 /-! Compact bases can be tested directly, without assuming a null boundary
 in the tangent plane. We first replace the divergence almost everywhere. -/

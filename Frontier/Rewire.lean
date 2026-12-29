@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Integral.Prod
-import Mathlib.Analysis.InnerProductSpace.Basic
+module
+
+public import Mathlib.MeasureTheory.Integral.Prod
+public import Mathlib.Analysis.InnerProductSpace.Basic
+
+@[expose] public section
 open MeasureTheory MeasureTheory.Measure Set Filter
 open scoped NNReal ENNReal
 noncomputable section

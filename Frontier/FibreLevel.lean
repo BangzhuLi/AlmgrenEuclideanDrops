@@ -1,4 +1,8 @@
-import Frontier.RollingNormal
+module
+
+public import Frontier.RollingNormal
+
+@[expose] public section
 
 /-! A local defining function from a single interior sphere. The signed
 height is defined on the ambient space so that the normal formula uses the

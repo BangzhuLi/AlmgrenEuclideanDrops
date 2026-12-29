@@ -1,7 +1,11 @@
-import Frontier.CorrelationGraphs
-import Frontier.ConvexFirstMoment
-import Frontier.SharpCoefficient
-import Frontier.UniformSupport
+module
+
+public import Frontier.CorrelationGraphs
+public import Frontier.ConvexFirstMoment
+public import Frontier.SharpCoefficient
+public import Frontier.UniformSupport
+
+@[expose] public section
 
 /-! A small strictly monotone perturbation of the source score yields
 invertible transport plans. The error is uniform over all couplings. -/

@@ -1,6 +1,10 @@
-import Frontier.SmoothTarget
-import Frontier.InverseTrace
-import Frontier.ApproxDefect
+module
+
+public import Frontier.SmoothTarget
+public import Frontier.InverseTrace
+public import Frontier.ApproxDefect
+
+@[expose] public section
 
 /-! Removing the outer smoothing at fixed transport scale.
 The dominating bound can depend on the Lipschitz constant C of ψ.

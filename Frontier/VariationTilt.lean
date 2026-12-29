@@ -1,5 +1,9 @@
-import Frontier.SupportProbe
-import Frontier.VariationEnclosure
+module
+
+public import Frontier.SupportProbe
+public import Frontier.VariationEnclosure
+
+@[expose] public section
 /-! The quadratic bound is uniform over all supports at corners as well. -/
 open Set Filter Metric
 open scoped Topology ContDiff

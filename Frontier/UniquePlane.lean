@@ -1,4 +1,8 @@
-import Frontier.BoundaryMotion
+module
+
+public import Frontier.BoundaryMotion
+
+@[expose] public section
 
 /-! Support uniqueness at a strict gap, using only uniqueness of the outer normal. -/
 

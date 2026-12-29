@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Topology.Order.IntermediateValue
+
+@[expose] public section
 
 /-! A local, coordinate-free sign criterion. No spectral theorem is needed. -/
 open Set

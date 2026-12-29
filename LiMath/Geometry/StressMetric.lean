@@ -1,6 +1,10 @@
-import Mathlib.Analysis.InnerProductSpace.Symmetric
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Symmetric
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! A lower bound in the metric given by G, without simultaneously
 diagonalizing two endomorphisms. No invertibility of B is needed. -/

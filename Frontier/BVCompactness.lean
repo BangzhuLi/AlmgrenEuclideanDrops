@@ -1,6 +1,10 @@
-import Frontier.BVRecenter
-import Frontier.BVLocalLimit
-import Frontier.PerimeterLSC
+module
+
+public import Frontier.BVRecenter
+public import Frontier.BVLocalLimit
+public import Frontier.PerimeterLSC
+
+@[expose] public section
 
 /-! Local compactness after translations, without assuming tightness.
 The limiting set has positive mass. No claim of full mass is made here. -/

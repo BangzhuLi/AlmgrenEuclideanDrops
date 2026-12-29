@@ -1,4 +1,8 @@
-import Frontier.CollarStationary
+module
+
+public import Frontier.CollarStationary
+
+@[expose] public section
 
 /-! The radial part of the singular metric yields a strictly positive
 contribution of order one near the boundary. -/

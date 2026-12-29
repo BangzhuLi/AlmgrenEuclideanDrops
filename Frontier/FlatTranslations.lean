@@ -1,5 +1,9 @@
-import Frontier.GlobalDrops
-import Mathlib.Tactic.Module
+module
+
+public import Frontier.GlobalDrops
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-! An elementary rigidity argument for minimizing translations.
 No second derivative or pointwise gradient of the potential is used. -/

@@ -1,5 +1,9 @@
-import Frontier.CapBlending
-import Mathlib.Analysis.Calculus.Deriv.Inv
+module
+
+public import Frontier.CapBlending
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+
+@[expose] public section
 
 /-! A bounded positive-part flux amplitude with a uniform first-order
 lower bound for the derivative over the retained layer. -/

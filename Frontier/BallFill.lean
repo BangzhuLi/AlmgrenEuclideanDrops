@@ -1,6 +1,10 @@
-import Frontier.BallCut
-import Frontier.PerimeterScale
-import Frontier.Radius
+module
+
+public import Frontier.BallCut
+public import Frontier.PerimeterScale
+public import Frontier.Radius
+
+@[expose] public section
 
 open Set Filter Metric MeasureTheory
 open scoped Topology Pointwise ENNReal

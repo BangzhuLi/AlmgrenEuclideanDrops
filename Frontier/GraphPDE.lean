@@ -1,4 +1,8 @@
-import Frontier.GraphJet
+module
+
+public import Frontier.GraphJet
+
+@[expose] public section
 
 /-! Elliptic equations on a curl-free field with variable coefficients. -/
 open Set Metric MeasureTheory LiMath.Analysis Filter

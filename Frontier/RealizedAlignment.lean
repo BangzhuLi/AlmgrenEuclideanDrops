@@ -1,6 +1,10 @@
-import Frontier.AlignedFamily
-import Frontier.SlopeFamily
-import Frontier.DefectPlan
+module
+
+public import Frontier.AlignedFamily
+public import Frontier.SlopeFamily
+public import Frontier.DefectPlan
+
+@[expose] public section
 
 /-! No distributional or limiting input beyond the shrinking collars
 and loss. A single transport supplies the tests and the alignment. -/

@@ -1,5 +1,9 @@
-import Frontier.StressProduct
-import Frontier.MollSequence
+module
+
+public import Frontier.StressProduct
+public import Frontier.MollSequence
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped Topology NNReal ENNReal

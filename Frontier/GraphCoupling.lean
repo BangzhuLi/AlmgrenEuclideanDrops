@@ -1,5 +1,9 @@
-import Frontier.Model
-import Frontier.Optimality
+module
+
+public import Frontier.Model
+public import Frontier.Optimality
+
+@[expose] public section
 
 /-! Recover the graph coupling and its linear cost from a transport defined
 almost everywhere on the body. No Lipschitz regularity is required of Y. -/

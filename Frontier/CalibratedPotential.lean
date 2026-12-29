@@ -1,5 +1,9 @@
-import Frontier.ApproxBoundary
-import Frontier.SupportGap
+module
+
+public import Frontier.ApproxBoundary
+public import Frontier.SupportGap
+
+@[expose] public section
 
 /-! Convex extension of the boundary data for a stationary approximant.
 No smoothness or continuity of the auxiliary convex function at the

@@ -1,7 +1,11 @@
-import Frontier.GraphFrozen
-import Frontier.GraphFrame
-import Frontier.FrozenLocal
-import Frontier.Symmetry
+module
+
+public import Frontier.GraphFrozen
+public import Frontier.GraphFrame
+public import Frontier.FrozenLocal
+public import Frontier.Symmetry
+
+@[expose] public section
 
 /-! A frozen radial mean estimate on actual tangent graphs.
 Symmetry is obtained by differentiating their gradient fields. -/

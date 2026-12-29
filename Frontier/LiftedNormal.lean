@@ -1,4 +1,8 @@
-import Frontier.LiftedDepth
+module
+
+public import Frontier.LiftedDepth
+
+@[expose] public section
 
 /-! A uniform tilt estimate at any closest supporting direction. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

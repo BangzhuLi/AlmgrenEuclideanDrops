@@ -1,6 +1,10 @@
-import Frontier.GraphPDE
-import Frontier.GraphColumn
-import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+module
+
+public import Frontier.GraphPDE
+public import Frontier.GraphColumn
+public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+
+@[expose] public section
 
 /-! Differentiate the pointwise equation. Symmetry of DV persists for
 each column thanks to symmetry of the second derivative of V. -/

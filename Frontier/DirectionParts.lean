@@ -1,8 +1,12 @@
-import Frontier.Model
-import Mathlib.Analysis.Calculus.Rademacher
-import Mathlib.Analysis.Calculus.ContDiff.RCLike
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Frontier.Model
+public import Mathlib.Analysis.Calculus.Rademacher
+public import Mathlib.Analysis.Calculus.ContDiff.RCLike
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+
+@[expose] public section
 
 /-! Directional integration by parts with a compactly supported test.
 The composed field need not have growth or support bounds. -/

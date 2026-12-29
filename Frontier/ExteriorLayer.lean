@@ -1,4 +1,8 @@
-import Frontier.SignedLayer
+module
+
+public import Frontier.SignedLayer
+
+@[expose] public section
 
 /-! A quadratic lower bound on a truncated first moment outside any translate. -/
 open Set Filter MeasureTheory Metric

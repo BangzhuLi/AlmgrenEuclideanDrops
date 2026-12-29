@@ -1,4 +1,8 @@
-import Frontier.BVBallMass
+module
+
+public import Frontier.BVBallMass
+
+@[expose] public section
 
 /-! Local compactness via countably many ball masses, with no extension
 operators or boundary assumptions on the targets. -/

@@ -1,7 +1,11 @@
-import Frontier.PerimeterTest
-import Mathlib.Analysis.Calculus.ContDiff.Convolution
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Frontier.PerimeterTest
+public import Mathlib.Analysis.Calculus.ContDiff.Convolution
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 open Set Filter Metric MeasureTheory MeasureTheory.Measure LiMath.Analysis
 open ContinuousLinearMap

@@ -1,7 +1,11 @@
-import Frontier.LayerFluxLink
-import Frontier.LayerGraphIntegral
-import Frontier.CollarStationaryTrace
-import Frontier.ForcedSubsequence
+module
+
+public import Frontier.LayerFluxLink
+public import Frontier.LayerGraphIntegral
+public import Frontier.CollarStationaryTrace
+public import Frontier.ForcedSubsequence
+
+@[expose] public section
 
 /-! The regularity inputs are geometric. They prescribe no bound on a
 transport, a flux integral, the asymmetry, or the total loss. -/

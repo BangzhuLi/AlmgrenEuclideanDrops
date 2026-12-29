@@ -1,4 +1,8 @@
-import Frontier.MixedCenter
+module
+
+public import Frontier.MixedCenter
+
+@[expose] public section
 
 /-! A single translation from a smooth L² + L¹ approximation.
 Only the derivative budget and the uniform range are required

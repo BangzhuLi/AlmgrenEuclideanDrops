@@ -1,4 +1,8 @@
-import Frontier.LayerRate
+module
+
+public import Frontier.LayerRate
+
+@[expose] public section
 
 /-! Weighted volume first variation for the actual hull. No prior
 stationarity or strict curvature is used. -/

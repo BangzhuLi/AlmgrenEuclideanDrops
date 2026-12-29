@@ -1,6 +1,10 @@
-import Frontier.Model
-import Mathlib.Topology.UniformSpace.Closeds
-import Mathlib.Topology.Sets.VietorisTopology
+module
+
+public import Frontier.Model
+public import Mathlib.Topology.UniformSpace.Closeds
+public import Mathlib.Topology.Sets.VietorisTopology
+
+@[expose] public section
 
 open Set Filter TopologicalSpace
 open scoped Topology

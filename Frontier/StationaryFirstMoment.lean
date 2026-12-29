@@ -1,6 +1,10 @@
-import Frontier.ConvexFirstMoment
-import Frontier.ProfileTransfer
-import Frontier.EuclideanComparison
+module
+
+public import Frontier.ConvexFirstMoment
+public import Frontier.ProfileTransfer
+public import Frontier.EuclideanComparison
+
+@[expose] public section
 
 /-! Paper I, the stationary comparison with a finite first moment.
 The conclusion concerns transport plans. It does not assert that an

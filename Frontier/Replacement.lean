@@ -1,4 +1,8 @@
-import Frontier.EnergyBridge
+module
+
+public import Frontier.EnergyBridge
+
+@[expose] public section
 
 /-! Disjoint replacement without dilation of the competitor. -/
 open Set Filter MeasureTheory Metric

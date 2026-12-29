@@ -1,5 +1,9 @@
-import Frontier.StationaryBalance
-import Frontier.HullSupport
+module
+
+public import Frontier.StationaryBalance
+public import Frontier.HullSupport
+
+@[expose] public section
 
 /-! Equal-volume inclusion and composition of translations modulo null sets. -/
 open Set Filter MeasureTheory Metric

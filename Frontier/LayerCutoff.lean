@@ -1,7 +1,11 @@
-import Frontier.ExteriorLayer
-import Frontier.DistanceGradient
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
-import Mathlib.Analysis.Calculus.BumpFunction.Basic
+module
+
+public import Frontier.ExteriorLayer
+public import Frontier.DistanceGradient
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+public import Mathlib.Analysis.Calculus.BumpFunction.Basic
+
+@[expose] public section
 
 open Set Filter Metric MeasureTheory 
 open scoped Topology ContDiff NNReal ENNReal Interval

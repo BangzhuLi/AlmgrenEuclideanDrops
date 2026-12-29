@@ -1,4 +1,8 @@
-import Frontier.DefectPlan
+module
+
+public import Frontier.DefectPlan
+
+@[expose] public section
 
 /-! A graph chosen after the support Lipschitz constant is known.
 The scale and its regularization cost can be made small simultaneously.

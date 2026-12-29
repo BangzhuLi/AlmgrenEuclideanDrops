@@ -1,4 +1,8 @@
-import Frontier.CapTransfer
+module
+
+public import Frontier.CapTransfer
+
+@[expose] public section
 open Set MeasureTheory
 open scoped Topology ENNReal
 noncomputable section

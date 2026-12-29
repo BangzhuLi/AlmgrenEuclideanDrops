@@ -1,5 +1,9 @@
-import Frontier.SlopeDiagonal
-import Frontier.WeakInverse
+module
+
+public import Frontier.SlopeDiagonal
+public import Frontier.WeakInverse
+
+@[expose] public section
 
 /-! Bound the regular test error by a weighted product of the two
 densities from the common transport certificate. -/

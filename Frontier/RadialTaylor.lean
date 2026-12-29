@@ -1,5 +1,9 @@
-import Frontier.FrozenLocal
-import Frontier.KernelDerivative
+module
+
+public import Frontier.FrozenLocal
+public import Frontier.KernelDerivative
+
+@[expose] public section
 
 /-! An affine approximation for smooth radial averages of Lipschitz fields.
 The bound uses a single derivative of the kernel. -/

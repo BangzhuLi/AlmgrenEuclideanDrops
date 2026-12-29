@@ -1,6 +1,10 @@
-import Frontier.Model
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.MeasureTheory.Integral.Bochner.Set
+module
+
+public import Frontier.Model
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+
+@[expose] public section
 
 /-! Local weak control of displacements and translated averages on a fixed target. -/
 open Set Filter Metric MeasureTheory

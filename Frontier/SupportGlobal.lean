@@ -1,5 +1,9 @@
-import Frontier.SupportMidpoint
-import Mathlib.Topology.Order.Compact
+module
+
+public import Frontier.SupportMidpoint
+public import Mathlib.Topology.Order.Compact
+
+@[expose] public section
 open Set
 noncomputable section
 namespace Crossing.Contact

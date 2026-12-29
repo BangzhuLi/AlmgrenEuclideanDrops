@@ -1,4 +1,8 @@
-import Frontier.RollingBall
+module
+
+public import Frontier.RollingBall
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal Pointwise
 noncomputable section

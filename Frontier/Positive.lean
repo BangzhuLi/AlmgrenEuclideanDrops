@@ -1,8 +1,12 @@
-import OAI.Analysis.BiholderTransport.Contact.Subgradient
-import Mathlib.Analysis.Convex.Function
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
+module
+
+public import OAI.Analysis.BiholderTransport.Contact.Subgradient
+public import Mathlib.Analysis.Convex.Function
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-! Convexity determines the sign of the quadratic part at an Alexandrov point. -/
 open Set OAI.WeakMTWTransport

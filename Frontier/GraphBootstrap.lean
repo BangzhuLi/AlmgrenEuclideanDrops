@@ -1,6 +1,10 @@
-import Frontier.GraphJetStep
-import Frontier.GraphPDEDerivative
-import Frontier.GraphPDEJet
+module
+
+public import Frontier.GraphJetStep
+public import Frontier.GraphPDEDerivative
+public import Frontier.GraphPDEJet
+
+@[expose] public section
 
 /-! Two interlocking inductions. First, C^(k+1) coefficients and forcing
 give local Hölder control of the top derivatives of a C^(k+1) solution.

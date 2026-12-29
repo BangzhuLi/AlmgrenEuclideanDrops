@@ -1,5 +1,9 @@
-import Frontier.IntegratedStress
-import Frontier.GraphCoupling
+module
+
+public import Frontier.IntegratedStress
+public import Frontier.GraphCoupling
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped NNReal ENNReal

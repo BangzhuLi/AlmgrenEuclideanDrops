@@ -1,7 +1,11 @@
-import Frontier.RankTangent
-import Frontier.RankRadial
-import Frontier.RankShrink
-import Frontier.RankFluxLip
+module
+
+public import Frontier.RankTangent
+public import Frontier.RankRadial
+public import Frontier.RankShrink
+public import Frontier.RankFluxLip
+
+@[expose] public section
 
 /-! One radius and one constant work for all tangent planes and steps.
 The radial test is centered where the leading coefficient equals I. -/

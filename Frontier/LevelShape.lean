@@ -1,4 +1,8 @@
-import Frontier.GeometricGauss
+module
+
+public import Frontier.GeometricGauss
+
+@[expose] public section
 
 /-! The shape operator of a regular sublevel set of a smooth function.
 The auxiliary potential is the pressure minus the actual curvature.

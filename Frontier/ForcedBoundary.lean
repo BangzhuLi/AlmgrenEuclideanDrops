@@ -1,4 +1,8 @@
-import Frontier.OuterForced
+module
+
+public import Frontier.OuterForced
+
+@[expose] public section
 
 /-! Diverging normalized flux is forced along every subsequence on
 which the same translated transport has cost bounded by the loss.

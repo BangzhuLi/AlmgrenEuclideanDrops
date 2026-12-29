@@ -1,4 +1,8 @@
-import Frontier.HullRate
+module
+
+public import Frontier.HullRate
+
+@[expose] public section
 
 /-! Isolate the remaining, purely perimeter, first variation on zero-mean
 directions. No differentiability in t of the boundary is assumed. -/

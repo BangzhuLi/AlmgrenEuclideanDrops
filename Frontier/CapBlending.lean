@@ -1,6 +1,10 @@
-import Frontier.PerimeterTest
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import Frontier.PerimeterTest
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff
 noncomputable section

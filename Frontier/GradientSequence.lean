@@ -1,6 +1,10 @@
-import Frontier.SmoothGradient
-import Frontier.RelativeMoll
-import Frontier.PotentialMoll
+module
+
+public import Frontier.SmoothGradient
+public import Frontier.RelativeMoll
+public import Frontier.PotentialMoll
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped Topology NNReal ENNReal

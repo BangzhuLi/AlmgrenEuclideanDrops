@@ -1,4 +1,8 @@
-import Frontier.LiftedNormal
+module
+
+public import Frontier.LiftedNormal
+
+@[expose] public section
 
 /-! Signed distance has a one-sided modulus with the vertical factor
 at the initial slope. This form admits a direct extension by cones. -/

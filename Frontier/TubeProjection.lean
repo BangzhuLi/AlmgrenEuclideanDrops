@@ -1,4 +1,8 @@
-import Frontier.TubeMoll
+module
+
+public import Frontier.TubeMoll
+
+@[expose] public section
 
 /-! Uniform directional estimates for the Hessian of a smoothed signed
 support function. The unit normal varies by at most 2h/r across the kernel. -/

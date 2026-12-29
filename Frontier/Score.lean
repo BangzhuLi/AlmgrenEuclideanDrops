@@ -1,4 +1,8 @@
-import Mathlib.Analysis.InnerProductSpace.Continuous
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Continuous
+
+@[expose] public section
 
 /-! A bounded continuous correlation score for compactly supported transport. -/
 open scoped NNReal

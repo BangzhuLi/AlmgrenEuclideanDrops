@@ -1,6 +1,10 @@
-import Frontier.PrismFlux
-import Frontier.ProjectedArea
-import Frontier.FluxCover
+module
+
+public import Frontier.PrismFlux
+public import Frontier.ProjectedArea
+public import Frontier.FluxCover
+
+@[expose] public section
 
 /-! Identification of the measure from the divergence formula.
 The scalar is chosen on the ambient model hyperplane before the body. -/

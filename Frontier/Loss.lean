@@ -1,5 +1,9 @@
-import Frontier.Conjugation
-import Frontier.Rayleigh
+module
+
+public import Frontier.Conjugation
+public import Frontier.Rayleigh
+
+@[expose] public section
 
 /-! Pointwise comparison in the original coordinates. No commutation of
 the stress with the derivative or simultaneous diagonalization is used. -/

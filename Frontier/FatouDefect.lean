@@ -1,4 +1,8 @@
-import Frontier.FatouBound
+module
+
+public import Frontier.FatouBound
+
+@[expose] public section
 
 /-! The excess in Fatou bounds any signed loss for a dominated sequence.
 The dominating integrals may vary. No uniform integrability is needed. -/

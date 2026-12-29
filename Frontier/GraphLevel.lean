@@ -1,5 +1,9 @@
-import Frontier.GraphJetPost
-import Frontier.GraphColumn
+module
+
+public import Frontier.GraphJetPost
+public import Frontier.GraphColumn
+
+@[expose] public section
 
 /-! A finite hierarchy of differentiability with local Hölder control on
 the top derivatives. Directional columns allow induction without choosing

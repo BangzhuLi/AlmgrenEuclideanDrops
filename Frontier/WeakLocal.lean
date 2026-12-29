@@ -1,6 +1,10 @@
-import Frontier.WeakInverse
-import Frontier.DisplacementAverage
-import Frontier.InteriorSlopes
+module
+
+public import Frontier.WeakInverse
+public import Frontier.DisplacementAverage
+public import Frontier.InteriorSlopes
+
+@[expose] public section
 
 /-! Local weak control on a fixed target. The radius and slope bound are
 chosen before the transport index, and the error does not depend on the

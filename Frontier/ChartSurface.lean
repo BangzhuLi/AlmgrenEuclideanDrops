@@ -1,6 +1,10 @@
-import Frontier.ConvexCharts
-import Frontier.ChordEstimate
-import Frontier.DistanceGradient
+module
+
+public import Frontier.ConvexCharts
+public import Frontier.ChordEstimate
+public import Frontier.DistanceGradient
+
+@[expose] public section
 
 /-! Charts with the induced norm on the actual tangent hyperplane. -/
 open Set Filter Metric

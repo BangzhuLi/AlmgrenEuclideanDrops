@@ -1,7 +1,11 @@
-import Frontier.Model
-import Mathlib.Geometry.Manifold.PartitionOfUnity
-import Mathlib.Analysis.Convex.Measure
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Frontier.Model
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+public import Mathlib.Analysis.Convex.Measure
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure Metric
 open scoped Topology ENNReal ContDiff Manifold

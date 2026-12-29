@@ -1,4 +1,8 @@
-import Frontier.LevelRay
+module
+
+public import Frontier.LevelRay
+
+@[expose] public section
 
 /-! Simple consequences of the local defining function. -/
 open Filter Set

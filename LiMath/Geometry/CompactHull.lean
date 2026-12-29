@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Convex.Caratheodory
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
-import Mathlib.Analysis.Normed.Module.Basic
+module
+
+public import Mathlib.Analysis.Convex.Caratheodory
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+public import Mathlib.Analysis.Normed.Module.Basic
+
+@[expose] public section
 
 /-! Compactness of the ordinary convex hull, using bounded-size simplex images. -/
 open Set

@@ -1,5 +1,9 @@
-import Frontier.RankBarrier
-import Frontier.RankTrace
+module
+
+public import Frontier.RankBarrier
+public import Frontier.RankTrace
+
+@[expose] public section
 
 /-! Integrate the pointwise barrier inequality, keeping all radius and
 dimension factors explicit. -/

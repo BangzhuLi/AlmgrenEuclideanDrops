@@ -1,4 +1,8 @@
-import Frontier.LiftedSecant
+module
+
+public import Frontier.LiftedSecant
+
+@[expose] public section
 
 /-! The sum metric on the two components of the upper hemisphere. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

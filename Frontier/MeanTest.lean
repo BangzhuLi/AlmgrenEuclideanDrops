@@ -1,5 +1,9 @@
-import Frontier.SignedTrace
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Frontier.SignedTrace
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology
 noncomputable section

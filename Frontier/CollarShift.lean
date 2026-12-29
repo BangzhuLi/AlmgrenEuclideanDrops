@@ -1,6 +1,10 @@
-import Frontier.CollarFamily
-import Frontier.AlignedTransport
-import Frontier.StationaryBalance
+module
+
+public import Frontier.CollarFamily
+public import Frontier.AlignedTransport
+public import Frontier.StationaryBalance
+
+@[expose] public section
 
 /-! Translate the tests and recover the paired inverse at the same shift. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

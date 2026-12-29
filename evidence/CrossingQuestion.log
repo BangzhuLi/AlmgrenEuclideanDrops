@@ -1,2 +1,0 @@
-CrossingQuestion.ProjectionConjecture : Prop
-'CrossingQuestion.ProjectionConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]

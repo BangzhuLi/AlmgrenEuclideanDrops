@@ -1,4 +1,8 @@
-import Frontier.VariationUpper
+module
+
+public import Frontier.VariationUpper
+
+@[expose] public section
 
 /-! Uniform second-order enclosure and first-order location of all supports. -/
 open Set Filter Metric

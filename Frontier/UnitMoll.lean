@@ -1,7 +1,11 @@
-import Frontier.NormalExtension
-import Frontier.PerimeterTest
-import Frontier.SignedMean
-import Frontier.MollSequence
+module
+
+public import Frontier.NormalExtension
+public import Frontier.PerimeterTest
+public import Frontier.SignedMean
+public import Frontier.MollSequence
+
+@[expose] public section
 
 /-! Smooth normal calibration after mollifying a fixed Lipschitz extension.
 Exact unit length holds on the entire prescribed collar at small scales.

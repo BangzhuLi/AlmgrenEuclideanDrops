@@ -1,4 +1,8 @@
-import Frontier.CollarPairError
+module
+
+public import Frontier.CollarPairError
+
+@[expose] public section
 
 /-! Weighted pointwise error for the collar test. This retains the
 square root of the weight on the square-root part of the deficit. -/

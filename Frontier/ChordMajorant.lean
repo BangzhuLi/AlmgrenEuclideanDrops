@@ -1,4 +1,8 @@
-import Frontier.ApproxCoupling
+module
+
+public import Frontier.ApproxCoupling
+
+@[expose] public section
 
 /-! The auxiliary potential in the level approximation is not assumed
 convex. Refit only the interior values, leaving its Euler equation intact. -/

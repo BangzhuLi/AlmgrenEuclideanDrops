@@ -1,4 +1,8 @@
-import Frontier.StationaryBalance
+module
+
+public import Frontier.StationaryBalance
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal
 noncomputable section

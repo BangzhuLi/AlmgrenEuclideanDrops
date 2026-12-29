@@ -1,6 +1,10 @@
-import Frontier.StationaryCompletion
-import Frontier.GapRigidity
-import Frontier.TranslationEquality
+module
+
+public import Frontier.StationaryCompletion
+public import Frontier.GapRigidity
+public import Frontier.TranslationEquality
+
+@[expose] public section
 
 /-! A zero stationary gap forces translation. The calibration is then
 realized by the translation itself, before null-set normalization. -/

@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
+module
+
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+
+@[expose] public section
 
 /-! A real-valued Fatou bound for nonnegative reverse-transport integrands. -/
 open MeasureTheory Filter

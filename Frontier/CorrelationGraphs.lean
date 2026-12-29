@@ -1,7 +1,11 @@
-import Frontier.CorrelationPush
-import Frontier.LipschitzInverse
-import Frontier.SourceAC
-import Frontier.GraphCoupling
+module
+
+public import Frontier.CorrelationPush
+public import Frontier.LipschitzInverse
+public import Frontier.SourceAC
+public import Frontier.GraphCoupling
+
+@[expose] public section
 
 /-! Maximizers of the regularized correlation are invertible modulo
 null sets for general equal-volume Borel competitors. -/

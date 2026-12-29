@@ -1,6 +1,10 @@
-import Frontier.CapTransfer
-import Frontier.PerimeterLSC
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Frontier.CapTransfer
+public import Frontier.PerimeterLSC
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 open Set Filter Metric MeasureTheory LiMath.Analysis
 open scoped Topology NNReal ENNReal ContDiff

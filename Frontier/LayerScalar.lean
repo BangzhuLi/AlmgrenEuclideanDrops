@@ -1,4 +1,8 @@
-import Frontier.LayerRelative
+module
+
+public import Frontier.LayerRelative
+
+@[expose] public section
 
 /-! Absorb the square-root part of the spectral error pointwise against
 the squared truncated distance. -/

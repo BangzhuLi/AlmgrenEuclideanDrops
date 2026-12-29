@@ -1,5 +1,9 @@
-import Frontier.CollarHeight
-import Frontier.CollarRadial
+module
+
+public import Frontier.CollarHeight
+public import Frontier.CollarRadial
+
+@[expose] public section
 
 /-! A sufficient collar width fixed before choosing a regularisation. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

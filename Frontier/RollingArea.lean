@@ -1,5 +1,9 @@
-import Frontier.FluxNormalization
-import Frontier.SignedMean
+module
+
+public import Frontier.FluxNormalization
+public import Frontier.SignedMean
+
+@[expose] public section
 
 /-! Normalized Hausdorff area computes variational perimeter and
 Lipschitz flux for every rolling convex body. -/

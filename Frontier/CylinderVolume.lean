@@ -1,7 +1,11 @@
-import Frontier.ChartSurface
-import Mathlib.MeasureTheory.Measure.Hausdorff
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.MeasureTheory.Measure.Haar.Unique
+module
+
+public import Frontier.ChartSurface
+public import Mathlib.MeasureTheory.Measure.Hausdorff
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
+
+@[expose] public section
 
 /-! Exact tangent cylinders for the local Gauss formula. Splitting
 off the normal uses an orthogonal identification with the L² product.

@@ -1,4 +1,8 @@
-import Frontier.ExtendSupport
+module
+
+public import Frontier.ExtendSupport
+
+@[expose] public section
 
 /-! A quadratic upper remainder controls the distance between any two
 supporting slopes on the interior. No continuity of the slopes is assumed. -/

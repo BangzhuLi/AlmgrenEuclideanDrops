@@ -1,5 +1,9 @@
-import Frontier.ConvexTranslate
-import Frontier.BregmanIntegral
+module
+
+public import Frontier.ConvexTranslate
+public import Frontier.BregmanIntegral
+
+@[expose] public section
 
 /-! An upper bound for the Bregman-corrected energy gap controls the
 linear comparison functional of every coupling. -/

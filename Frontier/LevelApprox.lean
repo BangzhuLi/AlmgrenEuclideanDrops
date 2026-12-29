@@ -1,4 +1,8 @@
-import Frontier.TubeLevel
+module
+
+public import Frontier.TubeLevel
+
+@[expose] public section
 
 /-! A smooth family for every convex minimizer. The levels have not yet been chosen to match volume. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

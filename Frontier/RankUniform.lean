@@ -1,4 +1,8 @@
-import Frontier.RankStationary
+module
+
+public import Frontier.RankStationary
+
+@[expose] public section
 
 /-! Uniformity over the entire boundary. The tangent spaces vary with
 the normal. Restricting the ambient derivative bound avoids making the

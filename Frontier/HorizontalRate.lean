@@ -1,4 +1,8 @@
-import Frontier.HorizontalDensity
+module
+
+public import Frontier.HorizontalDensity
+
+@[expose] public section
 
 /-! Paper I Lemma 9.2 to §10.1. This file *uses* the interior
 displacement estimate. It does not prove that estimate, and it does

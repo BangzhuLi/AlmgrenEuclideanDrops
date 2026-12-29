@@ -1,4 +1,8 @@
-import Frontier.ChordSample
+module
+
+public import Frontier.ChordSample
+
+@[expose] public section
 
 /-! Transfer a pointwise signed support inequality through the convolution.
 The tilt contributes a nonnegative quadratic remainder. -/

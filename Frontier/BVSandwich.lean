@@ -1,6 +1,10 @@
-import Frontier.PerimeterTest
-import Mathlib.Geometry.Manifold.PartitionOfUnity
-import Mathlib.MeasureTheory.Measure.Regular
+module
+
+public import Frontier.PerimeterTest
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+public import Mathlib.MeasureTheory.Measure.Regular
+
+@[expose] public section
 
 /-! Compact smooth approximation of indicators with one open error set. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure LiMath.Analysis

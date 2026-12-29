@@ -1,8 +1,12 @@
-import Frontier.ConvexTranslate
-import Frontier.CoerciveMoment
-import Frontier.BregmanIntegral
-import Frontier.MaxCoupling
-import Frontier.GlobalBregman
+module
+
+public import Frontier.ConvexTranslate
+public import Frontier.CoerciveMoment
+public import Frontier.BregmanIntegral
+public import Frontier.MaxCoupling
+public import Frontier.GlobalBregman
+
+@[expose] public section
 
 /-! The shape gap as a supremum of linear comparisons, and its exact
 relation to the Bregman energy remainder for unbounded competitors. -/

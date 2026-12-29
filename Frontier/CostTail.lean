@@ -1,5 +1,9 @@
-import Frontier.CoerciveMoment
-import Frontier.ConvexTranslate
+module
+
+public import Frontier.CoerciveMoment
+public import Frontier.ConvexTranslate
+
+@[expose] public section
 
 /-! A uniform integrable majorant on compact source sets. -/
 open Set Filter MeasureTheory Metric

@@ -1,4 +1,8 @@
-import Frontier.VariationSupport
+module
+
+public import Frontier.VariationSupport
+
+@[expose] public section
 /-! A quadratic enclosure of the convex hull of a displaced boundary.
 Only the original body needs a rolling radius. -/
 open Set Filter Metric

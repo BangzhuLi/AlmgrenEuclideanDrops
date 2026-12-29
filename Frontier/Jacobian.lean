@@ -1,12 +1,16 @@
-import Frontier.Orientation
-import Mathlib.MeasureTheory.Function.Jacobian
-import Mathlib.MeasureTheory.Integral.IntegrableOn
-import Mathlib.Analysis.Calculus.FDeriv.Congr
-import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
-import Mathlib.Analysis.Calculus.TangentCone.Real
-import Mathlib.Analysis.Calculus.FDeriv.Comp
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.MeasureTheory.Measure.OpenPos
+module
+
+public import Frontier.Orientation
+public import Mathlib.MeasureTheory.Function.Jacobian
+public import Mathlib.MeasureTheory.Integral.IntegrableOn
+public import Mathlib.Analysis.Calculus.FDeriv.Congr
+public import Mathlib.MeasureTheory.Function.AEEqOfLIntegral
+public import Mathlib.Analysis.Calculus.TangentCone.Real
+public import Mathlib.Analysis.Calculus.FDeriv.Comp
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.MeasureTheory.Measure.OpenPos
+
+@[expose] public section
 
 /-! R22 §5, lines 302–316. The transport instance is in Frontier.Transport. -/
 open Set MeasureTheory MeasureTheory.Measure Filter

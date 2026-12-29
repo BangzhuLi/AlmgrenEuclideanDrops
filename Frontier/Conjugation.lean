@@ -1,5 +1,9 @@
-import LiMath.Geometry.StressMetric
-import Mathlib.LinearAlgebra.Determinant
+module
+
+public import LiMath.Geometry.StressMetric
+public import Mathlib.LinearAlgebra.Determinant
+
+@[expose] public section
 
 /-! Change to the metric square-root frame in §5, with explicit inverses. -/
 noncomputable section

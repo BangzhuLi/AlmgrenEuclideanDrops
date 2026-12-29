@@ -1,4 +1,8 @@
-import Frontier.ExtendSupport
+module
+
+public import Frontier.ExtendSupport
+
+@[expose] public section
 
 /-!
 Directional upper tests with a quadratic curvature bound imply a global

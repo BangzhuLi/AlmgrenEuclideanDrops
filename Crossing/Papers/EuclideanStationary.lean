@@ -1,4 +1,8 @@
-import Frontier.StationaryMaps
+module
+
+public import Frontier.StationaryMaps
+
+@[expose] public section
 
 /-! Paper I, Theorem 1.4. Couplings for bounded sets, and a pair
 of inverse maps modulo null sets retaining a positive quadratic rate

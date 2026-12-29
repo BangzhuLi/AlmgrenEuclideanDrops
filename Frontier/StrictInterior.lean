@@ -1,4 +1,8 @@
-import Frontier.AlmgrenConvexity
+module
+
+public import Frontier.AlmgrenConvexity
+
+@[expose] public section
 
 /-! Strict comparison away from bodies and compact equality reduction. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

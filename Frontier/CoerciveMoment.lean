@@ -1,4 +1,8 @@
-import Frontier.EnergyBridge
+module
+
+public import Frontier.EnergyBridge
+
+@[expose] public section
 
 /-! First moments of sets with finite potential integral. -/
 open Set Filter MeasureTheory Metric

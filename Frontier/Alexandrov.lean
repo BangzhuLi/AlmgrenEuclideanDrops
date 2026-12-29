@@ -1,5 +1,9 @@
-import Frontier.Hessian
-import OAI.Analysis.BiholderTransport.Volume.Measurable
+module
+
+public import Frontier.Hessian
+public import OAI.Analysis.BiholderTransport.Volume.Measurable
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure OAI.WeakMTWTransport
 noncomputable section

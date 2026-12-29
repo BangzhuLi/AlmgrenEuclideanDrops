@@ -1,6 +1,10 @@
-import Frontier.LayerFluxFatou
-import Frontier.LayerFluxJet
-import Frontier.InverseMargin
+module
+
+public import Frontier.LayerFluxFatou
+public import Frontier.LayerFluxJet
+public import Frontier.InverseMargin
+
+@[expose] public section
 
 /-! A variational perimeter test for a global flux on a bounded target.
 The test need not be compactly supported and the target need not be open. -/

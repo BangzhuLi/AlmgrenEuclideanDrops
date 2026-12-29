@@ -1,4 +1,8 @@
-import Frontier.ChordBall
+module
+
+public import Frontier.ChordBall
+
+@[expose] public section
 
 /-! Tangential lower bound with upper control only on the two signed
 values and the chord length. -/

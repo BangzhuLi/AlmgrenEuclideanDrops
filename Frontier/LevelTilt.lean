@@ -1,4 +1,8 @@
-import Frontier.TubeMoll
+module
+
+public import Frontier.TubeMoll
+
+@[expose] public section
 
 /-! Quadratic tilt of a smooth level function, with the full trace and radial variations. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

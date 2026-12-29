@@ -1,5 +1,9 @@
-import Frontier.BoundaryAtlas
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Frontier.BoundaryAtlas
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 
 /-! The normal map is a contraction, independently of regularization. -/
 

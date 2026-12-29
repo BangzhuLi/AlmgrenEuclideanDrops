@@ -1,6 +1,10 @@
-import Frontier.GraphInterior
-import Frontier.PowerIteration
-import Frontier.PowerHolder
+module
+
+public import Frontier.GraphInterior
+public import Frontier.PowerIteration
+public import Frontier.PowerHolder
+
+@[expose] public section
 
 /-! Interior C²,β on a convex-class minimizer, for every 0 < β < 1. -/
 open Set Metric MeasureTheory LiMath.Analysis

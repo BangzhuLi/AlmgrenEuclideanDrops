@@ -1,5 +1,9 @@
-import Frontier.PerimeterTest
-import Frontier.SmoothGauss
+module
+
+public import Frontier.PerimeterTest
+public import Frontier.SmoothGauss
+
+@[expose] public section
 
 /-! Calibration for the existing Euclidean BV perimeter. No surface
 measure identification or finite perimeter assumption is used. -/

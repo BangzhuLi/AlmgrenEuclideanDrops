@@ -1,4 +1,8 @@
-import Frontier.CollarThin
+module
+
+public import Frontier.CollarThin
+
+@[expose] public section
 
 /-! Divergence bounds on a compact reference core complement. We can
 choose the core using the limiting body before constructing the sequences. -/

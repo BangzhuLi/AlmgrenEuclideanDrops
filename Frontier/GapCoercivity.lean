@@ -1,5 +1,9 @@
-import Frontier.GapSelection
-import Frontier.RealizedAlignment
+module
+
+public import Frontier.GapSelection
+public import Frontier.RealizedAlignment
+
+@[expose] public section
 
 /-! Qualitative stability modulo translations at fixed volume and bounded
 perimeter. The radius of the small-gap neighborhood is uniform in E.

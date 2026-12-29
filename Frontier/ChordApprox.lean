@@ -1,6 +1,10 @@
-import Frontier.ChordLevel
-import Frontier.ChordMajorant
-import Frontier.EqualVolume
+module
+
+public import Frontier.ChordLevel
+public import Frontier.ChordMajorant
+public import Frontier.EqualVolume
+
+@[expose] public section
 
 /-! Equal-volume smooth approximation with a common chord constant.
 The constants are selected before the target, tolerance or index. -/

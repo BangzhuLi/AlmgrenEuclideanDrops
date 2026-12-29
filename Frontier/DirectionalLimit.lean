@@ -1,5 +1,9 @@
-import Frontier.GradientSequence
-import Frontier.Model
+module
+
+public import Frontier.GradientSequence
+public import Frontier.Model
+
+@[expose] public section
 
 /-! Dominated directional tests. No integrability bound uniform over the
 transport scales is needed when removing either mollification. -/

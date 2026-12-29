@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
-import Mathlib.Analysis.Calculus.ContDiff.Convolution
-import Frontier.Model
+module
+
+public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.ContDiff.Convolution
+public import Frontier.Model
+
+@[expose] public section
 
 /-! Smooth compact approximation for the two factors in a horizontal
 test. The same estimate works for scalar and operator-valued data. -/

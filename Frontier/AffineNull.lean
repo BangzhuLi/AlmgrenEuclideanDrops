@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+
+@[expose] public section
 
 open MeasureTheory MeasureTheory.Measure
 noncomputable section

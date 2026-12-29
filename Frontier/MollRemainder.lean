@@ -1,7 +1,11 @@
-import Frontier.KernelDerivative
-import Mathlib.MeasureTheory.Measure.Haar.Unique
-import Mathlib.MeasureTheory.Measure.Regular
-import Mathlib.Tactic.Linarith
+module
+
+public import Frontier.KernelDerivative
+public import Mathlib.MeasureTheory.Measure.Haar.Unique
+public import Mathlib.MeasureTheory.Measure.Regular
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 open Set MeasureTheory MeasureTheory.Measure Filter Function Metric
 open scoped Topology NNReal ContDiff

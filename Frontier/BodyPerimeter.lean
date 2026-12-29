@@ -1,6 +1,10 @@
-import Frontier.FluxFunctional
-import Frontier.PerimeterTest
-import Frontier.CapTransfer
+module
+
+public import Frontier.FluxFunctional
+public import Frontier.PerimeterTest
+public import Frontier.CapTransfer
+
+@[expose] public section
 
 /-! Compare the variational perimeter with a strictly outward field.
 No differentiability of the boundary or representation of area is used. -/

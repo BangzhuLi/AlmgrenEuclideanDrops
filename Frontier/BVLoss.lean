@@ -1,5 +1,9 @@
-import Frontier.BVShiftTest
-import Frontier.BVSandwich
+module
+
+public import Frontier.BVShiftTest
+public import Frontier.BVSandwich
+
+@[expose] public section
 
 /-! The mass lost by translating a finite perimeter set is at most
 perimeter times the translation length. -/

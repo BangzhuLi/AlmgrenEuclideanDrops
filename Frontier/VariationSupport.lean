@@ -1,4 +1,8 @@
-import Frontier.VariationBody
+module
+
+public import Frontier.VariationBody
+
+@[expose] public section
 
 /-! A lower barrier for the actual convex hull of the displaced boundary.
 No substitution of the closed hull or regularity assumption on the new boundary. -/

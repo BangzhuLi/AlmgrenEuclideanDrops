@@ -1,5 +1,9 @@
-import Frontier.GapPerimeter
-import Frontier.ExteriorLayer
+module
+
+public import Frontier.GapPerimeter
+public import Frontier.ExteriorLayer
+
+@[expose] public section
 
 /-! Uniform target perimeter along a family violating a bounded range of
 quadratic estimates. No convergence of first moments is required. -/

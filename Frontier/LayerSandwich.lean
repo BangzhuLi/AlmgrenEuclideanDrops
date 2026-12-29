@@ -1,7 +1,11 @@
-import Frontier.Model
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import Mathlib.MeasureTheory.Measure.Real
+module
+
+public import Frontier.Model
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.MeasureTheory.Measure.Real
+
+@[expose] public section
 
 /-! Transfer of the first variation of a signed integral by nested
 measure comparison. The volume velocities of the two envelopes coincide. -/

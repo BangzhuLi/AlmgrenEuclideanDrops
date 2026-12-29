@@ -1,5 +1,9 @@
-import Frontier.ChordData
-import Frontier.ChordPositive
+module
+
+public import Frontier.ChordData
+public import Frontier.ChordPositive
+
+@[expose] public section
 
 /-! The two-dimensional approximation has uniform quadratic support for
 general convex potentials, including nonsmooth potentials. -/

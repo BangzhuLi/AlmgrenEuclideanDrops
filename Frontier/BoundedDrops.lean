@@ -1,5 +1,9 @@
-import Frontier.TranslationEquality
-import Frontier.SquareCost
+module
+
+public import Frontier.TranslationEquality
+public import Frontier.SquareCost
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal
 noncomputable section

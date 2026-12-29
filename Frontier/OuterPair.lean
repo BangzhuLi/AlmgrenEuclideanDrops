@@ -1,5 +1,9 @@
-import Frontier.OuterTransfer
-import Frontier.AlignedCost
+module
+
+public import Frontier.OuterTransfer
+public import Frontier.AlignedCost
+
+@[expose] public section
 
 /-! The squared exterior height is controlled by the truncated transport
 cost at the very same translation. -/

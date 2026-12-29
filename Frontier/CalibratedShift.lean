@@ -1,5 +1,9 @@
-import Frontier.CalibratedFailure
-import Frontier.CollarInverse
+module
+
+public import Frontier.CalibratedFailure
+public import Frontier.CollarInverse
+
+@[expose] public section
 
 /-! The aligned collar estimate gives one common constant and actual
 minimizing translations along an unbounded collection of indices.

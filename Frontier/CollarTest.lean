@@ -1,4 +1,8 @@
-import Frontier.CollarJetBound
+module
+
+public import Frontier.CollarJetBound
+
+@[expose] public section
 
 /-! The actual smooth simultaneous perimeter tests, with a constant
 independent of the slope and both smoothing scales. -/

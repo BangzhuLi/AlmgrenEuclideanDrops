@@ -1,4 +1,8 @@
-import Frontier.BVCompareMass
+module
+
+public import Frontier.BVCompareMass
+
+@[expose] public section
 open Set Filter Metric MeasureTheory MeasureTheory.Measure
 open scoped Topology ENNReal
 noncomputable section

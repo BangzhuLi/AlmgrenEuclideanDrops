@@ -1,4 +1,8 @@
-import Frontier.LineRegularity
+module
+
+public import Frontier.LineRegularity
+
+@[expose] public section
 open Set Filter Metric MeasureTheory MeasureTheory.Measure LiMath.Analysis
 open scoped Topology NNReal ContDiff Interval
 noncomputable section

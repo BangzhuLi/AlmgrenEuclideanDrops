@@ -1,5 +1,9 @@
-import Frontier.PerimeterTranslation
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import Frontier.PerimeterTranslation
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 open Set MeasureTheory
 open scoped Pointwise
 noncomputable section

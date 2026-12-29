@@ -1,6 +1,10 @@
-import Frontier.GapIdentity
-import Mathlib.Analysis.Calculus.LineDeriv.Basic
-import Mathlib.Topology.Semicontinuity.Basic
+module
+
+public import Frontier.GapIdentity
+public import Mathlib.Analysis.Calculus.LineDeriv.Basic
+public import Mathlib.Topology.Semicontinuity.Basic
+
+@[expose] public section
 
 /-! A compact source and a finite target of finite first moment suffice for
 attainment of the Euclidean linear comparison. All measures are unnormalized.

@@ -1,9 +1,13 @@
-import Frontier.WeakTest
-import Frontier.InverseTarget
-import Frontier.DirectionalCost
-import Frontier.UniformSlope
-import Frontier.FixedStrong
-import Frontier.LocalGradient
+module
+
+public import Frontier.WeakTest
+public import Frontier.InverseTarget
+public import Frontier.DirectionalCost
+public import Frontier.UniformSlope
+public import Frontier.FixedStrong
+public import Frontier.LocalGradient
+
+@[expose] public section
 
 /-! One inverse and both cost densities, chosen independently of every
 localization and every scalar test. -/

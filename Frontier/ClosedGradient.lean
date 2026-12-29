@@ -1,5 +1,9 @@
-import Frontier.ChartSlope
-import Frontier.EnvelopeComparison
+module
+
+public import Frontier.ChartSlope
+public import Frontier.EnvelopeComparison
+
+@[expose] public section
 
 /-! Differentiability relative to the closed convex body, including its boundary. -/
 open Filter Set

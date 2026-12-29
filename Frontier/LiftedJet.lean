@@ -1,4 +1,8 @@
-import Frontier.LiftedLip
+module
+
+public import Frontier.LiftedLip
+
+@[expose] public section
 
 /-! Directional estimates in the metric of the lifted normal. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

@@ -1,5 +1,9 @@
-import Frontier.CollarInverseJet
-import Frontier.LayerClip
+module
+
+public import Frontier.CollarInverseJet
+public import Frontier.LayerClip
+
+@[expose] public section
 
 /-! Closed formula for the regular divergence. The radial rank-one term
 is evaluated before taking limits, along the Hessian supplied as input. -/

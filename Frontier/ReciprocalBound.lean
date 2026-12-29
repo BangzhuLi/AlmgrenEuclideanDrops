@@ -1,5 +1,9 @@
-import Frontier.GaussStress
-import Frontier.Reciprocity
+module
+
+public import Frontier.GaussStress
+public import Frontier.Reciprocity
+
+@[expose] public section
 
 /-! Pass from smooth lifts of a scalar normal trace to a Lipschitz vector
 field by comparing the boundary values of reciprocal fields. -/

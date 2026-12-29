@@ -1,4 +1,8 @@
-import Frontier.ChordIntegral
+module
+
+public import Frontier.ChordIntegral
+
+@[expose] public section
 
 /-! Uniform chord separation for a smooth sublevel of the actual
 tilted mollification. It suffices to control the limiting body. -/

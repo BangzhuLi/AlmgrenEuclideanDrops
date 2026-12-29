@@ -1,6 +1,10 @@
-import Frontier.ZeroGraph
-import Frontier.PositiveGraph
-import Frontier.StationaryShape
+module
+
+public import Frontier.ZeroGraph
+public import Frontier.PositiveGraph
+public import Frontier.StationaryShape
+
+@[expose] public section
 
 /-! At strict slack, approximate the optimal plan; at zero slack, use
 the exact translation. The same positive lower bound works throughout. -/

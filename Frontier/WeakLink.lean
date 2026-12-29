@@ -1,5 +1,9 @@
-import Frontier.QuadraticWeakTest
-import Frontier.BoundaryEstimate
+module
+
+public import Frontier.QuadraticWeakTest
+public import Frontier.BoundaryEstimate
+
+@[expose] public section
 
 /-! Recover the normalized weak test directly from actual inverse tests
 under a local inverse-trace tail budget. No bound on the gradient

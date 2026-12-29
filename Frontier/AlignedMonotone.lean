@@ -1,4 +1,8 @@
-import Frontier.AlignedPairs
+module
+
+public import Frontier.AlignedPairs
+
+@[expose] public section
 
 /-! A compactness argument for moving monotone graphs (Paper I §10.1).
 Normalize the deviation from the limiting graph and retain its reciprocal

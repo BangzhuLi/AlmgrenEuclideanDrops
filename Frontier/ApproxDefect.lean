@@ -1,5 +1,9 @@
-import Frontier.IntegratedStress
-import Frontier.GraphCoupling
+module
+
+public import Frontier.IntegratedStress
+public import Frontier.GraphCoupling
+
+@[expose] public section
 
 /-! Fixed scale comparison with two retained defects. The weight of the
 inverse trace is prescribed pointwise. A nonnegative integrable function

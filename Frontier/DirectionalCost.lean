@@ -1,6 +1,10 @@
-import Frontier.UniformRoot
-import Frontier.InverseTrace
-import Frontier.SmoothTarget
+module
+
+public import Frontier.UniformRoot
+public import Frontier.InverseTrace
+public import Frontier.SmoothTarget
+
+@[expose] public section
 
 /-! A direction-independent majorant from inverse trace and metric excess. -/
 open Set Filter MeasureTheory MeasureTheory.Measure Metric

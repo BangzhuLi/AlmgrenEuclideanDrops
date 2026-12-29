@@ -1,4 +1,8 @@
-import Frontier.LayerMollBounds
+module
+
+public import Frontier.LayerMollBounds
+
+@[expose] public section
 
 /-! The scalar regularizations converge in value everywhere and in derivative
 at every differentiability point of the lifted Lipschitz field. -/

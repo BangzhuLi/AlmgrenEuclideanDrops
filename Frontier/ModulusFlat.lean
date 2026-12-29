@@ -1,4 +1,8 @@
-import Frontier.FlatTranslations
+module
+
+public import Frontier.FlatTranslations
+
+@[expose] public section
 
 /-! An integral version of the flat-translation criterion for convex
 functions which need not be coercive. The proof adapts FlatTranslations,

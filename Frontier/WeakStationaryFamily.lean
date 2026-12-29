@@ -1,8 +1,12 @@
-import Frontier.WeakAtlasPatch
-import Frontier.WeakAtlasTrace
-import Frontier.CollarCore
-import Frontier.CollarAligned
-import Frontier.RealizedAlignment
+module
+
+public import Frontier.WeakAtlasPatch
+public import Frontier.WeakAtlasTrace
+public import Frontier.CollarCore
+public import Frontier.CollarAligned
+public import Frontier.RealizedAlignment
+
+@[expose] public section
 
 
 

@@ -1,6 +1,10 @@
-import LiMath.Analysis.ImplicitScalar
-import Frontier.GeometricTrace
-import Frontier.GraphChord
+module
+
+public import LiMath.Analysis.ImplicitScalar
+public import Frontier.GeometricTrace
+public import Frontier.GraphChord
+
+@[expose] public section
 
 open Filter Set
 open scoped Topology ContDiff

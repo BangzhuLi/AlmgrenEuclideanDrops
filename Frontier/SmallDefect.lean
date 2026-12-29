@@ -1,7 +1,11 @@
-import Frontier.DefectPlan
-import Frontier.SmoothCollar
-import Frontier.SecantBridge
-import Frontier.PotLocal
+module
+
+public import Frontier.DefectPlan
+public import Frontier.SmoothCollar
+public import Frontier.SecantBridge
+public import Frontier.PotLocal
+
+@[expose] public section
 
 /-! Detection of small prelimit defect by a bound on all limiting plans. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

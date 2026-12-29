@@ -1,6 +1,10 @@
-import Frontier.GapCoercivity
-import Frontier.GapPerimeterSquare
-import Frontier.ProfileTransfer
+module
+
+public import Frontier.GapCoercivity
+public import Frontier.GapPerimeterSquare
+public import Frontier.ProfileTransfer
+
+@[expose] public section
 
 /-! A gap uniformly separated from zero away from the translation orbit.
 The constants depend on the chosen threshold. No assertion of uniform

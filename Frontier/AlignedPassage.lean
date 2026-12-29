@@ -1,6 +1,10 @@
-import Frontier.BVCompactness
-import Frontier.DisplacementMass
-import Frontier.AlignedLimit
+module
+
+public import Frontier.BVCompactness
+public import Frontier.DisplacementMass
+public import Frontier.AlignedLimit
+
+@[expose] public section
 
 /-! A positive local mass bound suffices to identify the product limit.
 Only the product test convergence is imposed, with a locally finite

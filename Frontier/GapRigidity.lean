@@ -1,7 +1,11 @@
-import Frontier.MomentSequence
-import Frontier.ProfileTransfer
-import Frontier.GeneralDrops
-import Frontier.FlatTranslations
+module
+
+public import Frontier.MomentSequence
+public import Frontier.ProfileTransfer
+public import Frontier.GeneralDrops
+public import Frontier.FlatTranslations
+
+@[expose] public section
 
 /-! Quantitative local perimeter control from the true gap, with only a first
 moment on the target. In particular zero gap forces finite energy. -/

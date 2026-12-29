@@ -1,9 +1,13 @@
-import Frontier.Model
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.MeasureTheory.Function.LocallyIntegrable
-import Mathlib.Topology.Instances.EReal.Lemmas
-import Mathlib.Analysis.Calculus.ContDiff.Comp
+module
+
+public import Frontier.Model
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.MeasureTheory.Function.LocallyIntegrable
+public import Mathlib.Topology.Instances.EReal.Lemmas
+public import Mathlib.Analysis.Calculus.ContDiff.Comp
+
+@[expose] public section
 
 open Set Filter MeasureTheory
 open scoped Topology ENNReal

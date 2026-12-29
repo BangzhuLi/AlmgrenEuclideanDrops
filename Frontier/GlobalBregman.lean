@@ -1,6 +1,10 @@
-import Frontier.BregmanCut
-import Frontier.BoundedExistence
-import Frontier.StrictBregman
+module
+
+public import Frontier.BregmanCut
+public import Frontier.BoundedExistence
+public import Frontier.StrictBregman
+
+@[expose] public section
 
 /-! From bounded comparison to all competitors of finite perimeter. -/
 open Set Filter MeasureTheory Metric

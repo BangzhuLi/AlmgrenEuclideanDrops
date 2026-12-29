@@ -1,9 +1,13 @@
-import Crossing.Papers.EuclideanClassical
-import Crossing.Papers.EuclideanSharp
-import Crossing.Papers.EuclideanEquality
-import Crossing.Papers.EuclideanStationary
-import Frontier.ConvexFirstMoment
-import Frontier.AsymTransfer
+module
+
+public import Crossing.Papers.EuclideanClassical
+public import Crossing.Papers.EuclideanSharp
+public import Crossing.Papers.EuclideanEquality
+public import Crossing.Papers.EuclideanStationary
+public import Frontier.ConvexFirstMoment
+public import Frontier.AsymTransfer
+
+@[expose] public section
 
 /-! Paper I v4.0. Statements and changes of convention used in the text. -/
 open Set Filter MeasureTheory Crossing Crossing.Contact

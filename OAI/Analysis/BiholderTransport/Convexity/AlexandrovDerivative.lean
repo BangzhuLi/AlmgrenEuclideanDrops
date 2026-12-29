@@ -1,9 +1,13 @@
 /- Adapted for Crossing Structure L02 from openai/math, commit
 25d68c071b4859f800ddbe07a3d51f37830104d2. Apache-2.0, see External/LICENSE.
 Changed imports and scopes for Lean 4.34.0. The original is under External/OAI. -/
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import OAI.Analysis.BiholderTransport.Contact.SubgradientDifferential
-import OAI.Analysis.BiholderTransport.Coordinates.Taylor
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import OAI.Analysis.BiholderTransport.Contact.SubgradientDifferential
+public import OAI.Analysis.BiholderTransport.Coordinates.Taylor
+
+@[expose] public section
 
 namespace OAI
 

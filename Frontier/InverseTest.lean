@@ -1,5 +1,9 @@
-import Frontier.Normal
-import Frontier.ForwardTest
+module
+
+public import Frontier.Normal
+public import Frontier.ForwardTest
+
+@[expose] public section
 
 /-! Pointwise inverse perimeter test before cut-off or integration. -/
 namespace Crossing.Jacobian

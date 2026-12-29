@@ -1,4 +1,8 @@
-import Frontier.CollarLift
+module
+
+public import Frontier.CollarLift
+
+@[expose] public section
 
 /-! The scaled inverse and its mollifications grow at most linearly
 in W. The constants use one fixed inball and an enclosing ball. -/

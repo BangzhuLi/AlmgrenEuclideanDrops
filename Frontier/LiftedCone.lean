@@ -1,4 +1,8 @@
-import Frontier.LiftedWeight
+module
+
+public import Frontier.LiftedWeight
+
+@[expose] public section
 
 /-! Prescribe a nonnegative datum on a slope graph. Extend by cones in
 the lifted distance. Near the equator only cones of comparable height

@@ -1,4 +1,8 @@
-import Frontier.CollarFamily
+module
+
+public import Frontier.CollarFamily
+
+@[expose] public section
 
 /-! No lower bound on the mass of the test or on the defect. -/
 open MeasureTheory Filter

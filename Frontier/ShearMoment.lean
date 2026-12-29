@@ -1,10 +1,14 @@
-import Frontier.Model
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Group.Integral
-import Mathlib.Analysis.Calculus.ContDiff.Operations
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Positivity
+module
+
+public import Frontier.Model
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Group.Integral
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-! A bounded kernel on differences tests shape up to translation.
 All integrals use unnormalized volume. -/

@@ -1,5 +1,9 @@
-import Frontier.ScaledMoll
-import LiMath.Analysis.StressDiv
+module
+
+public import Frontier.ScaledMoll
+public import LiMath.Analysis.StressDiv
+
+@[expose] public section
 
 /-! Uniform estimates for mollified fields followed by a fixed smooth map.
 The divergence is uniformly bounded on compact sets. Multiplication by the

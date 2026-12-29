@@ -1,4 +1,8 @@
-import Frontier.LiftedCone
+module
+
+public import Frontier.LiftedCone
+
+@[expose] public section
 
 /-! A scalar extension on all slopes, including graphs with repeated
 slopes. No open-image assumption. -/

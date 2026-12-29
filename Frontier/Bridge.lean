@@ -1,6 +1,10 @@
-import Frontier.PairSpectrum
-import Frontier.Root
-import Frontier.Diagonal
+module
+
+public import Frontier.PairSpectrum
+public import Frontier.Root
+public import Frontier.Diagonal
+
+@[expose] public section
 
 /-! The transport identities imply the whole spectral comparison in the
 original space, with no diagonal data or matrix roots as inputs. -/

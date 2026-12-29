@@ -1,5 +1,9 @@
-import Frontier.CollarWeighted
-import Frontier.EuclideanComparison
+module
+
+public import Frontier.CollarWeighted
+public import Frontier.EuclideanComparison
+
+@[expose] public section
 
 /-! Discharge of the scalar Hessian hypothesis by the proved contact
 motion and trace inequalities. The only scale restriction concerns the

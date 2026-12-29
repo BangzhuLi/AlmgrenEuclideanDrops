@@ -1,4 +1,8 @@
-import Frontier.PairSpectrum
+module
+
+public import Frontier.PairSpectrum
+
+@[expose] public section
 
 open LiMath.Geometry.StressMetric
 noncomputable section

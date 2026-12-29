@@ -1,5 +1,9 @@
-import LiMath.Analysis.ImplicitRay
-import Frontier.RayChart
+module
+
+public import LiMath.Analysis.ImplicitRay
+public import Frontier.RayChart
+
+@[expose] public section
 
 open Set Filter
 open scoped Topology

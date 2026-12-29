@@ -1,4 +1,8 @@
-import Frontier.ChordTangent
+module
+
+public import Frontier.ChordTangent
+
+@[expose] public section
 
 /-! Every normal sampled by a narrow kernel is close to the actual
 gradient of the tilted convolution on the boundary. -/

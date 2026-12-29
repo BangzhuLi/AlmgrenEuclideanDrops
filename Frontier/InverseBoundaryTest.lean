@@ -1,4 +1,8 @@
-import Frontier.BoundaryFunctional
+module
+
+public import Frontier.BoundaryFunctional
+
+@[expose] public section
 
 /-! Bounds for arbitrary local scalar tests of the inverse displacement. -/
 

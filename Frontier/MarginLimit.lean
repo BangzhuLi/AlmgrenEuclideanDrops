@@ -1,5 +1,9 @@
-import Frontier.InverseMargin
-import Frontier.TransportBounds
+module
+
+public import Frontier.InverseMargin
+public import Frontier.TransportBounds
+
+@[expose] public section
 
 /-! Fatou with a fixed local perturbation, before removing the target cut. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

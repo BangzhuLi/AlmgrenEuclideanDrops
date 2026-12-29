@@ -1,5 +1,9 @@
-import Frontier.ModulusEquality
-import Frontier.FlatMinimizers
+module
+
+public import Frontier.ModulusEquality
+public import Frontier.FlatMinimizers
+
+@[expose] public section
 
 /-! Extend the Paper I bounds to the full measurable class. We only extract
 finite perimeter in the finite-energy branch. In particular neither a finite

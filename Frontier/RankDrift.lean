@@ -1,4 +1,8 @@
-import Frontier.RankSlope
+module
+
+public import Frontier.RankSlope
+
+@[expose] public section
 
 /-! The flux of the centered second difference has a bounded divergence-form
 drift, uniformly in the direction and the length of the translation. -/

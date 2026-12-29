@@ -1,5 +1,9 @@
-import Frontier.LayerGraph
-import Frontier.OuterPair
+module
+
+public import Frontier.LayerGraph
+public import Frontier.OuterPair
+
+@[expose] public section
 
 /-! Integrated displacement error from the paired graph. No singular
 part is replaced by its pointwise derivative. This estimate concerns

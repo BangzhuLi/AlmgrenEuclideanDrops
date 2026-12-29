@@ -1,5 +1,9 @@
-import Frontier.AlignedCore
-import Frontier.DoubleTransport
+module
+
+public import Frontier.AlignedCore
+public import Frontier.DoubleTransport
+
+@[expose] public section
 
 /-! Interface to actual regularized transports. The preliminary translations
 may vary or diverge. There is no need to rebuild potentials or to require

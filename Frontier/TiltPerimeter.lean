@@ -1,5 +1,9 @@
-import Frontier.BodyPerimeter
-import Frontier.VariationTilt
+module
+
+public import Frontier.BodyPerimeter
+public import Frontier.VariationTilt
+
+@[expose] public section
 open Set Filter Metric
 open scoped Topology ContDiff
 noncomputable section

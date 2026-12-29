@@ -1,6 +1,10 @@
-import Frontier.SmallDefect
-import Frontier.AllPlansUpper
-import Frontier.GlobalBregman
+module
+
+public import Frontier.SmallDefect
+public import Frontier.AllPlansUpper
+public import Frontier.GlobalBregman
+
+@[expose] public section
 
 /-! Arbitrarily small losses forced by equality for an arbitrary target. -/
 open Set Filter MeasureTheory Metric

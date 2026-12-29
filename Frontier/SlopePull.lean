@@ -1,4 +1,8 @@
-import Frontier.SlopeRegular
+module
+
+public import Frontier.SlopeRegular
+
+@[expose] public section
 
 /-! A source integral on the actual graph equals the regular inverse
 pairing. All measurability is for the given volume representatives. -/

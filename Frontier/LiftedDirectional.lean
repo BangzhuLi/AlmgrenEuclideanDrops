@@ -1,4 +1,8 @@
-import Frontier.LiftedJet
+module
+
+public import Frontier.LiftedJet
+
+@[expose] public section
 
 /-! The one-sided cone estimate at the base point suffices, by
 testing the opposite direction. The derivative retains the extra

@@ -1,4 +1,8 @@
-import Frontier.ShortChord
+module
+
+public import Frontier.ShortChord
+
+@[expose] public section
 
 /-! Uniform estimates cover both short and long chords of contact. -/
 open Set

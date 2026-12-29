@@ -1,5 +1,9 @@
-import Frontier.BodySupport
-import Frontier.RollingSupport
+module
+
+public import Frontier.BodySupport
+public import Frontier.RollingSupport
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal Pointwise
 noncomputable section

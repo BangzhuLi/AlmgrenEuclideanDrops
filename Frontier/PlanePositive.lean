@@ -1,5 +1,9 @@
-import Frontier.PlanePressure
-import Frontier.LocalPropagation
+module
+
+public import Frontier.PlanePressure
+public import Frontier.LocalPropagation
+
+@[expose] public section
 open Set Filter Metric MeasureTheory MeasureTheory.Measure LiMath.Analysis
 open scoped Topology NNReal ContDiff Interval
 noncomputable section

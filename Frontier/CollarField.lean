@@ -1,4 +1,8 @@
-import Frontier.CollarRadius
+module
+
+public import Frontier.CollarRadius
+
+@[expose] public section
 
 /-! The radial collar field in slope coordinates and its exact derivative. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

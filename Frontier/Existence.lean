@@ -1,8 +1,12 @@
-import Frontier.PathExchange
-import Frontier.Normalize
-import Frontier.Score
-import LiMath.Measure.Plans
-import Frontier.Pair
+module
+
+public import Frontier.PathExchange
+public import Frontier.Normalize
+public import Frontier.Score
+public import LiMath.Measure.Plans
+public import Frontier.Pair
+
+@[expose] public section
 
 /-! Cyclically monotone plans and bounded convex gradients from marginal data. -/
 open Set MeasureTheory MeasureTheory.Measure Filter

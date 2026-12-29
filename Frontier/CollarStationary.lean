@@ -1,4 +1,8 @@
-import Frontier.CollarStationaryTrace
+module
+
+public import Frontier.CollarStationaryTrace
+
+@[expose] public section
 
 /-! Boundary displacement test for stationary approximants with a uniform
 quadratic supporting ball modulus and a fixed regularisation budget. -/

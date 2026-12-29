@@ -1,4 +1,8 @@
-import Frontier.CollarRadius
+module
+
+public import Frontier.CollarRadius
+
+@[expose] public section
 
 /-! A globally Lipschitz extension of the scaled inverse W(q) T(q). -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

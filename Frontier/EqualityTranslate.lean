@@ -1,8 +1,12 @@
-import Frontier.RealizeInverse
-import Frontier.BoundedInverse
-import Frontier.WeakLocal
-import Frontier.DisplacementInclusion
-import Frontier.TranslateInclusion
+module
+
+public import Frontier.RealizeInverse
+public import Frontier.BoundedInverse
+public import Frontier.WeakLocal
+public import Frontier.DisplacementInclusion
+public import Frontier.TranslateInclusion
+
+@[expose] public section
 
 /-! Rigidity for the actual inverse transports of Bregman equality.
 A single averaging cluster works on the whole target, without boundary

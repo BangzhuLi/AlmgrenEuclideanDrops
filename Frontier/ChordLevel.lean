@@ -1,4 +1,8 @@
-import Frontier.ChordTube
+module
+
+public import Frontier.ChordTube
+
+@[expose] public section
 
 /-! Uniformity in the level and in the mollification parameter, with
 no assumption on the curvature of the resulting bodies. -/

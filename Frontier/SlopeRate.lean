@@ -1,4 +1,8 @@
-import Frontier.UniformRoot
+module
+
+public import Frontier.UniformRoot
+
+@[expose] public section
 
 /-! A one-scale estimate in the moving metric. At zero budget the free
 Young parameter tends to zero, without division by the square root of zero. -/

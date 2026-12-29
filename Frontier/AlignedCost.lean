@@ -1,5 +1,9 @@
-import Frontier.SignedLayer
-import Mathlib.Topology.UrysohnsLemma
+module
+
+public import Frontier.SignedLayer
+public import Mathlib.Topology.UrysohnsLemma
+
+@[expose] public section
 
 /-! Paper I, §10.1. Compactly supported tests suffice to control the cost
 after recentering a displacement law. The source sets need not be

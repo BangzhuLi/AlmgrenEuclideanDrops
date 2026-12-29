@@ -1,5 +1,9 @@
-import Frontier.SlopeCollar
-import Frontier.AlignedRoof
+module
+
+public import Frontier.SlopeCollar
+public import Frontier.AlignedRoof
+
+@[expose] public section
 
 /-! Apply the collar limit to both directions of the actual paired
 transport, using one subsequence on all compact cores. -/

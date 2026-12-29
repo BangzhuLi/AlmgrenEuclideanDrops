@@ -1,6 +1,10 @@
-import Frontier.SharpCoefficient
-import Frontier.FlatMinimizers
-import Frontier.GeneralDrops
+module
+
+public import Frontier.SharpCoefficient
+public import Frontier.FlatMinimizers
+public import Frontier.GeneralDrops
+
+@[expose] public section
 
 open Set Filter MeasureTheory
 open scoped Topology ENNReal

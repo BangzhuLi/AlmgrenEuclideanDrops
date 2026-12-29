@@ -1,4 +1,8 @@
-import Frontier.RankScale
+module
+
+public import Frontier.RankScale
+
+@[expose] public section
 
 /-! Project the endpoints of an arbitrary chord onto the tangent plane at
 a nearest boundary point to its midpoint. These projections are opposite,

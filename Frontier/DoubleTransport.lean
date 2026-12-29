@@ -1,7 +1,11 @@
-import Frontier.Pair
-import Frontier.Cycles
-import Frontier.Alexandrov
-import Frontier.SlopeData
+module
+
+public import Frontier.Pair
+public import Frontier.Cycles
+public import Frontier.Alexandrov
+public import Frontier.SlopeData
+
+@[expose] public section
 
 /-! The fixed-regularization version of R22 §5 (also retained in R27).
 H and U are Borel representatives of the Alexandrov Hessians. No statement

@@ -1,4 +1,8 @@
-import Frontier.BVSandwich
+module
+
+public import Frontier.BVSandwich
+
+@[expose] public section
 
 /-! Positive local concentration from translation loss by averaging over shifts. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure

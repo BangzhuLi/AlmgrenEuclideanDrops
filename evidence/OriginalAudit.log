@@ -1,6 +1,0 @@
-CLOSURE 64297 constants, 3142 local, axioms [Quot.sound, Classical.choice, propext]
-REPLAYED Crossing.Papers.EuclideanDrops.drops
-REPLAYED Crossing.Papers.EuclideanDrops.shape
-REPLAYED Crossing.Papers.EuclideanDrops.quadratic_cost
-REPLAYED Crossing.Papers.EuclideanDrops.stationary
-KERNEL PASS 4 roots. 64297 constants, 3142 local, axioms [Quot.sound, Classical.choice, propext]

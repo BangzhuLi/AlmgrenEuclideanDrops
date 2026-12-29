@@ -1,4 +1,8 @@
-import Frontier.HalfChordVolume
+module
+
+public import Frontier.HalfChordVolume
+
+@[expose] public section
 
 /-! Select one center by averaging both endpoints. No BV chain rule
 or coordinatewise median is used in this argument. -/

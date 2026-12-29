@@ -1,5 +1,9 @@
-import Frontier.Conjugate
-import Frontier.Hessian
+module
+
+public import Frontier.Conjugate
+public import Frontier.Hessian
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped NNReal

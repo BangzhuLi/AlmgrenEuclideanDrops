@@ -1,4 +1,8 @@
-import PaperIV4
+module
+
+public import PaperIV4
+
+@[expose] public section
 
 /-! Paper I v5.0. Verify the conventions in the printed
 statements against the actual formal endpoints. We retain the project's

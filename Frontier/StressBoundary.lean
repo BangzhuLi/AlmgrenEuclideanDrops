@@ -1,7 +1,11 @@
-import Frontier.Flux
-import Frontier.TangentLip
-import Frontier.RadiusTrace
-import LiMath.Analysis.StressDiv
+module
+
+public import Frontier.Flux
+public import Frontier.TangentLip
+public import Frontier.RadiusTrace
+public import LiMath.Analysis.StressDiv
+
+@[expose] public section
 
 /-! Geometry for the boundary part of R22 §4. A single normal field serves
 both the trace of Z and the curvature equation. -/

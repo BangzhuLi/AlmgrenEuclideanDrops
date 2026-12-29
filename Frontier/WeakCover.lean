@@ -1,4 +1,8 @@
-import Frontier.QuadraticWeakTest
+module
+
+public import Frontier.QuadraticWeakTest
+
+@[expose] public section
 
 /-! Local weak estimates with a quadratic cost glue on a finite open
 cover without multiplying the quadratic term by the overlap number. -/

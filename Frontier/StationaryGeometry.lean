@@ -1,5 +1,9 @@
-import Frontier.SupportFrontier
-import Frontier.NormalTrace
+module
+
+public import Frontier.SupportFrontier
+public import Frontier.NormalTrace
+
+@[expose] public section
 
 open Set Filter MeasureTheory
 open scoped Topology ContDiff NNReal

@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Calculus.FDeriv.Pow
-import Frontier.LayerBudgetDensity
-import Frontier.LayerClip
-import Frontier.DirectionalCost
+module
+
+public import Mathlib.Analysis.Calculus.FDeriv.Pow
+public import Frontier.LayerBudgetDensity
+public import Frontier.LayerClip
+public import Frontier.DirectionalCost
+
+@[expose] public section
 
 /-! The regular part of the inverse flux. The two derivatives are
 evaluated independently, without any derivative of a limiting BV map. -/

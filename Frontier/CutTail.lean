@@ -1,7 +1,11 @@
-import Mathlib.MeasureTheory.Measure.Support
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import Frontier.BallSelection
-import Frontier.PerimeterLSC
+module
+
+public import Mathlib.MeasureTheory.Measure.Support
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Frontier.BallSelection
+public import Frontier.PerimeterLSC
+
+@[expose] public section
 
 /-! Tail bounds and a common center for volume repair. -/
 open Set Filter MeasureTheory Metric

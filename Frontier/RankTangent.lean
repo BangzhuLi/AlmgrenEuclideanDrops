@@ -1,4 +1,8 @@
-import Frontier.RankIntegrated
+module
+
+public import Frontier.RankIntegrated
+
+@[expose] public section
 
 /-! A common ambient Lipschitz bound works for every tangent space. -/
 open Set Filter Metric MeasureTheory MeasureTheory.Measure LiMath.Analysis

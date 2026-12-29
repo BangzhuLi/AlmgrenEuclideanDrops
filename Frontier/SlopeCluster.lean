@@ -1,4 +1,8 @@
-import Frontier.EnvelopeCluster
+module
+
+public import Frontier.EnvelopeCluster
+
+@[expose] public section
 
 /-! Interior stability at moving points. Only uniqueness of the support
 at the limiting point is needed to identify every cluster. -/

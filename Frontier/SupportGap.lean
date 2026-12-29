@@ -1,4 +1,8 @@
-import Frontier.GeometricTrace
+module
+
+public import Frontier.GeometricTrace
+
+@[expose] public section
 
 /-! Quadratic support separation from local strict curvature.
 We work at a moving base point and a moving chord direction. -/

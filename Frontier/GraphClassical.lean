@@ -1,5 +1,9 @@
-import Frontier.AffineScales
-import Frontier.PlaneRegularity
+module
+
+public import Frontier.AffineScales
+public import Frontier.PlaneRegularity
+
+@[expose] public section
 
 /-! Passing from interior affine approximation of a tangent gradient to
 a classical graph and the Euler equation at every point of the chart. -/

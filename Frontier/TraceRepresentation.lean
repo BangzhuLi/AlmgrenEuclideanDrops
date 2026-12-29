@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Convex.Cone.Extension
-import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+module
+
+public import Mathlib.Analysis.Convex.Cone.Extension
+public import Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology CompactlySupported
 noncomputable section

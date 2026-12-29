@@ -1,5 +1,9 @@
-import Frontier.ForcedBoundary
-import Frontier.CalibratedSubsequence
+module
+
+public import Frontier.ForcedBoundary
+public import Frontier.CalibratedSubsequence
+
+@[expose] public section
 
 /-! Both estimates use the very same graphs and translations. -/
 open Set Filter MeasureTheory LiMath.Analysis

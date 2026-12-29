@@ -1,5 +1,9 @@
-import Frontier.InteriorCenter
-import Frontier.CollarInverse
+module
+
+public import Frontier.InteriorCenter
+public import Frontier.CollarInverse
+
+@[expose] public section
 
 /-! Integrate the local gradient control of a smoothed inverse
 and pass to aligned data without postulating an oscillation estimate. -/

@@ -1,6 +1,10 @@
-import Frontier.StressLipschitz
-import Frontier.SurfaceFinite
-import Frontier.PerimeterSurface
+module
+
+public import Frontier.StressLipschitz
+public import Frontier.SurfaceFinite
+public import Frontier.PerimeterSurface
+
+@[expose] public section
 
 /-! Comparison data and stress estimates for the model perimeter. -/
 open Set MeasureTheory MeasureTheory.Measure

@@ -1,5 +1,9 @@
-import Frontier.PerimeterSurface
-import Frontier.InverseTest
+module
+
+public import Frontier.PerimeterSurface
+public import Frontier.InverseTest
+
+@[expose] public section
 
 open Set MeasureTheory Filter LiMath.Analysis
 open scoped Topology NNReal ENNReal

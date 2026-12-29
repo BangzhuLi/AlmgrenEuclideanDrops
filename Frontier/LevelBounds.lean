@@ -1,5 +1,9 @@
-import Frontier.BodyPerimeter
-import Frontier.LevelDomain
+module
+
+public import Frontier.BodyPerimeter
+public import Frontier.LevelDomain
+
+@[expose] public section
 
 /-! Uniform perimeter and a.e. membership from two-sided signed inclusions. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

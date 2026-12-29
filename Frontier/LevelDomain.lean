@@ -1,5 +1,9 @@
-import Frontier.LevelApprox
-import Frontier.LevelVolume
+module
+
+public import Frontier.LevelApprox
+public import Frontier.LevelVolume
+
+@[expose] public section
 
 /-! Compact and interior bounds for sublevels of the true signed support. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

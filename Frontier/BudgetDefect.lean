@@ -1,6 +1,10 @@
-import Frontier.SmallDefect
-import Frontier.AllPlansUpper
-import Frontier.GlobalBregman
+module
+
+public import Frontier.SmallDefect
+public import Frontier.AllPlansUpper
+public import Frontier.GlobalBregman
+
+@[expose] public section
 
 /-! Transport losses under an arbitrary finite upper budget on the energy remainder. -/
 open Set Filter MeasureTheory Metric

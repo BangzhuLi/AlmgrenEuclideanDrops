@@ -1,4 +1,8 @@
-import Frontier.LayerClip
+module
+
+public import Frontier.LayerClip
+
+@[expose] public section
 
 /-! A clipped test converts a moving sublevel integral to a difference
 of two bulk integrals. In particular no derivative of a moving set occurs. -/

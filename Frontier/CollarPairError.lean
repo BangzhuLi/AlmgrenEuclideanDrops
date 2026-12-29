@@ -1,4 +1,8 @@
-import Frontier.CollarRelative
+module
+
+public import Frontier.CollarRelative
+
+@[expose] public section
 
 /-! Collar derivative error for the same inverse matrix that occurs
 in the transport defect. No assumption of commuting Hessians. -/

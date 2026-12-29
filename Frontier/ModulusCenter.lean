@@ -1,6 +1,10 @@
-import Frontier.ModulusCost
-import Frontier.ModulusTranslate
-import Frontier.ModulusFlat
+module
+
+public import Frontier.ModulusCost
+public import Frontier.ModulusTranslate
+public import Frontier.ModulusFlat
+
+@[expose] public section
 
 open Set Filter MeasureTheory
 open scoped Topology ENNReal

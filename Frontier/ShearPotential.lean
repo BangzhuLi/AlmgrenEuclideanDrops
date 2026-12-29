@@ -1,4 +1,8 @@
-import Frontier.ShearCore
+module
+
+public import Frontier.ShearCore
+
+@[expose] public section
 
 /-! Paired potential increments without twice differentiability.
 The interior cancels exactly. A first-order estimate is only needed

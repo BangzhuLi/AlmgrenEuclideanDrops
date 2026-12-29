@@ -1,5 +1,9 @@
-import Frontier.VariationScale
-import Frontier.BodyPerimeter
+module
+
+public import Frontier.VariationScale
+public import Frontier.BodyPerimeter
+
+@[expose] public section
 
 /-! The exact restoredVariation incurs a negligible energy change when
 the actual raw volume has zero right derivative. No sign condition on

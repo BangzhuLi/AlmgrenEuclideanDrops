@@ -1,6 +1,10 @@
-import Frontier.GraphBootstrap
-import Frontier.GraphActualPDE
-import Frontier.GraphInterior
+module
+
+public import Frontier.GraphBootstrap
+public import Frontier.GraphActualPDE
+public import Frontier.GraphInterior
+
+@[expose] public section
 
 /-! Smoothness of the actual minimizing graph in every finite dimension. -/
 open Set Metric

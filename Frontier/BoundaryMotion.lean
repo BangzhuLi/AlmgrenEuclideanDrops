@@ -1,7 +1,11 @@
-import Frontier.ContactUpper
-import Mathlib.Tactic.Choose
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import Frontier.ContactUpper
+public import Mathlib.Tactic.Choose
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 /-!
 L06, R31 §3 lines 229–274. Route from an attained roof and the

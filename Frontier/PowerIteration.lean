@@ -1,5 +1,9 @@
-import Frontier.PowerScales
-import Frontier.FrozenResidual
+module
+
+public import Frontier.PowerScales
+public import Frontier.FrozenResidual
+
+@[expose] public section
 
 /-! Self-improvement of the derivative modulus. A bound t^k at
 distance t^(k+2) yields t^(k+1) at distance t^(k+3). -/

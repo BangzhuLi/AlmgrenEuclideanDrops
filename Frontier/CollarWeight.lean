@@ -1,7 +1,11 @@
-import Frontier.AlignedCost
-import Frontier.TruncatedMinimum
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.Analysis.Calculus.Deriv.Inv
+module
+
+public import Frontier.AlignedCost
+public import Frontier.TruncatedMinimum
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+
+@[expose] public section
 
 /-! Paper I §10.1, reaching the collar. A bounded smooth weight at an
 arbitrary center avoids a second moment assumption on the full transport. -/

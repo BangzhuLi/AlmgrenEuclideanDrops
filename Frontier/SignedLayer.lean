@@ -1,6 +1,10 @@
-import Frontier.SignedSupport
-import Frontier.AsymTransfer
-import Frontier.ShearCore
+module
+
+public import Frontier.SignedSupport
+public import Frontier.AsymTransfer
+public import Frontier.ShearCore
+
+@[expose] public section
 
 /-! An outer layer contracted into the interior shell. -/
 open Set Filter MeasureTheory Metric

@@ -1,8 +1,12 @@
-import Frontier.GradientSequence
-import Frontier.InversePull
-import Frontier.ForwardApplied
-import Frontier.ForwardTrace
-import Frontier.InverseLimit
+module
+
+public import Frontier.GradientSequence
+public import Frontier.InversePull
+public import Frontier.ForwardApplied
+public import Frontier.ForwardTrace
+public import Frontier.InverseLimit
+
+@[expose] public section
 
 open Set Filter MeasureTheory MeasureTheory.Measure
 open scoped Topology NNReal ENNReal

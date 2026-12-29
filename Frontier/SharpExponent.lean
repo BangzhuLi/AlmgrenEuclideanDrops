@@ -1,6 +1,10 @@
-import Frontier.ShearEnergy
-import Frontier.ShearMoment
-import Frontier.GapIdentity
+module
+
+public import Frontier.ShearEnergy
+public import Frontier.ShearMoment
+public import Frontier.GapIdentity
+
+@[expose] public section
 
 /-! Sharpness of the power two for each fixed Euclidean minimizer.
 The competitors are compact convex bodies. Even the uncorrected energy

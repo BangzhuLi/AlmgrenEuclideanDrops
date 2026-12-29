@@ -1,7 +1,11 @@
-import Frontier.PlaneRate
-import Frontier.ProfileTransfer
-import Frontier.LocalShear
-import Frontier.MeasurableDrops
+module
+
+public import Frontier.PlaneRate
+public import Frontier.ProfileTransfer
+public import Frontier.LocalShear
+public import Frontier.MeasurableDrops
+
+@[expose] public section
 
 /-! Paper I, v1 Theorem 1.2. Same constant in both inequalities.
 The local obstruction applies simultaneously to both with the given

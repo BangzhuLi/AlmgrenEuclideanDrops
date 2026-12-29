@@ -1,4 +1,8 @@
-import Frontier.BallSelection
+module
+
+public import Frontier.BallSelection
+
+@[expose] public section
 
 /-! Exact volume prescribed in the unused part of a small ball. -/
 open Set Filter MeasureTheory Metric

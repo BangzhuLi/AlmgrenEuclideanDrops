@@ -1,7 +1,11 @@
-import Frontier.Rewire
-import Frontier.Localization
-import Frontier.Cycles
-import LiMath.Measure.Plans
+module
+
+public import Frontier.Rewire
+public import Frontier.Localization
+public import Frontier.Cycles
+public import LiMath.Measure.Plans
+
+@[expose] public section
 
 /-! A local competitor for each finite chain. Closing the chain cancels
 the boundary terms in its first marginal. The uniform finite bound on the

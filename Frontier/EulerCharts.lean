@@ -1,5 +1,9 @@
-import Frontier.ConvexEuler
-import Frontier.UniformSupport
+module
+
+public import Frontier.ConvexEuler
+public import Frontier.UniformSupport
+
+@[expose] public section
 
 /-! Pull the ambient surface equation back to *every* graph chart, with
 Lebesgue measure on its tangent space. The exceptional set need not be Borel. -/

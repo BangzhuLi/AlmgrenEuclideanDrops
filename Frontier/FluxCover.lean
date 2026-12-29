@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
+module
+
+public import Mathlib.MeasureTheory.Covering.BesicovitchVectorSpace
+
+@[expose] public section
 
 /-! Turn local two-sided ball comparisons into an exact identity of
 finite measures. The centers need only lie on a set carrying the measures.

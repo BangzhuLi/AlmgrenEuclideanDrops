@@ -1,5 +1,9 @@
-import Frontier.SphereGap
-import Frontier.Envelope
+module
+
+public import Frontier.SphereGap
+public import Frontier.Envelope
+
+@[expose] public section
 
 /-! Upper test obtained by moving a contact and transferring its weight.
 The replacement need not be optimal. -/

@@ -1,4 +1,8 @@
-import Frontier.TubeLocal
+module
+
+public import Frontier.TubeLocal
+
+@[expose] public section
 
 /-! Surface-a.e. predicates hold at the feet of almost all points of the whole open collar. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

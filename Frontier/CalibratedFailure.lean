@@ -1,6 +1,10 @@
-import Frontier.OuterSequence
-import Frontier.CalibratedChoice
-import Frontier.CalibratedPotential
+module
+
+public import Frontier.OuterSequence
+public import Frontier.CalibratedChoice
+public import Frontier.CalibratedPotential
+
+@[expose] public section
 
 /-! Rechoose the source and loss of a square-rate obstruction, retaining
 every competitor, asymmetry, gap, and tolerance. All extra geometry and

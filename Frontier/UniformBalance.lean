@@ -1,4 +1,8 @@
-import Frontier.HullRate
+module
+
+public import Frontier.HullRate
+
+@[expose] public section
 
 /-! One geometric threshold for the whole family of weights and fields. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

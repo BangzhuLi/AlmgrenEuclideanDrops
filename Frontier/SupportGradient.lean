@@ -1,4 +1,8 @@
-import Frontier.RollingNormal
+module
+
+public import Frontier.RollingNormal
+
+@[expose] public section
 
 /-! Lipschitz selections of supporting slopes on an open set. This also
 works when support is only known for pairs of points in that set. -/

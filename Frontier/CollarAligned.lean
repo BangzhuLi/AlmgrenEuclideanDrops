@@ -1,5 +1,9 @@
-import Frontier.CollarBounds
-import Frontier.AlignedBudget
+module
+
+public import Frontier.CollarBounds
+public import Frontier.AlignedBudget
+
+@[expose] public section
 
 /-! A stationary approximant provides the full boundary component of
 the aligned estimate. The remaining assumptions concern the interior. -/

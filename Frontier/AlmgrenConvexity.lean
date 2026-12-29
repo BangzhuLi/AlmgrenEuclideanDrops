@@ -1,5 +1,9 @@
-import Frontier.EqualityBody
-import Frontier.GlobalDrops
+module
+
+public import Frontier.EqualityBody
+public import Frontier.GlobalDrops
+
+@[expose] public section
 
 /-! General finite convex coercive potentials. The translation conclusion is separate. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

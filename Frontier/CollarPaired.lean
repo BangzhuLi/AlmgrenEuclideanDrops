@@ -1,5 +1,9 @@
-import Frontier.CollarWeightedJet
-import Frontier.CollarPassage
+module
+
+public import Frontier.CollarWeightedJet
+public import Frontier.CollarPassage
+
+@[expose] public section
 
 /-! Transfer of the pointwise weighted error to the actual graph.
 The needed source Hessian estimate is isolated as a scalar trace bound. -/

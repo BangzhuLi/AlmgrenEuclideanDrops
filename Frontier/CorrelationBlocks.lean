@@ -1,4 +1,8 @@
-import Frontier.Optimality
+module
+
+public import Frontier.Optimality
+
+@[expose] public section
 
 /-! Localization of a maximizing plan. No global second moments are
 required, since each bounded restriction has finite quadratic cost. -/

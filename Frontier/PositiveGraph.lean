@@ -1,4 +1,8 @@
-import Frontier.PerturbedCorrelation
+module
+
+public import Frontier.PerturbedCorrelation
+
+@[expose] public section
 
 /-! Strict slack lets a deterministic plan retain any fixed amount of
 the available comparison smaller than the optimal gap. -/

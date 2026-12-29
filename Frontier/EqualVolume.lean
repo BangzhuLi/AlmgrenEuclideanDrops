@@ -1,5 +1,9 @@
-import Frontier.LevelSelect
-import Frontier.LevelShape
+module
+
+public import Frontier.LevelSelect
+public import Frontier.LevelShape
+
+@[expose] public section
 
 /-! An approximate boundary law for a true smooth positive-curvature body. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

@@ -1,5 +1,9 @@
-import Frontier.CollarRadius
-import Frontier.LevelDomain
+module
+
+public import Frontier.CollarRadius
+public import Frontier.LevelDomain
+
+@[expose] public section
 
 /-! Control of the regularised height by a supporting slab of the
 limiting body. The constants use only a uniform chord bound. -/

@@ -1,6 +1,10 @@
-import Frontier.SmoothInverse
-import Frontier.GradientSequence
-import Frontier.DoubleTransport
+module
+
+public import Frontier.SmoothInverse
+public import Frontier.GradientSequence
+public import Frontier.DoubleTransport
+
+@[expose] public section
 
 /-! Approximation on the transport target.  Differentiability of the outer
 map along the backward gradients follows by absolute continuity of their

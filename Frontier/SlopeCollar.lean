@@ -1,5 +1,9 @@
-import Frontier.SlopeHausdorff
-import Frontier.LevelDomain
+module
+
+public import Frontier.SlopeHausdorff
+public import Frontier.LevelDomain
+
+@[expose] public section
 
 /-! Quantitative link to the two-sided signed-support collars in the
 defect sequences. It does not require a curvature lower bound. -/

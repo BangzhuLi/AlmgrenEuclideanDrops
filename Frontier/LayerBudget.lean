@@ -1,4 +1,8 @@
-import Frontier.LayerBudgetNorm
+module
+
+public import Frontier.LayerBudgetNorm
+
+@[expose] public section
 
 /-! Weighted derivative budget for every symmetric nonnegative Hessian.
 The estimate follows by testing against the rank-one map v ↦ D(v) z and

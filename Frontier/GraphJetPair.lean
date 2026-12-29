@@ -1,4 +1,8 @@
-import Frontier.GraphJet
+module
+
+public import Frontier.GraphJet
+
+@[expose] public section
 
 /-! Local C¹ data form a class closed under finite products. -/
 open Set Metric

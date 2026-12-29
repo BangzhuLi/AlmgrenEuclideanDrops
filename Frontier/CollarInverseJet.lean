@@ -1,4 +1,8 @@
-import Frontier.CollarField
+module
+
+public import Frontier.CollarField
+
+@[expose] public section
 
 /-! A regularization-independent derivative bound for the inverse
 q ↦ S(q)/W(q) when S has linear growth and bounded derivative. -/

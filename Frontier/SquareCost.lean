@@ -1,4 +1,8 @@
-import Frontier.UniformSupport
+module
+
+public import Frontier.UniformSupport
+
+@[expose] public section
 
 open MeasureTheory
 namespace Crossing.Contact

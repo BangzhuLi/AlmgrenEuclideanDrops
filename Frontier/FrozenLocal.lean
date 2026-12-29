@@ -1,4 +1,8 @@
-import Frontier.FrozenRadial
+module
+
+public import Frontier.FrozenRadial
+
+@[expose] public section
 
 /-! Interior estimate for a vector field on an open domain. The
 frozen center and the evaluation point are allowed to differ. -/

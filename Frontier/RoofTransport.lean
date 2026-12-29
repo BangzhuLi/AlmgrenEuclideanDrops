@@ -1,7 +1,11 @@
-import Frontier.Coordinates
-import Frontier.Optimality
-import Frontier.Symmetry
-import Frontier.DoubleTransport
+module
+
+public import Frontier.Coordinates
+public import Frontier.Optimality
+public import Frontier.Symmetry
+public import Frontier.DoubleTransport
+
+@[expose] public section
 
 /-! R22 §5, with no transport, derivative, inverse, or density input.
 The geometric antecedent is a Lipschitz family of supporting slopes for

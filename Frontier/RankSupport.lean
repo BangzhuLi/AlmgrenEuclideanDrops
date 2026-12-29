@@ -1,4 +1,8 @@
-import Frontier.RankCenter
+module
+
+public import Frontier.RankCenter
+
+@[expose] public section
 
 /-! Exact conditional endpoint for the global one-sided quadratic support.
 The remaining input is the mean inequality on finite differences. -/

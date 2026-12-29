@@ -1,4 +1,8 @@
-import Frontier.FatouBound
+module
+
+public import Frontier.FatouBound
+
+@[expose] public section
 
 /-! Signed compensated passage on a fixed finite measure. Stability under
 a second limit is used for the independent smoothing of the inverse map. -/

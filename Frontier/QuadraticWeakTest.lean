@@ -1,6 +1,10 @@
-import Frontier.RelativeMoll
-import Frontier.DirectionParts
-import Mathlib.Geometry.Manifold.PartitionOfUnity
+module
+
+public import Frontier.RelativeMoll
+public import Frontier.DirectionParts
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+
+@[expose] public section
 
 /-! A local estimate for a bounded vector displacement. The support
 of the scalar tests lies in the prescribed open region U, not in the

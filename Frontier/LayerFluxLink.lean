@@ -1,6 +1,10 @@
-import Frontier.LayerFluxPassage
-import Frontier.CalibratedInverse
-import Frontier.CalibratedShift
+module
+
+public import Frontier.LayerFluxPassage
+public import Frontier.CalibratedInverse
+public import Frontier.CalibratedShift
+
+@[expose] public section
 
 /-! Global flux comparison on the selected transport graph. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

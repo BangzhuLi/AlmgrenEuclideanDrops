@@ -1,4 +1,8 @@
-import Frontier.LineCurvature
+module
+
+public import Frontier.LineCurvature
+
+@[expose] public section
 
 open Set Filter Metric MeasureTheory MeasureTheory.Measure LiMath.Analysis
 open scoped Topology NNReal ContDiff

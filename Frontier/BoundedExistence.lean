@@ -1,5 +1,9 @@
-import Frontier.BoundedBregman
-import Frontier.ConvexTranslate
+module
+
+public import Frontier.BoundedBregman
+public import Frontier.ConvexTranslate
+
+@[expose] public section
 
 /-! The bounded part of the first theorem, including existence. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

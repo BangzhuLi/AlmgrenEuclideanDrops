@@ -1,6 +1,10 @@
-import Frontier.LiftedInverse
-import Frontier.SignedSupport
-import Frontier.RollingBall
+module
+
+public import Frontier.LiftedInverse
+public import Frontier.SignedSupport
+public import Frontier.RollingBall
+
+@[expose] public section
 
 /-! A test ball at a nearest support direction and a depth estimate.
 Neither argument selects a differentiable nearest point map. -/

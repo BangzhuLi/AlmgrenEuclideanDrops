@@ -1,4 +1,8 @@
-import Frontier.BoundaryAtlas
+module
+
+public import Frontier.BoundaryAtlas
+
+@[expose] public section
 
 /-! Supporting boundary versus topological frontier. -/
 open Set Filter

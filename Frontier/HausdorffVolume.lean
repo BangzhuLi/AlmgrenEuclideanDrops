@@ -1,5 +1,9 @@
-import Frontier.HausdorffMembership
-import Frontier.SymmDiffLSC
+module
+
+public import Frontier.HausdorffMembership
+public import Frontier.SymmDiffLSC
+
+@[expose] public section
 
 open Set Filter MeasureTheory Metric
 open scoped Topology ENNReal

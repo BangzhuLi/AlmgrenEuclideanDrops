@@ -1,4 +1,8 @@
-import Frontier.CollarTraceJet
+module
+
+public import Frontier.CollarTraceJet
+
+@[expose] public section
 
 /-! Independent limits of the potential and scaled inverse regularizations.
 The first derivatives of a Lipschitz extension are only sampled at its

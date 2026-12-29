@@ -1,4 +1,8 @@
-import Frontier.SlabDerivative
+module
+
+public import Frontier.SlabDerivative
+
+@[expose] public section
 
 /-! Bounded Lipschitz profiles. No regularity of the compact base is used. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

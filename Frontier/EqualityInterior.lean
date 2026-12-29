@@ -1,4 +1,8 @@
-import Frontier.EqualitySequence
+module
+
+public import Frontier.EqualitySequence
+
+@[expose] public section
 
 /-! Vanishing interior perimeter from equality, including unbounded targets. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

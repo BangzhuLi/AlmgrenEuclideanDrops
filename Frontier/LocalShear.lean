@@ -1,4 +1,8 @@
-import Frontier.SharpExponent
+module
+
+public import Frontier.SharpExponent
+
+@[expose] public section
 
 /-! Quantitative locality of the two obstructions in Euclidean Drops, Theorem 1.2. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

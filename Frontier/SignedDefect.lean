@@ -1,4 +1,8 @@
-import Frontier.InverseFatou
+module
+
+public import Frontier.InverseFatou
+
+@[expose] public section
 
 /-! The variation deficit controls weak derivative defects. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

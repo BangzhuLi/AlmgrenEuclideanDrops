@@ -1,1 +1,5 @@
-import LiMath.Measure.Source
+module
+
+public import LiMath.Measure.Source
+
+@[expose] public section

@@ -1,5 +1,9 @@
-import Frontier.LayerMollLimits
-import Frontier.LayerFluxPassage
+module
+
+public import Frontier.LayerMollLimits
+public import Frontier.LayerFluxPassage
+
+@[expose] public section
 
 /-! Construction of the smooth slope tests, using only the global value
 and a.e. weighted directional budgets. No parametrization hypothesis. -/

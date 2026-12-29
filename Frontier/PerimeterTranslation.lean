@@ -1,7 +1,11 @@
-import Frontier.Model
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Group.Integral
-import Mathlib.Analysis.Calculus.ContDiff.Operations
+module
+
+public import Frontier.Model
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Group.Integral
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
+
+@[expose] public section
 
 open Set MeasureTheory
 noncomputable section

@@ -1,4 +1,8 @@
-import Frontier.CollarField
+module
+
+public import Frontier.CollarField
+
+@[expose] public section
 
 /-! Keep the height coordinate of the lifted chord. The bound is
 uniform near the equator, independent of the smoothing parameter. -/

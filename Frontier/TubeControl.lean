@@ -1,4 +1,8 @@
-import Frontier.TubeEuler
+module
+
+public import Frontier.TubeEuler
+
+@[expose] public section
 
 /-! Uniform spatial bound on the rolling collar. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

@@ -1,4 +1,8 @@
-import Mathlib.Geometry.Manifold.PartitionOfUnity
+module
+
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+
+@[expose] public section
 
 /-! Smooth extension from local ambient representatives. Only their values
 on the prescribed closed set have to agree. -/

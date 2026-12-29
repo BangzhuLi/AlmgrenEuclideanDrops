@@ -1,4 +1,8 @@
-import Frontier.LayerAverage
+module
+
+public import Frontier.LayerAverage
+
+@[expose] public section
 
 /-! Value and directional derivative estimates at every slope. The exceptional
 set for the original derivative does not depend on the kernel or its scale. -/

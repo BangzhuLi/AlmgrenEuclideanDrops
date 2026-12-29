@@ -1,5 +1,9 @@
-import LiMath.Aggregation
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+module
+
+public import LiMath.Aggregation
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+
+@[expose] public section
 
 open Finset
 namespace Crossing

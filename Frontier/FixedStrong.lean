@@ -1,4 +1,8 @@
-import Frontier.FixedDefect
+module
+
+public import Frontier.FixedDefect
+
+@[expose] public section
 
 /-! A single compact target for the rigidity step. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

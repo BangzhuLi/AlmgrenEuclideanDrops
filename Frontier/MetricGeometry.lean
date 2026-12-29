@@ -1,5 +1,9 @@
-import Frontier.DCoordinate
-import Frontier.Normal
+module
+
+public import Frontier.DCoordinate
+public import Frontier.Normal
+
+@[expose] public section
 
 open Set Filter
 open scoped Topology

@@ -1,5 +1,9 @@
-import Frontier.SignedTrace
-import Mathlib.Analysis.Calculus.MeanValue
+module
+
+public import Frontier.SignedTrace
+public import Mathlib.Analysis.Calculus.MeanValue
+
+@[expose] public section
 open Set Filter
 open scoped Topology
 noncomputable section

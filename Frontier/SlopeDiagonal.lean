@@ -1,4 +1,8 @@
-import Frontier.SlopeWeight
+module
+
+public import Frontier.SlopeWeight
+
+@[expose] public section
 
 /-! Remove the artificial slope cut on each true inverse pair and compare
 the regular density to the diagonal derivative with the existing root error. -/

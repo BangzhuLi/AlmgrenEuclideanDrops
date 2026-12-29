@@ -1,4 +1,8 @@
-import Frontier.StressComparison
+module
+
+public import Frontier.StressComparison
+
+@[expose] public section
 
 
 open Set Filter MeasureTheory MeasureTheory.Measure

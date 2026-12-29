@@ -1,5 +1,9 @@
-import Frontier.PerimeterLSC
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import Frontier.PerimeterLSC
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-! Local compactness of characteristic functions, Paper I §10.1.
 One-sided losses along a single sequence of expanding balls are enough.

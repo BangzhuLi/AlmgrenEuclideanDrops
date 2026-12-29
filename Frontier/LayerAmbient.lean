@@ -1,4 +1,8 @@
-import Frontier.SignedSupport
+module
+
+public import Frontier.SignedSupport
+
+@[expose] public section
 
 /-! A fixed outer parallel body for testing a clipped layer by Gauss' law. -/
 

@@ -1,5 +1,9 @@
-import Frontier.StationaryCompletion
-import Frontier.PlaneRate
+module
+
+public import Frontier.StationaryCompletion
+public import Frontier.PlaneRate
+
+@[expose] public section
 
 /-! Paper I §1.4, stationary quadratic gap. The potential on the target
 may grow arbitrarily or fail to be coercive. Only the first moment enters. -/

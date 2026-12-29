@@ -1,4 +1,8 @@
-import Frontier.WeakChart
+module
+
+public import Frontier.WeakChart
+
+@[expose] public section
 
 /-! A positive trace controls the inverse form. This removes any
 dependence of the weak-test cost on the Lipschitz constant of the

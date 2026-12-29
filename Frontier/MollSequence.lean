@@ -1,6 +1,10 @@
-import Frontier.VectorSmooth
-import Frontier.MollRemainder
-import Mathlib.Analysis.Calculus.Rademacher
+module
+
+public import Frontier.VectorSmooth
+public import Frontier.MollRemainder
+public import Mathlib.Analysis.Calculus.Rademacher
+
+@[expose] public section
 
 open Set Filter MeasureTheory
 open scoped Topology NNReal

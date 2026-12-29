@@ -1,6 +1,10 @@
-import Frontier.CollarTest
-import Frontier.CollarJetLimit
-import Frontier.CollarAmplitude
+module
+
+public import Frontier.CollarTest
+public import Frontier.CollarJetLimit
+public import Frontier.CollarAmplitude
+
+@[expose] public section
 
 /-! The zero-boundary-weight passage rule for the collar field. The
 potential is smoothed inside a fixed smooth inverse, then the smoothing

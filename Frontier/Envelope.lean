@@ -1,6 +1,10 @@
-import Frontier.BoundaryMotion
-import LiMath.Geometry.PositiveGraph
-import LiMath.Geometry.CompactHull
+module
+
+public import Frontier.BoundaryMotion
+public import LiMath.Geometry.PositiveGraph
+public import LiMath.Geometry.CompactHull
+
+@[expose] public section
 
 /-! R22 §3. The bottom of each vertical fiber of the graph hull.
 No supporting planes or boundary regularity enter the construction. -/

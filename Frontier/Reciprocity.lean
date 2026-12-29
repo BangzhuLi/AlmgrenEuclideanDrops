@@ -1,5 +1,9 @@
-import LiMath.Analysis.StressDiv
-import Frontier.BoundaryAtlas
+module
+
+public import LiMath.Analysis.StressDiv
+public import Frontier.BoundaryAtlas
+
+@[expose] public section
 
 /-! Reciprocal stress flux: only the test field needs a second derivative. -/
 open Filter LiMath.Analysis

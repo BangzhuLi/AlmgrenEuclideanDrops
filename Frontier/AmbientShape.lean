@@ -1,4 +1,8 @@
-import Frontier.AmbientGraph
+module
+
+public import Frontier.AmbientGraph
+
+@[expose] public section
 
 /-! Ambient derivatives of normalized graph normals at a tangent origin. -/
 open Set Filter Metric LiMath.Analysis

@@ -1,7 +1,11 @@
-import Frontier.LevelTilt
-import Frontier.NormalizeTrace
-import Frontier.UnitMoll
-import Frontier.SmoothGradient
+module
+
+public import Frontier.LevelTilt
+public import Frontier.NormalizeTrace
+public import Frontier.UnitMoll
+public import Frontier.SmoothGradient
+
+@[expose] public section
 
 /-! Coercive Hessian and curvature of a quadratically tilted approximation. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

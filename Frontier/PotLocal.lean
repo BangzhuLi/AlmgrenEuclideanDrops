@@ -1,4 +1,8 @@
-import Frontier.LevelApprox
+module
+
+public import Frontier.LevelApprox
+
+@[expose] public section
 
 /-! Approximation of finite convex potentials on one fixed ball.
 No global Lipschitz bound or restriction on the growth at infinity is used. -/

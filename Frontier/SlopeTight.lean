@@ -1,6 +1,10 @@
-import Frontier.Envelope
-import Frontier.Coordinates
-import Frontier.MassRepair
+module
+
+public import Frontier.Envelope
+public import Frontier.Coordinates
+public import Frontier.MassRepair
+
+@[expose] public section
 
 /-! Uniform volume tails of the regularized roof slopes.
 An inner homothety yields a common interior radius. Only the missing

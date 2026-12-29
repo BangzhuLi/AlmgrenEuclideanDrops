@@ -1,6 +1,10 @@
-import Frontier.WeakMoll
-import Mathlib.Analysis.InnerProductSpace.Calculus
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Frontier.WeakMoll
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 open Set MeasureTheory MeasureTheory.Measure Filter Metric
 open scoped Topology ENNReal ContDiff
 noncomputable section

@@ -1,4 +1,8 @@
-import Frontier.LiftedFoot
+module
+
+public import Frontier.LiftedFoot
+
+@[expose] public section
 
 /-! A regularized slope sees the signed depth on the squared vertical scale. -/
 open Set Filter Metric MeasureTheory LiMath.Analysis

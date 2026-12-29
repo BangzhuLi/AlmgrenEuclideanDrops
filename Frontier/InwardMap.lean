@@ -1,4 +1,8 @@
-import Frontier.SupportFrontier
+module
+
+public import Frontier.SupportFrontier
+
+@[expose] public section
 
 /-! A uniform step size for a strictly inward field on a compact convex set. -/
 open Set Filter

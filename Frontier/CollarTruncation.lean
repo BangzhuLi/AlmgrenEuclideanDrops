@@ -1,4 +1,8 @@
-import Frontier.CollarWeight
+module
+
+public import Frontier.CollarWeight
+
+@[expose] public section
 
 /-! Paper I §10.1, from the local median bound to the full shift estimate.
 All constants in the conclusion are independent of the transport,

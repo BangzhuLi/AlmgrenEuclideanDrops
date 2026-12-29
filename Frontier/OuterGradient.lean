@@ -1,5 +1,9 @@
-import Frontier.SmoothGradient
-import Frontier.LayerClip
+module
+
+public import Frontier.SmoothGradient
+public import Frontier.LayerClip
+
+@[expose] public section
 
 /-! A convex gradient field with a nondecreasing amplitude has
 nonnegative divergence, quantitatively on the rising part. -/

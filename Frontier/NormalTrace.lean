@@ -1,5 +1,9 @@
-import Frontier.ContactUpper
-import Frontier.PerimeterTest
+module
+
+public import Frontier.ContactUpper
+public import Frontier.PerimeterTest
+
+@[expose] public section
 
 /-! Trace of the derivative of a locally unit normal field. -/
 open Filter

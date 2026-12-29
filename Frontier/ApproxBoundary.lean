@@ -1,4 +1,8 @@
-import Frontier.GeometricGauss
+module
+
+public import Frontier.GeometricGauss
+
+@[expose] public section
 
 /-! A concave majorant of the true curvature on a strictly convex body
 can be lowered pointwise on the boundary without losing concavity. -/

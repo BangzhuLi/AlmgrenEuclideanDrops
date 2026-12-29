@@ -1,4 +1,8 @@
-import Frontier.GapReduction
+module
+
+public import Frontier.GapReduction
+
+@[expose] public section
 
 /-! An obstruction to a global constant yields true transport defects on
 the original bounded targets, at a scale negligible compared with α².

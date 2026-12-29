@@ -1,4 +1,8 @@
-import Frontier.MovingPlans
+module
+
+public import Frontier.MovingPlans
+
+@[expose] public section
 
 /-! Passing moving marginals and the common cost through a weak limit. -/
 open Set Filter MeasureTheory Metric

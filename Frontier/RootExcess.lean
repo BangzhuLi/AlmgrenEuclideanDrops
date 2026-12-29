@@ -1,5 +1,9 @@
-import LiMath.Geometry.Transport27
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import LiMath.Geometry.Transport27
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 /-! Root control of a finite spectrum from its trace excess.
 No choice of basis or simultaneous diagonalization enters the scalar estimates. -/

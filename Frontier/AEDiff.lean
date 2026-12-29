@@ -1,4 +1,8 @@
-import Frontier.GaussStress
+module
+
+public import Frontier.GaussStress
+
+@[expose] public section
 
 /-! From relative Rademacher differentiability to ordinary differentiability
 on a domain with null boundary. -/

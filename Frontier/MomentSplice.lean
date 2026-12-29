@@ -1,6 +1,10 @@
-import Frontier.GapIdentity
-import Frontier.Splice
-import Frontier.TruncateFill
+module
+
+public import Frontier.GapIdentity
+public import Frontier.Splice
+public import Frontier.TruncateFill
+
+@[expose] public section
 
 /-! Replacement measured against the first moment alone.
 The nonnegative price L|y| - ∇g(x)·y lets us reuse the one-sided

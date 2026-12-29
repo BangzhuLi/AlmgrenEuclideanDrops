@@ -1,4 +1,8 @@
-import Frontier.MovingRate
+module
+
+public import Frontier.MovingRate
+
+@[expose] public section
 
 /-! The area factor is shared with the volume variation. Only a surface
 a.e. limit is used, and the dominating bound is uniform on the fixed body. -/

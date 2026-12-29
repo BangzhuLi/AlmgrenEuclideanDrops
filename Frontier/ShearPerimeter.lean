@@ -1,4 +1,8 @@
-import Frontier.ShearMap
+module
+
+public import Frontier.ShearMap
+
+@[expose] public section
 
 /-! The sum of the two Piola pullbacks is an admissible test after
 normalization by 2 + t². No differentiability of the boundary is used. -/

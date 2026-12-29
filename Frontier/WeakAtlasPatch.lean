@@ -1,8 +1,12 @@
-import Frontier.WeakCover
-import Frontier.WeakLink
-import Frontier.WeakChart
-import Frontier.WeakWitness
-import Frontier.WeakInteriorApprox
+module
+
+public import Frontier.WeakCover
+public import Frontier.WeakLink
+public import Frontier.WeakChart
+public import Frontier.WeakWitness
+public import Frontier.WeakInteriorApprox
+
+@[expose] public section
 
 
 

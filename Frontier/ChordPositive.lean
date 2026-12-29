@@ -1,6 +1,10 @@
-import Frontier.ChordBall
-import Frontier.PlaneStationary
-import Frontier.GeometricTrace
+module
+
+public import Frontier.ChordBall
+public import Frontier.PlaneStationary
+public import Frontier.GeometricTrace
+
+@[expose] public section
 
 /-! The quadratic support argument of Frontier.SupportGap, generalized
 to C² charts. Its local lemmas are private in the earlier module.

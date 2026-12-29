@@ -1,6 +1,10 @@
-import Frontier.HorizontalAlignment
-import Frontier.SlopeCore
-import Frontier.HausdorffVolume
+module
+
+public import Frontier.HorizontalAlignment
+public import Frontier.SlopeCore
+public import Frontier.HausdorffVolume
+
+@[expose] public section
 
 /-! A common alignment for successive regularized roof transports. We use the
 actual derivative and pushforward certificates and two-sided source collars.

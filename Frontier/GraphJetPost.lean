@@ -1,4 +1,8 @@
-import Frontier.GraphJetPair
+module
+
+public import Frontier.GraphJetPair
+
+@[expose] public section
 open Set Metric
 open scoped ContDiff NNReal
 noncomputable section

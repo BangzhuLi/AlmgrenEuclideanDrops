@@ -1,4 +1,8 @@
-import Frontier.WeakInverse
+module
+
+public import Frontier.WeakInverse
+
+@[expose] public section
 
 /-! Bounds, integrability and one-sided support containment on a fixed target. -/
 open Set Filter MeasureTheory MeasureTheory.Measure Metric

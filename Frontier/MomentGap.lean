@@ -1,5 +1,9 @@
-import Frontier.MomentSplice
-import Frontier.BudgetSequence
+module
+
+public import Frontier.MomentSplice
+public import Frontier.BudgetSequence
+
+@[expose] public section
 
 /-! Recover the full comparison gap by bounded competitors. All costs use
 the given mass. No finiteness of the potential integral on E is required. -/

@@ -1,4 +1,8 @@
-import Frontier.GeometricGauss
+module
+
+public import Frontier.GeometricGauss
+
+@[expose] public section
 
 open Set Filter MeasureTheory
 open scoped Topology ContDiff

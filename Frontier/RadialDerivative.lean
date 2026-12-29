@@ -1,5 +1,9 @@
-import Frontier.RadialIBP
-import Mathlib.Analysis.Calculus.ParametricIntegral
+module
+
+public import Frontier.RadialIBP
+public import Mathlib.Analysis.Calculus.ParametricIntegral
+
+@[expose] public section
 
 /-! Scale derivative of a compactly weighted mollification. The variable
 of differentiation is the radius, not the center. -/

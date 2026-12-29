@@ -1,4 +1,8 @@
-import Frontier.RankAxis
+module
+
+public import Frontier.RankAxis
+
+@[expose] public section
 
 /-! Pointwise mean estimate for an arbitrary admissible radial kernel.
 The cost in the small ball does not depend on its radius. -/

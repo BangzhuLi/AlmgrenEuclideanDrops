@@ -1,6 +1,10 @@
-import Frontier.BregmanIntegral
-import Frontier.MaxCoupling
-import Frontier.SmoothGradient
+module
+
+public import Frontier.BregmanIntegral
+public import Frontier.MaxCoupling
+public import Frontier.SmoothGradient
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal
 noncomputable section

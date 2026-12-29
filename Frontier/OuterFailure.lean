@@ -1,4 +1,8 @@
-import Frontier.OuterSequence
+module
+
+public import Frontier.OuterSequence
+
+@[expose] public section
 
 /-! Under failure of a uniform coefficient the exterior first moment on
 the actual source dominates every fixed multiple of the error, uniformly

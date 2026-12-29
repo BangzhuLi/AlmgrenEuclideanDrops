@@ -1,4 +1,8 @@
-import Frontier.GaussStress
+module
+
+public import Frontier.GaussStress
+
+@[expose] public section
 
 /-! Extension of a scalar factor while preserving both Lipschitz and range bounds. -/
 open Set

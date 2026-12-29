@@ -1,4 +1,8 @@
-import Frontier.BoundaryAtlas
+module
+
+public import Frontier.BoundaryAtlas
+
+@[expose] public section
 
 /-! Tangential control of a scalar field along the supporting boundary. -/
 

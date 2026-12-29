@@ -1,4 +1,8 @@
-import Frontier.ShortChord
+module
+
+public import Frontier.ShortChord
+
+@[expose] public section
 
 /-! Second derivative of the affine function plus the weighted sphere gap
 along the moving contact. Both weight-derivative terms cancel at contact. -/

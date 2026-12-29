@@ -1,5 +1,9 @@
-import Frontier.CalibratedFailure
-import Frontier.WeakWitness
+module
+
+public import Frontier.CalibratedFailure
+public import Frontier.WeakWitness
+
+@[expose] public section
 
 /-! The same graph produces a global Lipschitz inverse extension and the
 actual inverse boundary tests, with a constant uniform in the index. -/

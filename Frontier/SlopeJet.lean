@@ -1,5 +1,9 @@
-import Frontier.SlopePassage
-import Frontier.DirectionalCost
+module
+
+public import Frontier.SlopePassage
+public import Frontier.DirectionalCost
+
+@[expose] public section
 
 /-! First jets of a slope-cut test χ(q) P(T(q), y). The slope derivative
 of T and the Hessian of the potential are passed to limits separately. -/

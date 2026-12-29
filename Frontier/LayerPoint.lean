@@ -1,4 +1,8 @@
-import Frontier.LayerScalar
+module
+
+public import Frontier.LayerScalar
+
+@[expose] public section
 
 /-! The regular density on paired points. Any translation can be absorbed
 in τ and in the nonnegative distance r. -/

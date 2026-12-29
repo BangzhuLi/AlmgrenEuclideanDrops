@@ -1,4 +1,8 @@
-import Mathlib.Analysis.InnerProductSpace.Spectrum
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Spectrum
+
+@[expose] public section
 
 /-! A symmetric positive square root for a strictly positive quadratic form. -/
 

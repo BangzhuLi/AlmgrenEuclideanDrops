@@ -1,5 +1,9 @@
-import Frontier.BoundedExistence
-import Frontier.SquareCost
+module
+
+public import Frontier.BoundedExistence
+public import Frontier.SquareCost
+
+@[expose] public section
 
 open Set Filter Metric MeasureTheory
 open scoped Topology ENNReal ContDiff

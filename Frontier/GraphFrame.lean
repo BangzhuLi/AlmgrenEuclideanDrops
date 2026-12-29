@@ -1,5 +1,9 @@
-import Frontier.TangentGraphEuler
-import Frontier.Normal
+module
+
+public import Frontier.TangentGraphEuler
+public import Frontier.Normal
+
+@[expose] public section
 
 /-! The area factor splits off explicitly from a frozen graph operator.
 No spectral theorem or regularity of the Hessian is used. -/

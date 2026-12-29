@@ -1,6 +1,10 @@
-import Frontier.TranslationBound
-import Frontier.StationaryBregman
-import Frontier.PerimeterTranslation
+module
+
+public import Frontier.TranslationBound
+public import Frontier.StationaryBregman
+public import Frontier.PerimeterTranslation
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal
 noncomputable section

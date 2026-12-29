@@ -1,4 +1,8 @@
-import Frontier.GapIdentity
+module
+
+public import Frontier.GapIdentity
+
+@[expose] public section
 
 /-! Invariance of the first moment gap under local changes of the potential
 away from the source. No differentiability on the target is used. -/

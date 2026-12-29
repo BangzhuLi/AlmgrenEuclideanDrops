@@ -1,5 +1,9 @@
-import Frontier.FiniteSkin
-import Frontier.MeanTest
+module
+
+public import Frontier.FiniteSkin
+public import Frontier.MeanTest
+
+@[expose] public section
 
 /-! Conditional reduction of the Euler equation to a specified first
 variation formula. The actual variation and the volume correction are

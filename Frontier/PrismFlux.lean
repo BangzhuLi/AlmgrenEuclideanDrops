@@ -1,5 +1,9 @@
-import Frontier.TubeGauss
-import Frontier.CylinderVolume
+module
+
+public import Frontier.TubeGauss
+public import Frontier.CylinderVolume
+
+@[expose] public section
 
 /-! A short prism behind a local patch of the supporting boundary.
 The base need not have interior or a null relative boundary. -/

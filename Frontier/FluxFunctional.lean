@@ -1,7 +1,11 @@
-import Frontier.InwardMap
-import Frontier.InwardFlux
-import Frontier.SmoothGauss
-import Frontier.TraceRepresentation
+module
+
+public import Frontier.InwardMap
+public import Frontier.InwardFlux
+public import Frontier.SmoothGauss
+public import Frontier.TraceRepresentation
+
+@[expose] public section
 
 open Set Filter MeasureTheory
 open scoped Topology CompactlySupported

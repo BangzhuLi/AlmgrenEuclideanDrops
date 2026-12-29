@@ -1,5 +1,9 @@
-import Frontier.GlobalDrops
-import Frontier.SlopeTight
+module
+
+public import Frontier.GlobalDrops
+public import Frontier.SlopeTight
+
+@[expose] public section
 
 /-! Two-sided stability of the translation infimum in moving domains.
 No minimizing translation is chosen. -/

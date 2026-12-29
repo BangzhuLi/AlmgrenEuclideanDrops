@@ -1,5 +1,9 @@
-import Frontier.GraphJet
-import Frontier.GraphColumn
+module
+
+public import Frontier.GraphJet
+public import Frontier.GraphColumn
+
+@[expose] public section
 
 /-! Differentiating a nondivergence equation by a finite difference.
 No second derivative of the unknown is assumed. -/

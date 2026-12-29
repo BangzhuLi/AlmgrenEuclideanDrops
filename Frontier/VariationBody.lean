@@ -1,6 +1,10 @@
-import Frontier.ConcaveVariation
-import Frontier.HausdorffMembership
-import LiMath.Geometry.CompactHull
+module
+
+public import Frontier.ConcaveVariation
+public import Frontier.HausdorffMembership
+public import LiMath.Geometry.CompactHull
+
+@[expose] public section
 
 /-! R40 section 2. The displaced boundary and its convex hull are controlled
 for both signs of time. A fixed interior ball persists for small times.

@@ -1,5 +1,9 @@
-import Frontier.LayerBudgetDensity
-import Frontier.CollarSpectrum
+module
+
+public import Frontier.LayerBudgetDensity
+public import Frontier.CollarSpectrum
+
+@[expose] public section
 
 /-! Two simultaneous rank-one tests against tG ± (U-G) transfer the
 compensated derivative bound to the noncommuting paired Hessians. -/

@@ -1,4 +1,8 @@
-import Frontier.InverseIntegral
+module
+
+public import Frontier.InverseIntegral
+
+@[expose] public section
 
 /-! Rank-one tests of the positive Hessian and the coercive trace
 bound of the graph normal. No inverse or determinant condition on the

@@ -1,4 +1,8 @@
-import Frontier.ExteriorLayer
+module
+
+public import Frontier.ExteriorLayer
+
+@[expose] public section
 
 /-! Transfer the exterior first moment under a one-sided source change.
 Only the outer collar is used. The translation stays fixed. -/

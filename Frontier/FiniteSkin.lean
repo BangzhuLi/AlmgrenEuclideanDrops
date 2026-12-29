@@ -1,4 +1,8 @@
-import Frontier.SignedMean
+module
+
+public import Frontier.SignedMean
+
+@[expose] public section
 open Set Filter Metric
 open scoped Topology ContDiff
 noncomputable section

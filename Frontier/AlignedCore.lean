@@ -1,4 +1,8 @@
-import Frontier.AlignedDirection
+module
+
+public import Frontier.AlignedDirection
+
+@[expose] public section
 
 /-! Paper I §10.1. Uniform convergence on compact cores of both sides
 of a paired graph, at the same translation. -/

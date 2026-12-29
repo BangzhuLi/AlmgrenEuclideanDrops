@@ -1,4 +1,8 @@
-import Frontier.PowerScales
+module
+
+public import Frontier.PowerScales
+
+@[expose] public section
 
 /-! Convert integer-scale moduli into a genuine Hölder inequality on
 the entire domain, using a uniform bound for large increments. -/

@@ -1,6 +1,10 @@
-import Frontier.GapIdentity
-import Frontier.ConvexMinComparison
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Frontier.GapIdentity
+public import Frontier.ConvexMinComparison
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-! A uniform target perimeter bound for the first-moment gap. The
 independent coupling has zero correlation by source translation balance.

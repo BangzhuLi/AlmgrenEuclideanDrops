@@ -1,8 +1,12 @@
-import Frontier.Roof
-import Mathlib.Analysis.Normed.Group.Bounded
-import Mathlib.Analysis.InnerProductSpace.Continuous
-import Mathlib.Analysis.Normed.Module.Basic
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Frontier.Roof
+public import Mathlib.Analysis.Normed.Group.Bounded
+public import Mathlib.Analysis.InnerProductSpace.Continuous
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-! The regularized coordinates of §4 from the §3 minorant and a
 Lipschitz family of supporting slopes on the closed body. -/

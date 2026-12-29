@@ -1,4 +1,8 @@
-import Frontier.RootOverlap
+module
+
+public import Frontier.RootOverlap
+
+@[expose] public section
 
 /-! The weighted estimate of §9.2 from the compensated integral
 and its pointwise error in paired coordinates. -/

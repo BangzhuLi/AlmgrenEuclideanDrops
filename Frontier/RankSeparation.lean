@@ -1,4 +1,8 @@
-import Frontier.RankFace
+module
+
+public import Frontier.RankFace
+
+@[expose] public section
 
 /-! Once segments have been excluded, compactness supplies a uniform
 height gap for all chords whose projected length stays away from zero. -/

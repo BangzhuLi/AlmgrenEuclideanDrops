@@ -1,6 +1,10 @@
-import Frontier.FluxFunctional
-import Frontier.GeometricTrace
-import Frontier.AtlasComparison
+module
+
+public import Frontier.FluxFunctional
+public import Frontier.GeometricTrace
+public import Frontier.AtlasComparison
+
+@[expose] public section
 
 /-! From the local stationarity equation to a positive flux measure and
 finite variational perimeter. No finiteness assumption on the reference

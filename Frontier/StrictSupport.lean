@@ -1,6 +1,10 @@
-import Frontier.SmoothGradient
-import Frontier.Model
-import Mathlib.Analysis.Convex.Continuous
+module
+
+public import Frontier.SmoothGradient
+public import Frontier.Model
+public import Mathlib.Analysis.Convex.Continuous
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal
 noncomputable section

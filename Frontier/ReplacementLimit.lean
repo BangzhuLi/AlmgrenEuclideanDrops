@@ -1,5 +1,9 @@
-import Frontier.Replacement
-import Frontier.CutTail
+module
+
+public import Frontier.Replacement
+public import Frontier.CutTail
+
+@[expose] public section
 
 /-! Repaired competitors converge against every fixed integrable test. -/
 open Set Filter MeasureTheory Metric

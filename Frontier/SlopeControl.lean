@@ -1,4 +1,8 @@
-import Frontier.SlopeBound
+module
+
+public import Frontier.SlopeBound
+
+@[expose] public section
 
 /-! A common constant for all test functions on one bounded slope ball. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

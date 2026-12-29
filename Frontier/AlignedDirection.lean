@@ -1,4 +1,8 @@
-import Frontier.AlignedMonotone
+module
+
+public import Frontier.AlignedMonotone
+
+@[expose] public section
 
 /-! The two separation tests for the normalized comparison. Strict
 monotonicity suffices in the forward direction. The inverse direction

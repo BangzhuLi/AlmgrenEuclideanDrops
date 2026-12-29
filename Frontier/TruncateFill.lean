@@ -1,6 +1,10 @@
-import Frontier.Replacement
-import Frontier.CutTail
-import Frontier.VolumePatch
+module
+
+public import Frontier.Replacement
+public import Frontier.CutTail
+public import Frontier.VolumePatch
+
+@[expose] public section
 
 /-! Bounded competitors at the exact prescribed volume. -/
 open Set Filter MeasureTheory Metric

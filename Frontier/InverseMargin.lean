@@ -1,6 +1,10 @@
-import Frontier.LocalGradient
-import Frontier.InverseLimit
-import Frontier.ApproxDefect
+module
+
+public import Frontier.LocalGradient
+public import Frontier.InverseLimit
+public import Frontier.ApproxDefect
+
+@[expose] public section
 
 /-! Local perimeter tests keep the slack in the inverse inequality. -/
 open Set Filter MeasureTheory Metric LiMath.Analysis

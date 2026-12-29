@@ -1,5 +1,9 @@
-import Frontier.CalibratedDefect
-import Frontier.SmallDefect
+module
+
+public import Frontier.CalibratedDefect
+public import Frontier.SmallDefect
+
+@[expose] public section
 
 /-! A joint choice for exact-volume smoothing, retaining both the
 approximate curvature equation and the calibrated graph. -/

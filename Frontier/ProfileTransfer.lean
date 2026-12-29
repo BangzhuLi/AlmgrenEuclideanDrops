@@ -1,6 +1,10 @@
-import Frontier.MomentGap
-import Frontier.AsymTransfer
-import Frontier.ReplacementLimit
+module
+
+public import Frontier.MomentGap
+public import Frontier.AsymTransfer
+public import Frontier.ReplacementLimit
+
+@[expose] public section
 
 /-! Transfer a common coefficient from bounded targets to every finite
 first moment, including infinite potential integral. -/

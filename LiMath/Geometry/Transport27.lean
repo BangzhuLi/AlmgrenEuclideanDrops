@@ -1,5 +1,9 @@
-import LiMath.Aggregation
-import Mathlib.Tactic.FieldSimp
+module
+
+public import LiMath.Aggregation
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 # Determinant-one spectral dissipation

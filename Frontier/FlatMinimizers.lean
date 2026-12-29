@@ -1,5 +1,9 @@
-import Frontier.GeneralDrops
-import Frontier.FlatTranslations
+module
+
+public import Frontier.GeneralDrops
+public import Frontier.FlatTranslations
+
+@[expose] public section
 
 /-! A pointwise description of the entire family of minimizers. -/
 open Set MeasureTheory

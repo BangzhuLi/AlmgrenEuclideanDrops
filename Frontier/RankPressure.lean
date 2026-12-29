@@ -1,4 +1,8 @@
-import Frontier.RankDrift
+module
+
+public import Frontier.RankDrift
+
+@[expose] public section
 
 /-! Comparison of translated divergence equations on the true tangent
 graph. Convexity of the ambient potential is applied before its Lipschitz

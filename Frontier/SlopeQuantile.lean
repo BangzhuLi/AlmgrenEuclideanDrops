@@ -1,5 +1,9 @@
-import Frontier.BregmanAE
-import Frontier.DoubleTransport
+module
+
+public import Frontier.BregmanAE
+public import Frontier.DoubleTransport
+
+@[expose] public section
 
 /-! Interior slopes via quantiles. -/
 open Set Filter MeasureTheory Metric

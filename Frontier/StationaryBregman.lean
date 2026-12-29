@@ -1,5 +1,9 @@
-import Frontier.BregmanIntegral
-import Frontier.EuclideanComparison
+module
+
+public import Frontier.BregmanIntegral
+public import Frontier.EuclideanComparison
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal
 noncomputable section

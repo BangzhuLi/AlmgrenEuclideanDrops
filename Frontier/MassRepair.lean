@@ -1,8 +1,12 @@
-import Frontier.PerimeterTranslation
-import Frontier.EnergyBridge
-import Frontier.UniformSupport
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import Mathlib.Analysis.Convex.Measure
+module
+
+public import Frontier.PerimeterTranslation
+public import Frontier.EnergyBridge
+public import Frontier.UniformSupport
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.Convex.Measure
+
+@[expose] public section
 open Set Filter MeasureTheory
 open scoped Topology ContDiff ENNReal Pointwise
 noncomputable section
